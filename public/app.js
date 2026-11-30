@@ -40,7 +40,7 @@ function renderProductCatalog() {
     const shown = products.filter((p) => (activeCategory === 'All' || p.category === activeCategory)
       && (!q || (p.name + ' ' + p.category + ' ' + p.description).toLowerCase().includes(q)));
     $('catalogCount').textContent = 'Showing ' + shown.length + ' of ' + products.length + ' products';
-    grid.innerHTML = shown.map((p) => '<article class="card catalog-card"><div class="catalog-symbol" aria-hidden="true">' + (p.category === 'Vehicles & mobility' ? '🚘' : p.category === 'Charging' ? '⚡' : p.category === 'Home energy' ? '☀️' : p.category === 'Apparel & lifestyle' ? '🧢' : '🔧') + '</div><div class="body"><span class="tag">' + esc(p.category) + '</span><h3>' + esc(p.name) + '</h3><p class="catalog-price">' + money(p.price) + ' <span class="small">40% OFF</span></p><p class="muted">' + esc(p.description) + '</p><a class="btn-dark catalog-enquire" href="mailto:' + encodeURIComponent(D.SUPPORT_EMAIL) + '?subject=' + encodeURIComponent('Product enquiry: ' + p.name) + '&body=' + encodeURIComponent('Hello, I would like to enquire about ' + p.name + ' at the displayed promotional price of ' + money(p.price) + '. Please confirm current availability, specifications, compatibility and delivery details.\\n\\nThank you.') + '">Request a quote</a></div></article>').join('');
+    grid.innerHTML = shown.map((p) => '<article class="card catalog-card"><div class="catalog-symbol" aria-hidden="true">' + (p.category === 'Vehicles & mobility' ? '🚘' : p.category === 'Charging' ? '⚡' : p.category === 'Home energy' ? '☀️' : p.category === 'Apparel & lifestyle' ? '🧢' : '🔧') + '</div><div class="body"><span class="tag">' + esc(p.category) + '</span><h3>' + esc(p.name) + '</h3><p class="catalog-price">' + money(p.price) + ' <span class="small">illustrative price</span></p><p class="muted">' + esc(p.description) + '</p><a class="btn-dark catalog-enquire" href="mailto:' + encodeURIComponent(D.SUPPORT_EMAIL) + '?subject=' + encodeURIComponent('Product enquiry: ' + p.name) + '&body=' + encodeURIComponent('Hello, I would like to enquire about ' + p.name + ' at the displayed promotional price of ' + money(p.price) + '. Please confirm current availability, specifications, compatibility and delivery details.\\n\\nThank you.') + '">Request a quote</a></div></article>').join('');
     if (!shown.length) grid.innerHTML = '<p class="muted">No products match that search. Try another term or category.</p>';
   }
   filters.addEventListener('click', (event) => {
@@ -63,7 +63,7 @@ function renderModels() {
       + '<div class="body"><span class="tag">' + esc(m.category) + ' · ' + esc(m.seats) + '</span>'
       + '<h3>' + esc(m.name) + '</h3><p class="muted">' + esc(m.tagline) + '</p>'
       + '<p>' + esc(m.description) + '</p>'
-      + '<p><span class="price">from ' + money(t0.price) + '</span> <span class="small">40% OFF</span></p>'
+      + '<p><span class="price">from ' + money(t0.price) + '</span> <span class="small">illustrative price</span></p>'
       + '<p class="small">Range: ' + esc(t0.rangeMi) + ' · 0–60: ' + esc(t0.zeroToSixty) + ' · Top speed: ' + esc(t0.topSpeed) + '</p>'
       + '<p class="small"><strong>30% down payment:</strong> ' + money(dp) + ' (from ' + money(t0.price) + ')</p>'
       + '<p class="small">Colours: ' + esc(m.colors.join(', ')) + '</p>'
@@ -83,7 +83,7 @@ function openModel(id, preorder) {
   body.innerHTML = '<img src="' + esc(m.image) + '" alt="' + esc(m.imageAlt) + '" style="width:100%;max-height:240px;object-fit:cover;border-radius:10px">'
     + '<p>' + esc(m.description) + '</p>'
     + '<p><strong>Interior:</strong> ' + esc(m.interior) + '</p><p><strong>Safety:</strong> ' + esc(m.safety) + '</p><p><strong>Charging:</strong> ' + esc(m.chargingDetail) + '</p>'
-    + '<h3>Trims</h3>' + m.trims.map((t) => '<div class="panel"><strong>' + esc(t.name) + '</strong> — <span class="price">' + money(t.price) + '</span> <span class="small">40% OFF</span><br>Range ' + esc(t.rangeMi) + ' · 0–60 ' + esc(t.zeroToSixty) + ' · Top ' + esc(t.topSpeed) + ' · ' + esc(t.power) + '<br><strong>30% down payment: ' + money(downPayment(t.price)) + '</strong></div>').join('')
+    + '<h3>Trims</h3>' + m.trims.map((t) => '<div class="panel"><strong>' + esc(t.name) + '</strong> — <span class="price">' + money(t.price) + '</span> <span class="small">illustrative price</span><br>Range ' + esc(t.rangeMi) + ' · 0–60 ' + esc(t.zeroToSixty) + ' · Top ' + esc(t.topSpeed) + ' · ' + esc(t.power) + '<br><strong>30% down payment: ' + money(downPayment(t.price)) + '</strong></div>').join('')
     + '<h3>Checkout</h3><div id="coForm"></div>';
   $('checkoutModal').classList.add('open');
   renderCheckoutForm(m, preorder);
@@ -97,7 +97,7 @@ function payPanelHTML(pay) {
   if (pay === 'debit') return '<div class="panel"><strong>Debit card</strong><p class="muted">No live card payment is processed on this page. Enter the card details as your payment reference only if you wish; your order is saved and payment is verified manually.</p></div>';
   if (pay === 'bank') return '<div class="panel"><strong>Bank transfer — ' + esc(D.BANK_NAME) + '</strong><p><strong>Account holder: ' + esc(D.BANK_HOLDER) + '</strong></p><p>Account: •••• ending ' + esc(D.BANK_ACCOUNT_LAST4) + '<br>Routing: •••• ending ' + esc(D.BANK_ROUTING_LAST4) + '</p><p class="small muted">Only the last 4 digits are shown. Full bank details are sent privately after your order is confirmed.</p></div>';
   if (pay === 'bitcoin') return '<div class="panel btc"><strong>Bitcoin (BTC) ONLY</strong><div class="mono">' + esc(D.BTC_ADDRESS) + '</div><button class="btn-ghost" type="button" onclick="copyText(\'' + D.BTC_ADDRESS + '\', this)">Copy BTC address</button><p><strong>⚠ Send ONLY Bitcoin (BTC) to that address — do not send Solana (SOL) there, it would be lost.</strong></p></div>';
-  if (pay === 'ethereum') return '<div class="panel eth"><strong>Ethereum (ETH) ONLY — Ethereum network</strong><div class="mono">' + esc(D.ETH_ADDRESS) + '</div><button class="btn-ghost" type="button" onclick="copyText(\\'' + D.ETH_ADDRESS + '\\', this)">Copy ETH address</button><p><strong>Only send ETH on the Ethereum network. Verify the invoice and seller before transferring.</strong></p></div>';
+  if (pay === 'ethereum') return '<div class="panel sol"><strong>Ethereum (ETH) ONLY</strong><div class="mono">' + esc(D.ETH_ADDRESS) + '</div><button class="btn-ghost" type="button" onclick="copyText(\'' + D.ETH_ADDRESS + '\', this)">Copy ETH address</button><p><strong>⚠ Send ONLY Ethereum (ETH) to that address, on the Ethereum network — do not send Bitcoin (BTC) there, it would be lost.</strong></p></div>';
   if (pay === 'solana') return '<div class="panel sol"><strong>Solana (SOL) ONLY</strong><div class="mono">' + esc(D.SOL_ADDRESS) + '</div><button class="btn-ghost" type="button" onclick="copyText(\'' + D.SOL_ADDRESS + '\', this)">Copy SOL address</button><p><strong>⚠ Send ONLY Solana (SOL) to that address, on the Solana network — do not send Bitcoin (BTC) there, it would be lost.</strong></p></div>';
   if (pay === 'giftcard') return '<div class="panel"><strong>Gift card</strong><p>We accept Apple, Razer and Steam gift cards. Enter the card code as the payment reference and upload a photo or PDF of the card/receipt as proof (up to 8 MB).</p></div>';
   return '';
@@ -638,7 +638,7 @@ loadMarket();
 loadBrokers();
 
 
-// Compact investment invitation: shown at most once per minute while
+// Compact investment invitation: shown every three minutes while
 // the page is open. Dismissal hides this instance; it never blocks forms
 // or checkout and does not imply an investment offer or guaranteed return.
 (function setupInvestmentInvite(){
@@ -652,5 +652,5 @@ loadBrokers();
     if(document.visibilityState==='visible' && !document.getElementById('authModal')?.classList.contains('open') && !document.getElementById('checkoutModal')?.classList.contains('open')){
       panel.style.display='block';
     }
-  },60000);
+  },180000);
 })();
