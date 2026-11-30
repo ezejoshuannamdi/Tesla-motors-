@@ -1,6 +1,6 @@
 window.TESLA_DATA = {
   "SUPPORT_EMAIL": "teslamotorofficial@gmail.com",
-  "HQ_ADDRESS": "1 Tesla Road, Austin, TX 78725, USA",
+  "HQ_ADDRESS": "Independent online portal — no Tesla corporate affiliation",
   "BANK_NAME": "",
   "BANK_HOLDER": "",
   "BANK_ACCOUNT_LAST4": "",
