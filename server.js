@@ -528,7 +528,7 @@ async function sendVerificationEmail(email, code) {
 
 // ---- Admin email alerts ----
 // After a customer order or request is saved, an alert email goes to
-// Robert (ADMIN_EMAIL) through the same sendEmail helper as the
+// the configured support email address through the same sendEmail helper as the
 // verification codes (SendGrid first, Resend second, SMTP last).
 // Alerts are fire-and-forget: the send is started after the record is
 // saved and the response to the customer is already being returned, so
@@ -546,9 +546,9 @@ function notifyAdmin(type, reference, details) {
     ...details,
     'Date/time: ' + new Date().toISOString(),
     '',
-    'See the full record in the Admin Panel (sign in as ' + ADMIN_EMAIL + ').',
+    'See the full record in the Admin Panel (sign in with the configured admin account).',
   ];
-  sendEmail(ADMIN_EMAIL, subject, lines.join('\n')).then((r) => {
+  sendEmail(process.env.SUPPORT_EMAIL || CATALOG.SUPPORT_EMAIL, subject, lines.join('\n')).then((r) => {
     if (r && !r.sent) console.log('[tesla-app] Admin alert not sent (' + type + ' ' + reference + '): ' + r.detail);
     else console.log('[tesla-app] Admin alert sent (' + type + ' ' + reference + ').');
   }).catch((e) => console.log('[tesla-app] Admin alert failed (' + type + ' ' + reference + '): ' + e.message));
