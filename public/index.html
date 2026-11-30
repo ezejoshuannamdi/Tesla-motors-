@@ -1,0 +1,280 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>TESLA MOTORS — Showcase for Robert</title>
+<link rel="stylesheet" href="styles.css">
+<link rel="stylesheet" href="theme.css">
+</head>
+<body>
+<header>
+  <div class="nav">
+    <span class="brand">TESLA MOTORS</span>
+    <a href="#models">Models</a><a href="#catalog">Catalogue</a><a href="#test-drive">Test drive</a><a href="#compare">Compare</a><a href="#energy">Energy</a><a href="#market">Stocks &amp; Tokens</a>
+    <a href="#invest">Invest</a><a href="#sales-upgrades">New upgrades</a><a href="#family">Family Support</a><a href="#settings">Settings</a>
+    <span class="spacer"></span>
+    <span id="authState" class="small muted"></span>
+    <button class="btn-red" id="signupBtn" type="button">Sign up</button>
+    <button class="btn-ghost" id="signinBtn" type="button">Sign in</button>
+    <button class="btn-ghost" id="dashBtn" type="button" style="display:none">Dashboard</button>
+    <button class="btn-ghost" id="adminBtn" type="button" style="display:none">Admin</button>
+    <button class="btn-ghost" id="signoutBtn" type="button" style="display:none">Sign out</button>
+  </div>
+</header>
+<main>
+  <div class="carousel" id="heroCarousel" aria-label="Featured Tesla cars and energy">
+    <div class="slides" id="heroSlides">
+      <div class="slide active"><img src="assets/hero.jpg" alt="Tesla cars"><div class="slide-text"><h2>Tesla, at showcase pricing — except the Roadster</h2><p>Every car except the Roadster is showcase pricing its original price in this showcase. Direct on-site checkout — no live card payment is processed on this page.</p><button class="btn-red" type="button" onclick="document.getElementById('models').scrollIntoView()">Browse the models</button></div></div>
+      <div class="slide"><img src="assets/model3.jpg" alt="Red Tesla Model 3"><div class="slide-text"><h2>Model 3 — from $23,178</h2><p>The everyday electric sedan, refreshed. showcase pricing its original $38,630.</p><button class="btn-red" type="button" onclick="openModel('model-3')">View Model 3 &amp; checkout</button></div></div>
+      <div class="slide"><img src="assets/modely.jpg" alt="Tesla Model Y"><div class="slide-text"><h2>Model Y — from $24,978</h2><p>The family crossover that outsells everything. showcase pricing its original $41,630.</p><button class="btn-red" type="button" onclick="openModel('model-y')">View Model Y &amp; checkout</button></div></div>
+      <div class="slide"><img src="assets/models.jpg" alt="Tesla Model S"><div class="slide-text"><h2>Model S — $57,978</h2><p>The flagship luxury sedan. showcase pricing its original $96,630.</p><button class="btn-red" type="button" onclick="openModel('model-s')">View Model S &amp; checkout</button></div></div>
+      <div class="slide"><img src="assets/modelx.png" alt="Tesla Model X"><div class="slide-text"><h2>Model X — $60,978</h2><p>The SUV with Falcon Wing doors. showcase pricing its original $101,630.</p><button class="btn-red" type="button" onclick="openModel('model-x')">View Model X &amp; checkout</button></div></div>
+      <div class="slide"><img src="assets/cybertruck.jpg" alt="Tesla Cybertruck"><div class="slide-text"><h2>Cybertruck — $43,341</h2><p>Stainless steel. Steer-by-wire. Built for anything. showcase pricing its original $72,235.</p><button class="btn-red" type="button" onclick="openModel('cybertruck')">View Cybertruck &amp; checkout</button></div></div>
+      <div class="slide"><img src="assets/roadster.jpg" alt="Tesla Roadster"><div class="slide-text"><h2>Roadster — $400,000</h2><p>The quickest car in the world — Tesla-announced figures. Pre-order and Invest options.</p><button class="btn-red" type="button" onclick="openModel('roadster', true)">Pre-order Roadster</button></div></div>
+      <div class="slide"><img src="assets/semi.jpg" alt="Tesla Semi"><div class="slide-text"><h2>Semi — $156,000</h2><p>The electric Class 8 truck. showcase pricing its original $260,000.</p><button class="btn-red" type="button" onclick="openModel('semi')">View Semi &amp; checkout</button></div></div>
+      <div class="slide"><img src="assets/charging.jpg" alt="Tesla Supercharger"><div class="slide-text"><h2>Supercharging — up to 250 kW</h2><p>Roughly 175–200 miles added in 15 minutes, on a network of about 9,007 stations worldwide.</p><button class="btn-red" type="button" onclick="document.getElementById('charging').scrollIntoView()">Charging &amp; Energy</button></div></div>
+      <div class="slide"><img src="assets/powerwall.jpg" alt="Tesla Powerwall"><div class="slide-text"><h2>Tesla Energy — Solar &amp; Powerwall</h2><p>Power your home with the sun and store it for the night. Powerwall: 13.5 kWh of home storage.</p><button class="btn-red" type="button" onclick="document.getElementById('energy').scrollIntoView()">Explore Tesla Energy</button></div></div>
+    </div>
+    <button class="car-arrow prev" type="button" id="carPrev" aria-label="Previous slide">‹</button>
+    <button class="car-arrow next" type="button" id="carNext" aria-label="Next slide">›</button>
+    <div class="car-dots" id="carDots"></div>
+  </div>
+  <section id="catalog"><h2>Explore the Tesla product catalogue</h2><p class="muted">Browse 100 catalogue entries across five categories: vehicles &amp; mobility, charging, vehicle accessories, home energy, and apparel &amp; lifestyle. This is an independent product showcase, not an official Tesla store. Confirm current specifications, prices, availability and compatibility directly with Tesla before making a purchase.</p><div class="catalog-tools"><input id="catalogSearch" type="search" placeholder="Search the 100 products…" aria-label="Search catalogue"><div id="catalogFilters" class="tabs" aria-label="Filter catalogue"></div></div><p id="catalogCount" class="small muted" aria-live="polite"></p><div class="grid" id="catalogGrid"></div></section>
+
+  <section id="models"><h2>Models</h2><div class="grid" id="modelGrid"></div></section>
+
+  <section id="test-drive">
+    <h2>Request a test drive</h2>
+    <p class="muted">Send a test-drive enquiry for a Tesla model. This independent website cannot confirm Tesla inventory, reserve a vehicle, or create an official Tesla appointment. Your request will be emailed to the site operator for follow-up.</p>
+    <div class="panel">
+      <form id="testDriveForm">
+        <label for="tdModel">Tesla model</label>
+        <select id="tdModel" required>
+          <option value="">Choose a model</option>
+          <option>Model 3</option><option>Model Y</option><option>Model S</option>
+          <option>Model X</option><option>Cybertruck</option><option>Semi</option><option>Roadster</option>
+        </select>
+        <label for="tdName">Full name</label><input id="tdName" autocomplete="name" required maxlength="100">
+        <label for="tdEmail">Email address</label><input id="tdEmail" type="email" autocomplete="email" required maxlength="160">
+        <label for="tdPhone">Phone number</label><input id="tdPhone" type="tel" autocomplete="tel" required maxlength="40">
+        <label for="tdLocation">Preferred test-drive location (city / region)</label><input id="tdLocation" required maxlength="160" placeholder="City, state or region">
+        <label for="tdDate">Preferred date</label><input id="tdDate" type="date" required>
+        <label for="tdTime">Preferred time</label><select id="tdTime" required><option value="">Choose a time</option><option>Morning (9 AM–12 PM)</option><option>Afternoon (12 PM–4 PM)</option><option>Evening (4 PM–6 PM)</option></select>
+        <label for="tdNotes">Additional details (optional)</label><textarea id="tdNotes" rows="3" maxlength="1000" placeholder="Preferred trim, questions, accessibility needs…"></textarea>
+        <input id="tdWebsite" type="text" tabindex="-1" autocomplete="off" aria-hidden="true" style="position:absolute;left:-9999px;width:1px;height:1px">
+        <button class="btn-red btn-big" type="submit" id="tdSubmit">Send test-drive enquiry</button>
+        <p id="tdMsg" class="small muted" role="status" aria-live="polite"></p>
+      </form>
+    </div>
+  </section>
+
+  <section id="compare"><h2>Compare all models</h2><div id="compareTable" style="overflow-x:auto"></div></section>
+
+  <section id="charging"><h2>Charging</h2>
+    <div class="panel"><h3>Supercharging</h3><p class="muted">Most models Supercharge at up to 250 kW — roughly 175–200 miles added in 15 minutes. Cybertruck reaches up to 325 kW on V4 cabinets. The network has about 9,007 stations and 85,000+ connectors worldwide (as of 1 Oct 2026). Home charging on a Wall Connector adds up to 44 miles of range per hour.</p>
+    <img src="assets/charging.jpg" alt="Tesla Supercharger" style="width:100%;max-height:260px;object-fit:cover;border-radius:10px"></div>
+  </section>
+
+  <section id="energy"><h2>Tesla Energy — Solar &amp; Powerwall</h2>
+    <p class="muted">Power your home with the sun and store it for the night — or for an outage. Prices below are estimates only.</p>
+    <div class="grid">
+      <div class="card"><img src="assets/charging.jpg" alt="Tesla Solar Panels on a roof"><div class="body">
+        <h3>Solar Panels</h3>
+        <p>Residential solar panels that turn sunlight into electricity for your home, cutting your grid power use and your electricity bill.</p>
+        <p class="small"><strong>About 400 W per panel</strong> (panel output varies by model and conditions) · System sizes from a few panels up to a full roof — sized to your home and your electricity use · <strong>25-year panel warranty</strong></p>
+        <p class="small muted">Panels are mounted on your existing roof and wired into your home through an inverter. Best paired with Powerwall so daytime sunshine powers your home at night too.</p>
+        <p><span class="price">from $15,000</span> <span class="small">estimate</span></p>
+        <button class="btn-red" type="button" onclick="openEnergyCheckout('solar-panels')">Buy Solar Panels — checkout</button>
+      </div></div>
+      <div class="card"><img src="assets/powerwall.jpg" alt="Tesla Powerwall home battery"><div class="body">
+        <h3>Solar Roof</h3>
+        <p>Solar roof tiles that replace your whole roof — they look like normal roof tiles, but they generate electricity.</p>
+        <p class="small"><strong>Glass solar tiles + steel roofing tiles</strong> · Replaces the roof entirely, so it is for new roofs or full roof replacements · <strong>25-year tile warranty</strong> · Durable glass tiles, designed to be stronger than standard roofing</p>
+        <p class="small muted">A Solar Roof is a bigger project than panels: the whole roof is rebuilt with solar tiles, so it suits a home that needs a new roof anyway.</p>
+        <p><span class="price">from $50,000</span> <span class="small">estimate</span></p>
+        <button class="btn-red" type="button" onclick="openEnergyCheckout('solar-roof')">Buy Solar Roof — checkout</button>
+      </div></div>
+      <div class="card"><img src="assets/powerwall.jpg" alt="Tesla Powerwall home battery"><div class="body">
+        <h3>Powerwall</h3>
+        <p>The home battery that stores solar energy (or cheap off-peak grid power) and keeps your home running when the grid goes down.</p>
+        <p class="small"><strong>13.5 kWh usable storage</strong> · <strong>11.5 kW continuous power</strong> · Backup during outages — lights, fridge, Wi-Fi and more stay on · Works with solar, and with the grid · <strong>Stack multiple units</strong> for more storage and more power</p>
+        <p class="small muted">One Powerwall covers essentials; two or more cover a whole home, including air conditioning and charging a car at home.</p>
+        <p><span class="price">from $11,500</span> <span class="small">estimate</span></p>
+        <button class="btn-red" type="button" onclick="openEnergyCheckout('powerwall')">Buy Powerwall — checkout</button>
+      </div></div>
+    </div>
+    <div class="panel"><h3>Powerwall + Solar — the combo</h3>
+      <p><strong>Solar panels make power in the day; Powerwall saves it for the night.</strong> Together they mean your home runs on sunshine around the clock: panels charge the Powerwall during the day, the Powerwall powers your home in the evening and through an outage, and any extra solar can go back to the grid where that is available. Add a second Powerwall if you want whole-home backup or faster home charging.</p>
+      <p class="small muted">How it works, in order: 1) Solar Panels or Solar Roof generate electricity in daylight. 2) Your home uses what it needs right away. 3) Extra power charges Powerwall. 4) At night or in an outage, Powerwall discharges to power your home.</p>
+      <p><span class="price">from $26,500</span> <span class="small">estimate</span></p>
+      <button class="btn-red" type="button" onclick="openEnergyCheckout('powerwall-solar')">Buy Powerwall + Solar — checkout</button>
+    </div>
+    <div class="panel"><h3>Get an Energy quote — request only</h3>
+      <p class="muted">Tell us what you want and we will get back to you with a quote. This saves a <strong>request</strong> in your dashboard — no payment is taken, no live ordering.</p>
+      <label>What do you want?</label>
+      <select id="enProduct"><option value="Solar Panels">Solar Panels</option><option value="Solar Roof">Solar Roof</option><option value="Powerwall">Powerwall</option><option value="Powerwall + Solar">Powerwall + Solar (combo)</option></select>
+      <label>Your name</label><input id="enName">
+      <label>Phone</label><input id="enPhone">
+      <label>Home address (for the quote)</label><input id="enAddress">
+      <label>System size you have in mind (optional)</label><input id="enSize" placeholder="e.g. 8 kW of panels, or 2 Powerwalls">
+      <label>Anything else? (optional)</label><input id="enNotes" placeholder="e.g. roof age, monthly electricity bill, backup needs">
+      <button class="btn-red btn-big" type="button" id="enSubmit">Request my Energy quote</button>
+      <p id="enMsg" class="small"></p>
+    </div>
+  </section>
+
+  <section id="market"><h2>Stocks &amp; Tokens</h2>
+    <p class="muted">Live prices when the server can reach Yahoo Finance / CoinGecko; otherwise the last known snapshot, labelled as not live. The TSLA signal is a price-trend label from the last 5 trading days only — not investment advice, no buy/sell recommendation. Requests only — no live trading, no money taken.</p>
+    <p id="marketAsOf" class="small muted"></p>
+    <div class="grid" id="marketGrid"></div>
+    <p><button class="btn-dark" type="button" id="refreshMarket">Refresh prices</button></p>
+  </section>
+
+  <section id="invest"><h2>Investment Options</h2>
+    <p class="muted">From $10. Choose any custom amount at or above the plan minimum. Submitting saves a <strong>request</strong> in your dashboard — no investment is made, no money is taken, and returns are never guaranteed. Values can go down as well as up.</p>
+    <div class="grid" id="planGrid"></div>
+  </section>
+
+  <section id="dashboard" style="display:none"><h2>Your dashboard</h2>
+    <div id="profileBox" class="panel"></div>
+    <h3>Orders</h3><div id="ordersBox"></div>
+    <h3>Stock / token requests</h3><div id="stockBox"></div>
+    <h3>Investment requests</h3><div id="investBox"></div>
+    <h3>Energy requests</h3><div id="energyBox"></div>
+    <h3>Family Support requests</h3><div id="familyBox"></div>
+    <h3>Super Plus subscriptions</h3><div id="subsBox"></div>
+    <h3>Donations</h3><div id="donationsBox"></div>
+  </section>
+
+  <section id="admin" style="display:none"><h2>Admin Panel</h2>
+    <p class="small muted">Only visible to the admin account (robertschmitt587@gmail.com). Shows every customer, order and request in one place. No passwords or card details are ever shown here.</p>
+    <div id="adminOverview" class="panel"><p class="muted">Loading…</p></div>
+    <h3>Customers</h3><div id="adminCustomers"></div>
+    <h3>Family Support requests</h3><div id="adminFamily"><p class="muted">Loading…</p></div>
+    <h3>Customer detail</h3><div id="adminDetail"><p class="muted">Tap a customer to see their profile, addresses, orders and requests.</p></div>
+  </section>
+
+  <section id="family"><h2>Family Support</h2>
+    <div class="panel">
+      <label>Parent / guardian name</label><input id="famName">
+      <label>Email</label><input id="famEmail" type="email">
+      <label>Phone</label><input id="famPhone" type="tel">
+      <label>Number of children</label><input id="famChildren" type="number" min="1" value="1">
+      <label>Children's ages</label><input id="famAges" placeholder="e.g. 3, 7, 12">
+      <label>City</label><input id="famCity">
+      <label>State</label><input id="famState" placeholder="e.g. Michigan">
+      <label>ID type (text only — do not upload ID documents)</label><input id="famIdType" placeholder="e.g. driver's licence, passport">
+      <label>Anything else? (optional)</label><input id="famNotes" placeholder="e.g. what kind of support your family needs">
+      <button class="btn-red btn-big" type="button" id="famSubmit">Send my Family Support request</button>
+      <p id="famMsg" class="small"></p>
+    </div>
+  </section>
+
+  <section id="settings"><h2>Settings</h2>
+    <div class="panel">
+      <h3>Security</h3>
+      <label><input type="checkbox" id="setGuard" style="width:auto"> Security Guard</label><br>
+      <label><input type="checkbox" id="set2fa" style="width:auto"> 2FA auth</label><br>
+      <label>Sign-in method</label>
+      <select id="setMethod"><option value="password">Password</option><option value="face">Face verification</option><option value="fingerprint">Fingerprint</option></select>
+      <button class="btn-dark" type="button" id="saveSettings">Save settings</button>
+      <span id="settingsMsg" class="small muted"></span>
+      <h3>Add app shortcut</h3>
+      <p class="muted">iPhone: Safari → Share → Add to Home Screen. Android: Chrome → menu → Add to Home screen / Install app. Desktop: browser menu → Install / Add to Home screen.</p>
+      <h3>Donate</h3>
+      <div id="donateBox"></div>
+      <h3>App update</h3>
+      <p><button class="btn-ghost" type="button" id="checkUpdate">Check for updates</button> <span id="updateMsg" class="small muted"></span></p>
+    </div>
+    <div class="panel" id="superPlusBox"><h3>★ Super Plus — $5 monthly / $50 annually</h3><div id="superPlusBenefits"></div>
+      <label>Billing period</label>
+      <select id="spPeriod"><option value="monthly">Monthly — $5</option><option value="annual">Annual — $50</option></select>
+      <label>Payment method</label>
+      <select id="spPay"><option value="bitcoin">Bitcoin (BTC)</option><option value="solana">Solana (SOL)</option><option value="ethereum">Ethereum (ETH)</option></select>
+      <div id="spPayPanels"></div>
+      <label>Payment reference (card last 4 / transfer ref / gift card code)</label><input id="spRef">
+      <button class="btn-red btn-big" type="button" id="spCheckout">Subscribe to Super Plus — checkout</button>
+      <p id="spMsg" class="small"></p>
+      <p class="small muted">Checkout uses the same payment methods as car orders. No live card payment is processed on this page.</p>
+    </div>
+    <div class="panel" id="brokersBox"><h3>Connected brokers — Kraken &amp; Robinhood</h3>
+      <p class="muted">Connection support only — <strong>no live trading, no automatic trades, no money movement.</strong> Stock/token requests on this site are saved for Robert to place manually. Live crypto prices below come from Kraken and Robinhood public APIs (no key needed); the account balance check is admin-only and needs an API key.</p>
+      <div id="brokerStatus"><p class="muted">Loading broker status…</p></div>
+      <div id="brokerPrices"></div>
+      <p><button class="btn-dark" type="button" id="refreshBrokers">Refresh broker prices</button> <span id="brokerMsg" class="small muted"></span></p>
+      <p class="small muted">Add your API keys in Render (Environment) to connect: KRAKEN_API_KEY + KRAKEN_API_SECRET, ROBINHOOD_API_KEY + ROBINHOOD_API_SECRET. Never send keys in chat or email.</p>
+    </div>
+  </section>
+
+  <section id="support"><h2>Support</h2>
+    <div class="panel"><p>Email support: <a href="mailto:teslamotorofficial@gmail.com">teslamotorofficial@gmail.com</a></p>
+    <p>Headquarters: 1 Tesla Road, Austin, TX 78725, USA</p>
+    <p class="muted">Use the red Support button at the bottom right to ask the support bot about prices, payment options, receipts, down payments, stocks/tokens, Settings and Super Plus.</p></div>
+  </section>
+</main>
+
+<section id="sales-upgrades"></section>
+
+<button id="botBtn" type="button">💬 Support</button>
+<div id="botPanel">
+  <div style="padding:12px;border-bottom:1px solid #eee;font-weight:800">Support bot <span class="small muted">— answers from this site's information</span></div>
+  <div id="botLog"></div>
+  <div class="row"><input id="botInput" placeholder="Ask about prices, payments, receipts…" style="margin:0"><button class="btn-red" type="button" id="botSend">Send</button></div>
+</div>
+
+<div class="modal" id="authModal"><div class="box">
+  <h2 id="authTitle">Sign up</h2>
+  <div id="authSteps">
+    <p><strong>Step 1 — Details</strong></p>
+    <label>Name</label><input id="auName" autocomplete="name">
+    <label>Email</label><input id="auEmail" type="email" autocomplete="email">
+    <label>Phone</label><input id="auPhone" type="tel" autocomplete="tel">
+    <label>Password (at least 6 characters)</label><input id="auPass" type="password" autocomplete="new-password">
+    <p><strong>Step 2 — Verify email</strong></p>
+    <button class="btn-red btn-big" type="button" id="reqCode">Verify my email — get my code</button>
+    <p id="codeMsg" class="small muted">We email a 6-digit code to your address from teslamotorofficial@gmail.com. It expires in 15 minutes. The code is only in that email and is never shown on this site.</p>
+    <p id="spamNotice" class="notice" style="display:none">Didn't see the code? Check your Spam folder — the email comes from teslamotorofficial@gmail.com. Mark it 'Not spam' and add teslamotorofficial@gmail.com to your contacts, so future codes land in your inbox. <button class="btn-ghost" type="button" id="spamDismiss">Dismiss</button></p>
+    <button class="btn-ghost btn-big" type="button" id="resendCode">Resend code</button>
+    <label>6-digit code</label><input id="auCode" inputmode="numeric" maxlength="6">
+    <button class="btn-dark btn-big" type="button" id="confirmCode">Confirm code — verify my email</button>
+    <p id="step3"><strong>Step 3 — Create account</strong></p>
+    <button class="btn-red btn-big" type="button" id="createAccount">Create my account</button>
+    <p id="authMsg" class="small"></p>
+    <p><button class="btn-dark btn-big" type="button" id="switchToSignin" style="display:none">An account already exists — tap here to Sign in instead</button></p>
+    <p><button class="btn-ghost" type="button" id="closeAuth">Close</button></p>
+  </div>
+</div></div>
+
+<div class="modal" id="familyPopup"><div class="box">
+  <h2>Welcome — need Family Support?</h2>
+  <p>Your account is created. If your family needs support, you can send a <strong>Family Support request</strong> — it is a request only: <strong>no payment is promised and no fee is charged.</strong></p>
+  <p class="small muted">Robert reviews each request and updates its status (Received → Reviewing → Approved / Declined), which you can follow in your dashboard. Questions: teslamotorofficial@gmail.com.</p>
+  <button class="btn-red btn-big" type="button" id="famPopupOpen">Open the Family Support form</button>
+  <p><button class="btn-ghost" type="button" id="famPopupDismiss">Not now</button></p>
+</div></div>
+
+<div class="modal" id="checkoutModal"><div class="box">
+  <h2 id="coTitle">Checkout</h2>
+  <div id="coBody"></div>
+  <p><button class="btn-ghost" type="button" id="closeCheckout">Close</button></p>
+</div></div>
+
+
+<div id="investmentInvite" role="dialog" aria-label="Investment invitation" aria-live="polite" style="display:none;position:fixed;right:16px;bottom:76px;z-index:95;width:min(340px,calc(100vw - 32px));background:#fff;color:#111;border:1px solid #e82127;box-shadow:0 8px 28px rgba(0,0,0,.25);padding:14px 16px;border-radius:8px">
+  <button id="investmentInviteClose" type="button" aria-label="Close" style="float:right;background:transparent;color:#555;padding:2px 8px">×</button>
+  <strong style="display:block;margin:0 24px 8px 0">TESLA MOTORS</strong>
+  <p style="margin:0 0 12px;font-size:14px">Do you wish to invest in TESLA MOTORS and SpaceX projects?</p>
+  <div style="display:flex;gap:8px"><button id="investmentInviteExplore" class="btn-red" type="button">Explore</button><button id="investmentInviteLater" class="btn-ghost" type="button">Not now</button></div>
+  <p style="margin:8px 0 0;font-size:11px;color:#666">Investment opportunities are subject to verification and risk disclosure. This invitation is not an offer or endorsement by Tesla, Inc. or SpaceX.</p>
+</div>
+
+<footer>
+  <p><strong>TESLA</strong> — Support: <a href="mailto:teslamotorofficial@gmail.com">teslamotorofficial@gmail.com</a> · 1 Tesla Road, Austin, TX 78725, USA</p>
+  <p class="disclaimer">Important: This is an independent demonstration and enquiry website, not an official Tesla, Inc. website and not endorsed by Tesla, Inc. Catalogue entries are for product enquiries only; availability, specifications, prices, delivery and any relationship to Tesla must be independently confirmed before purchase. Orders, stock/token requests, investments and subscriptions submitted here are requests only; this site does not process live payments or execute trades. Payment verification, email verification and fulfilment depend on the services configured by the site operator. Support: teslamotorofficial@gmail.com.</p>
+</footer>
+<script src="data.js"></script>
+<script src="app.js"></script>
+<script src="upgrades.js" defer></script>
+</body>
+</html>

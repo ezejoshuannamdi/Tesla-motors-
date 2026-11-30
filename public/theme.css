@@ -1,0 +1,142 @@
+/* TESLA INT'L — black, white and red visual refresh. Additive theme layer. */
+:root{
+  --red:#e82127;
+  --dark:#080808;
+  --grey:#666;
+  --light:#f5f5f5;
+  color-scheme:light;
+}
+html,body{background:#080808!important;color:#f7f7f7!important}
+body{background:linear-gradient(180deg,#050505 0%,#111 52%,#080808 100%)!important}
+header{background:#050505!important;border-bottom:2px solid #e82127!important}
+.nav a,.brand{color:#fff!important}
+.nav a:hover{color:#e82127!important}
+main{color:#fff}
+h1,h2,h3,h4{color:#fff}
+h2{border-left:4px solid #e82127;padding-left:12px}
+section{margin-top:24px}
+.card,.panel,.upgrade-card,.modal .box{
+  background:#fff!important;color:#111!important;
+  border:1px solid #e82127!important;
+  box-shadow:0 8px 24px rgba(0,0,0,.28)!important
+}
+.card h1,.card h2,.card h3,.panel h1,.panel h2,.panel h3,
+.upgrade-card h1,.upgrade-card h2,.upgrade-card h3{color:#111!important}
+.card p,.panel p,.upgrade-card p,.card label,.panel label{color:#262626}
+.muted,.small.muted,.upgrade-muted{color:#5d5d5d!important}
+.notice{background:#fff!important;color:#111!important;border:2px solid #e82127!important}
+.notice strong{color:#c81019}
+input,select,textarea{background:#fff!important;color:#111!important;border:1px solid #777!important}
+input:focus,select:focus,textarea:focus{outline:2px solid #e82127!important;outline-offset:1px}
+button,.btn-red,.btn-dark,.btn-ghost{border-radius:7px}
+.btn-red{background:#e82127!important;color:#fff!important}
+.btn-dark{background:#080808!important;color:#fff!important;border:1px solid #e82127!important}
+.btn-ghost{background:#fff!important;color:#111!important;border:1px solid #e82127!important}
+.tabs button{background:#fff!important;color:#111!important;border:1px solid #ddd}
+.tabs button.active{background:#080808!important;color:#fff!important;border-color:#e82127}
+.tag,.pill{background:#ffe5e5!important;color:#a30008!important}
+table{background:#fff;color:#111}
+th{background:#080808!important;color:#fff!important}
+td{color:#111}
+footer{background:#050505!important;color:#ddd!important;border-top:2px solid #e82127!important}
+footer a{color:#ff555a}
+#botPanel{background:#fff!important;color:#111!important;border:2px solid #e82127!important}
+#botPanel .row{background:#fff}
+#botLog{color:#111}
+.bubble{background:#f1f1f1!important;color:#111!important}
+.bubble.me{background:#ffe1e1!important}
+.carousel{border:1px solid #e82127}
+#sales-upgrades .upgrade-card{background:#fff!important;color:#111!important}
+#sales-upgrades .upgrade-card a{color:#c81019;font-weight:700}
+@media(max-width:640px){
+ .nav{background:#050505}
+ .nav a{color:#fff!important}
+ .carousel .slide-text{background:linear-gradient(180deg,rgba(0,0,0,0),rgba(0,0,0,.82))}
+}
+
+/* Responsive layout system: phone-first sizing, no clipped content, touch-friendly controls. */
+:root{--page-gutter:clamp(14px,3vw,36px);--content-width:1440px;--surface:#fff;--line:#e6e6e6}
+html{scroll-padding-top:96px;-webkit-text-size-adjust:100%;text-size-adjust:100%}
+body{min-width:320px;overflow-x:hidden}
+img,video,svg,canvas{max-width:100%}
+main{width:min(100%,var(--content-width));padding-left:var(--page-gutter);padding-right:var(--page-gutter);margin-inline:auto}
+header{position:sticky;top:0;z-index:100}
+.nav{width:min(100%,var(--content-width));padding:12px var(--page-gutter);gap:clamp(8px,1.2vw,18px);flex-wrap:wrap}
+.nav a{white-space:nowrap}
+.brand{white-space:nowrap;letter-spacing:.22em}
+.nav button{min-height:42px}
+.hero,.carousel{border-radius:4px;margin:clamp(12px,2vw,24px) 0}
+.carousel .slides{height:clamp(340px,49vw,640px)}
+.carousel .slide img{object-position:center}
+.carousel .slide-text{left:clamp(20px,5vw,72px);bottom:clamp(28px,5vw,64px);right:clamp(20px,5vw,72px);max-width:720px}
+.carousel .slide-text h2{font-size:clamp(27px,4vw,48px);letter-spacing:-.035em;line-height:1.08}
+.carousel .slide-text p{font-size:clamp(14px,1.3vw,17px);max-width:600px}
+h2{font-size:clamp(23px,2.5vw,32px);letter-spacing:-.025em}
+.grid{grid-template-columns:repeat(auto-fit,minmax(min(100%,260px),1fr));gap:clamp(12px,1.6vw,22px)}
+.card{border-radius:3px;box-shadow:none!important}
+.card img{height:clamp(170px,19vw,260px);object-fit:cover}
+.card .body{padding:clamp(14px,1.8vw,24px)}
+.panel{border-radius:3px;box-shadow:none!important;padding:clamp(14px,2vw,24px)}
+button,input,select,textarea{font:inherit}
+button{min-height:42px;touch-action:manipulation}
+input,select,textarea{min-height:44px;max-width:100%}
+table{display:block;max-width:100%;overflow-x:auto;-webkit-overflow-scrolling:touch}
+section{scroll-margin-top:100px}
+#dashboard,#admin{width:100%;min-width:0}
+#dashboard .panel,#admin .panel{min-width:0}
+#ordersBox,#stockBox,#investBox,#energyBox,#familyBox,#subsBox,#donationsBox,
+#adminCustomers,#adminFamily,#adminDetail,#compareTable{max-width:100%;overflow-x:auto}
+#botBtn{min-height:48px;min-width:48px}
+#botPanel{max-height:min(70dvh,620px);padding-bottom:env(safe-area-inset-bottom)}
+footer{padding-left:var(--page-gutter);padding-right:var(--page-gutter)}
+:focus-visible{outline:2px solid var(--red);outline-offset:3px}
+@media(max-width:760px){
+  .nav{display:flex;flex-wrap:nowrap;overflow-x:auto;overflow-y:hidden;scrollbar-width:thin;white-space:nowrap;gap:10px;padding-top:10px;padding-bottom:10px}
+  .nav .spacer{display:none}
+  .nav .brand{font-size:16px;flex:0 0 auto}
+  .nav a{font-size:13px;flex:0 0 auto;padding:8px 2px}
+  .nav button{font-size:12px;padding:9px 12px;flex:0 0 auto}
+  #authState{display:none}
+  .carousel .slides{height:min(72dvh,520px);min-height:330px}
+  .carousel .slide img{object-position:center}
+  .carousel .slide-text{left:18px;right:18px;bottom:42px;padding-top:44px}
+  .carousel .slide-text h2{font-size:clamp(25px,7vw,34px)}
+  .car-arrow{top:43%;width:38px;height:38px}
+  .car-arrow.prev{left:8px}.car-arrow.next{right:8px}
+  .car-dots{bottom:10px}
+  .hero img{height:min(58dvh,380px)}
+  .hero .hero-text{left:16px;right:16px;bottom:16px}
+  .hero h1{font-size:clamp(24px,7vw,34px)}
+  .grid{grid-template-columns:1fr}
+  .card img{height:220px}
+  .btn-big{width:100%}
+  .modal{padding:10px}
+  .modal .box{padding:16px}
+  #botBtn{right:12px;bottom:calc(12px + env(safe-area-inset-bottom))}
+  #botPanel{right:10px;bottom:calc(70px + env(safe-area-inset-bottom));width:calc(100vw - 20px);max-height:68dvh}
+}
+@media(min-width:761px) and (max-width:1100px){
+  .nav{gap:10px}
+  .nav a{font-size:13px}
+  .carousel .slides{height:440px}
+  .grid{grid-template-columns:repeat(2,minmax(0,1fr))}
+}
+@media(prefers-reduced-motion:reduce){
+  *,*::before,*::after{scroll-behavior:auto!important;animation-duration:.01ms!important;animation-iteration-count:1!important;transition-duration:.01ms!important}
+}
+
+/* Dashboard information architecture: clear section labels beside their content on desktop. */
+@media(min-width:900px){
+  #dashboard{display:grid;grid-template-columns:minmax(170px,.28fr) minmax(0,1fr);gap:14px 22px;align-items:start}
+  #dashboard>h2,#dashboard>#profileBox{grid-column:1/-1}
+  #dashboard>h3{grid-column:1;align-self:start;margin:0;padding:16px 14px;background:#fff;color:#111;border:1px solid #e5e5e5;border-left:4px solid #e82127;font-size:15px;letter-spacing:0}
+  #dashboard>div:not(#profileBox){grid-column:2;min-width:0;padding:2px 0}
+  #dashboard>div:not(#profileBox)>.panel{margin:0 0 10px}
+  #dashboard>#profileBox{padding:22px 24px;line-height:1.9}
+}
+@media(max-width:899px){
+  #dashboard{display:block}
+  #dashboard>h3{margin:24px 0 8px;padding:10px 12px;background:#fff;color:#111;border-left:4px solid #e82127;font-size:15px}
+}
+#dashboard .panel{overflow-wrap:anywhere}
+#dashboard .badge{white-space:nowrap}
