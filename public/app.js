@@ -454,6 +454,8 @@ async function loadAdmin() {
       + ' · <strong>Donations:</strong> ' + t.donations + ' (' + money(t.donationAmount) + ')'
       + ' · <strong>Family Support requests:</strong> ' + (t.familySupportRequests || 0)
       + (o.recentOrders.length ? '<h3>Latest orders</h3>' + o.recentOrders.map((x) => '<div class="panel"><strong>' + esc(x.modelName) + ' ' + esc(x.trim) + '</strong> — ' + money(x.price) + '<br>Order: <strong>' + esc(x.id) + '</strong> · ' + esc(x.status) + '<br>Customer: ' + esc(x.userName) + ' (' + esc(x.userEmail) + ')<br>Payment: ' + esc(x.paymentMethod) + ' · Down payment due now: ' + money(x.downPaymentDueNow) + (x.receipt ? '<br>Receipt: ' + esc(x.receipt.filename) : '') + '</div>').join('') : '<p class="muted">No orders yet.</p>');
+    const walletData = await api('/api/admin/wallet-payments');
+    $('adminWalletPayments').innerHTML = walletData.payments.length ? walletData.payments.map((p) => '<div class="panel"><strong>' + esc(p.asset) + ' — ' + Number(p.amount).toLocaleString() + ' ' + esc(p.asset) + '</strong> · ' + esc(p.purpose) + '<br>Customer: ' + esc(p.customerName) + ' (' + esc(p.customerEmail) + ')<br>Reference: <strong>' + esc(p.id) + '</strong> · Status: <strong>' + esc(p.status) + '</strong><br>Transaction hash: <code class="hash-wrap">' + esc(p.txHash) + '</code><br>Submitted: ' + esc(new Date(p.createdAt).toLocaleString()) + (p.reviewedAt ? '<br>Reviewed: ' + esc(new Date(p.reviewedAt).toLocaleString()) : '') + '<br><label>Admin note (optional)</label><input id="wallet-note-' + esc(p.id) + '" maxlength="500" value="' + esc(p.adminNote || '') + '" placeholder="Reason / confirmation details"><div class="row wallet-actions"><button class="btn-dark" type="button" onclick="setWalletPaymentStatus(\\'' + esc(p.id) + '\\', \\'Approved\\')">Approve</button><button class="btn-ghost" type="button" onclick="setWalletPaymentStatus(\\'' + esc(p.id) + '\\', \\'Under review\\')">Under review</button><button class="btn-ghost" type="button" onclick="setWalletPaymentStatus(\\'' + esc(p.id) + '\\', \\'Rejected\\')">Reject</button><span id="wallet-admin-msg-' + esc(p.id) + '" class="small muted"></span></div></div>').join('') : '<p class="muted">No wallet payment submissions yet.</p>';
     const c = await api('/api/admin/customers');
     $('adminCustomers').innerHTML = c.customers.length ? c.customers.map((u) => '<div class="panel"><strong>' + esc(u.name) + '</strong> — ' + esc(u.email) + (u.emailVerified ? ' <span class="badge">Verified</span>' : ' <span class="small">Not verified</span>') + '<br>Phone: ' + esc(u.phone || '—') + ' · Joined: ' + esc(new Date(u.createdAt).toLocaleDateString()) + '<br>Orders: ' + u.counts.orders + ' · Stock/token: ' + u.counts.stockRequests + ' · Investments: ' + u.counts.investments + ' · Super Plus: ' + u.counts.subscriptions + ' · Donations: ' + u.counts.donations + ' · Family Support: ' + (u.counts.familySupportRequests || 0) + '<br><button class="btn-dark" type="button" onclick="loadAdminCustomer(\'' + u.id + '\')">View customer</button></div>').join('') : '<p class="muted">No customers yet.</p>';
     const f = await api('/api/admin/family-support');
@@ -495,6 +497,8 @@ async function loadDashboard() {
     $('profileBox').innerHTML = '<strong>' + esc(j.user.name) + '</strong><br>Email: ' + esc(j.user.email) + ' — ' + (j.user.emailVerified ? '<span class="badge">Verified</span>' : '<span class="small">Not verified</span>') + '<br>Phone: ' + esc(j.user.phone || '—') + (j.user.emailVerified ? '' : '<br><span class="small">Verify your email from the sign-up panel (top right).</span>');
     const list = (arr, fn) => arr.length ? arr.map(fn).join('') : '<p class="muted">Nothing yet.</p>';
     $('ordersBox').innerHTML = list(j.orders, (o) => '<div class="panel"><strong>' + esc(o.modelName) + ' ' + esc(o.trim) + '</strong> ' + (o.preorder ? '(Pre-order) ' : '') + '— ' + money(o.price) + '<br>Order: <strong>' + esc(o.id) + '</strong> · ' + esc(o.status) + '<br>Down payment: ' + money(o.downPayment) + ' · Due now: ' + money(o.downPaymentDueNow) + ' · Balance: ' + money(o.balanceAfterDownPayment) + ' · Strategy: ' + esc(o.downPaymentStrategy) + (o.receipt ? '<br>Receipt: ' + esc(o.receipt.filename) : '') + '</div>');
+    const walletOrders = (j.orders || []).filter((o) => String(o.modelId || '').startsWith('wallet-payment:'));
+    $('walletPaymentsBox').innerHTML = walletOrders.length ? walletOrders.map((o) => '<div class="panel"><strong>' + esc(String(o.modelId).split(':')[1]) + '</strong> · ' + esc(o.trim) + ' · ' + Number(o.price).toLocaleString() + ' ' + esc(String(o.modelId).split(':')[1]) + '<br>Reference: <strong>' + esc(o.id) + '</strong> · <span class="payment-status">' + esc(o.status) + '</span><br>Submitted: ' + esc(new Date(o.createdAt).toLocaleString()) + '</div>').join('') : '<p class="muted">No wallet payments submitted yet.</p>';
     $('stockBox').innerHTML = list(j.stockRequests, (s) => '<div class="panel">' + esc(s.symbol) + ' — $' + Number(s.amount).toLocaleString() + ' · request only</div>');
     $('investBox').innerHTML = list(j.investments, (v) => '<div class="panel">' + esc(v.planName) + ' — $' + Number(v.amount).toLocaleString() + ' · ' + esc(v.duration) + ' · request only</div>');
     $('energyBox').innerHTML = list(j.energyRequests || [], (e) => '<div class="panel"><strong>' + esc(e.product) + '</strong> — Request: <strong>' + esc(e.id) + '</strong><br>' + esc(e.address || '') + (e.systemSize ? ' · ' + esc(e.systemSize) : '') + '<br><span class="muted">Request only — no payment taken. We will get back to you with a quote.</span></div>');
@@ -726,3 +730,47 @@ loadBrokers();
     }
   },180000);
 })();
+
+
+// Wallet payments: submissions are recorded in the customer dashboard and
+// require an administrator to independently verify the blockchain transfer.
+(function setupWalletPayments() {
+  const addresses = { BTC: D.BTC_ADDRESS, ETH: D.ETH_ADDRESS, SOL: D.SOL_ADDRESS };
+  [['btcWalletAddress','BTC'],['ethWalletAddress','ETH'],['solWalletAddress','SOL']].forEach(([id,asset]) => {
+    const el = $(id); if (el) el.textContent = addresses[asset] || 'Wallet address not configured';
+  });
+  [['copyBtcWallet','BTC'],['copyEthWallet','ETH'],['copySolWallet','SOL']].forEach(([id,asset]) => {
+    const btn = $(id); if (btn) btn.onclick = () => copyText(addresses[asset] || '', btn);
+  });
+  const submit = $('walletSubmit');
+  if (submit) submit.onclick = async () => {
+    if (!currentUser) { $('walletMsg').textContent = 'Please sign in before submitting payment proof.'; openAuth('signin'); return; }
+    const asset = $('walletAsset').value;
+    const amount = Number($('walletAmount').value);
+    const txHash = $('walletTxHash').value.trim();
+    const msg = $('walletMsg');
+    if (!Number.isFinite(amount) || amount <= 0 || !txHash) { msg.textContent = 'Enter a valid coin amount and transaction hash.'; return; }
+    submit.disabled = true; submit.textContent = 'Submitting…'; msg.textContent = '';
+    try {
+      const result = await api('/api/wallet-payments', { method: 'POST', body: JSON.stringify({
+        asset, purpose: $('walletPurpose').value, amount, txHash
+      }) });
+      msg.textContent = result.message + ' Reference: ' + result.reference;
+      $('walletAmount').value = ''; $('walletTxHash').value = '';
+      await loadDashboard();
+    } catch (e) { msg.textContent = e.message; }
+    finally { submit.disabled = false; submit.textContent = 'Submit for manual approval'; }
+  };
+})();
+window.setWalletPaymentStatus = async function(id, status) {
+  if (!isAdmin()) return;
+  const msg = $('wallet-admin-msg-' + id);
+  const note = $('wallet-note-' + id);
+  try {
+    await api('/api/admin/wallet-payments/' + encodeURIComponent(id), {
+      method: 'PATCH', body: JSON.stringify({ status, adminNote: note ? note.value : '' })
+    });
+    if (msg) msg.textContent = 'Saved: ' + status;
+    await loadAdmin();
+  } catch (e) { if (msg) msg.textContent = e.message; }
+};
