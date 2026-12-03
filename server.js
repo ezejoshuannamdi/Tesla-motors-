@@ -1027,6 +1027,33 @@ async function handleApi(req, res, url) {
     if (user.email !== ADMIN_EMAIL) { sendJson(res, 403, { error: 'Admin only.' }); return false; }
     return true;
   }
+  // Wallet payment submissions are reviewed and approved manually by the admin.
+  if (method === 'GET' && url.pathname === '/api/admin/wallet-payments') {
+    if (!requireAdmin()) return;
+    const payments = db.orders.filter((o) => String(o.modelId || '').startsWith('wallet-payment:'))
+      .sort((a, b) => new Date(b.createdAt) - new Date(a.createdAt))
+      .map((o) => {
+        const customer = db.users.find((u) => u.id === o.userId);
+        return { id: o.id, asset: String(o.modelId).split(':')[1], purpose: o.trim,
+          amount: Number(o.price), txHash: o.paymentReference || '', status: o.status,
+          customerName: customer ? customer.name : '', customerEmail: customer ? customer.email : '',
+          createdAt: o.createdAt, reviewedAt: o.reviewedAt || null, adminNote: o.adminNote || '' };
+      });
+    return sendJson(res, 200, { payments });
+  }
+  if (method === 'PATCH' && /^\\/api\\/admin\\/wallet-payments\\/[^/]+$/.test(url.pathname)) {
+    if (!requireAdmin()) return;
+    const body = await readBody(req);
+    const status = String(body.status || '');
+    if (!['Approved', 'Rejected', 'Under review'].includes(status)) return sendJson(res, 400, { error: 'Choose Approved, Rejected or Under review.' });
+    const item = db.orders.find((o) => o.id === parts[4] && String(o.modelId || '').startsWith('wallet-payment:'));
+    if (!item) return sendJson(res, 404, { error: 'Wallet payment submission not found.' });
+    item.status = status;
+    item.reviewedAt = new Date().toISOString();
+    item.adminNote = String(body.adminNote || '').trim().slice(0, 500);
+    await saveDb();
+    return sendJson(res, 200, { ok: true, payment: { id: item.id, status: item.status, reviewedAt: item.reviewedAt } });
+  }
   if (method === 'GET' && url.pathname === '/api/admin/overview') {
     if (!requireAdmin()) return;
     const sortedOrders = [...db.orders].sort((a, b) => new Date(b.createdAt) - new Date(a.createdAt));
@@ -1184,6 +1211,47 @@ async function handleApi(req, res, url) {
       familySupportRequests: own(db.familySupportRequests || []).map(userFamilySupport),
       settings: db.settings[user.id] || null,
     });
+  }
+  if (method === 'POST' && url.pathname === '/api/wallet-payments') {
+    const body = await readBody(req);
+    const asset = String(body.asset || '').toUpperCase();
+    const purpose = String(body.purpose || '').trim();
+    const amount = Number(body.amount);
+    const txHash = String(body.txHash || '').trim();
+    const validAssets = ['BTC', 'ETH', 'SOL'];
+    const validPurposes = ['Deposit', 'Transfer', 'Investment funding', 'Order payment', 'Other'];
+    if (!validAssets.includes(asset)) return sendJson(res, 400, { error: 'Choose BTC, ETH or SOL.' });
+    if (!validPurposes.includes(purpose)) return sendJson(res, 400, { error: 'Choose a valid payment purpose.' });
+    if (!Number.isFinite(amount) || amount <= 0 || amount > 1000000000) return sendJson(res, 400, { error: 'Enter a valid amount greater than zero.' });
+    if (txHash.length < 16 || txHash.length > 180 || !/^[a-zA-Z0-9]+$/.test(txHash)) return sendJson(res, 400, { error: 'Enter the transaction hash / transfer reference.' });
+    const duplicate = db.orders.some((o) => String(o.modelId || '').startsWith('wallet-payment:') && o.paymentReference === txHash);
+    if (duplicate) return sendJson(res, 409, { error: 'This transaction hash has already been submitted.' });
+    const item = {
+      id: uid('PAY'), modelId: 'wallet-payment:' + asset, modelName: 'Wallet payment (' + asset + ')',
+      trim: purpose, price: amount, originalPrice: null, preorder: false,
+      paymentMethod: asset.toLowerCase(), paymentReference: txHash, billingName: user.name || '',
+      deliveryAddress: '', phone: user.phone || '', downPaymentStrategy: 'manual-review',
+      downPayment: amount, downPaymentDueNow: amount, downPaymentRemaining: 0,
+      balanceAfterDownPayment: 0, instalments: null, status: 'Pending manual review', receipt: null,
+      userId: user.id, createdAt: new Date().toISOString(),
+    };
+    db.orders.push(item); await saveDb();
+    notifyAdmin('Wallet payment for manual review', item.id, [
+      'Customer: ' + (user.name || '') + ' (' + user.email + ')',
+      'Asset: ' + asset, 'Purpose: ' + purpose, 'Amount: ' + amount + ' ' + asset,
+      'Transaction hash: ' + txHash,
+      'Status: Pending manual review — do not credit until independently checked.',
+    ]);
+    return sendJson(res, 201, { ok: true, reference: item.id, status: item.status,
+      message: 'Payment proof submitted. Your account will only be updated after an administrator verifies and approves it.' });
+  }
+  if (method === 'GET' && url.pathname === '/api/wallet-payments') {
+    const payments = own(db.orders).filter((o) => String(o.modelId || '').startsWith('wallet-payment:')).map((o) => ({
+      id: o.id, asset: String(o.modelId).split(':')[1], purpose: o.trim,
+      amount: Number(o.price), status: o.status, createdAt: o.createdAt,
+      reviewedAt: o.reviewedAt || null, adminNote: o.adminNote || '',
+    }));
+    return sendJson(res, 200, { payments });
   }
   // Tesla Energy quote / request — request only, no payment, no live ordering.
   if (method === 'POST' && url.pathname === '/api/energy-requests') {
