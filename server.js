@@ -1413,6 +1413,12 @@ async function saveReceipt(req, res, record, kind) {
   record.receipt = receipt;
   record.status = kind === 'order' ? 'Receipt uploaded - payment being verified' : 'Receipt uploaded - subscription payment being verified';
   db.receipts.push({ id: record.id, kind, ...receipt }); await saveDb();
+  notifyAdmin('Payment receipt uploaded', record.id, [
+    'Record type: ' + kind,
+    'Receipt file: ' + filename,
+    'Receipt type: ' + mime,
+    'Amount/payment status: submitted for manual verification',
+  ]);
   return sendJson(res, 200, { ok: true, receipt });
 }
 
