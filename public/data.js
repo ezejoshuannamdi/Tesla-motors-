@@ -1,5 +1,5 @@
 window.TESLA_DATA = {
-  "SUPPORT_EMAIL": "teslamotorofficial@gmail.com",
+  "SUPPORT_EMAIL": "teslamotoroffical@gmail.com",
   "HQ_ADDRESS": "Independent online portal — no Tesla corporate affiliation",
   "BANK_NAME": "",
   "BANK_HOLDER": "",
