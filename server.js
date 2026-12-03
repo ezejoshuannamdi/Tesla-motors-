@@ -478,7 +478,7 @@ async function sendEmail(email, subject, text, replyTo) {
 
   // 2. SendGrid (preferred on Render — sends to any email address)
   if (process.env.SENDGRID_API_KEY) {
-    const from = process.env.EMAIL_FROM || 'teslamotorofficial@gmail.com';
+    const from = process.env.EMAIL_FROM || 'teslamotoroffical@gmail.com';
     const ctrl = new AbortController();
     const timer = setTimeout(() => ctrl.abort(), 15000);
     try {
@@ -537,7 +537,7 @@ async function sendEmail(email, subject, text, replyTo) {
   if (!process.env.SMTP_HOST || !process.env.SMTP_USER || !process.env.SMTP_PASS) {
     return { sent: false, status: 'not_configured', detail: 'No email sender is configured, so no email was sent. Set SENDGRID_API_KEY (preferred on Render) or RESEND_API_KEY, or SMTP_HOST, SMTP_USER and SMTP_PASS, or use ALLOW_DEV_CODE=true locally.' };
   }
-  const from = process.env.EMAIL_FROM || process.env.SMTP_USER || 'teslamotorofficial@gmail.com';
+  const from = process.env.EMAIL_FROM || process.env.SMTP_USER || 'teslamotoroffical@gmail.com';
   let nodemailer;
   try { nodemailer = require('nodemailer'); } catch (e) { return { sent: false, status: 'failed', detail: 'nodemailer is not installed; run npm install.' }; }
   try {
@@ -895,10 +895,10 @@ async function handleApi(req, res, url) {
     recent.push(now); supportEnquiryAttempts.set(ip, recent);
     const subject = 'Website sales enquiry — ' + interest;
     const content = ['A new customer enquiry was submitted on TESLA INTL.', '', 'Name: ' + name, 'Reply email: ' + email, 'Interested in: ' + interest, '', 'Message:', message, '', 'Received: ' + new Date(now).toISOString()].join('\n');
-    const result = await sendEmail(process.env.SUPPORT_EMAIL || 'teslamotorofficial@gmail.com', subject, content, email);
+    const result = await sendEmail(process.env.SUPPORT_EMAIL || 'teslamotoroffical@gmail.com', subject, content, email);
     if (!result || !result.sent) {
       console.error('[tesla-app] Support enquiry email was not sent:', result && result.detail ? result.detail : 'unknown email error');
-      return sendJson(res, 503, { error: 'Your enquiry could not be emailed right now. Please try again later or contact teslamotorofficial@gmail.com directly.' });
+      return sendJson(res, 503, { error: 'Your enquiry could not be emailed right now. Please try again later or contact teslamotoroffical@gmail.com directly.' });
     }
     return sendJson(res, 200, { ok: true, message: 'Thanks — your enquiry has been sent to our support team.' });
   }
@@ -920,7 +920,7 @@ async function handleApi(req, res, url) {
     const result = await sendVerificationEmail(email, code);
     rec.sendStatus = result.status; rec.sendDetail = result.detail; await saveDb();
     if (!result.sent) return sendJson(res, 200, { ok: true, email, sendStatus: result.status, message: 'A code was generated, but it was NOT emailed: ' + result.detail });
-    return sendJson(res, 200, { ok: true, email, sendStatus: 'sent', message: 'A 6-digit code was emailed to ' + email + ' from ' + (process.env.EMAIL_FROM || process.env.SMTP_USER || 'teslamotorofficial@gmail.com') + '. It expires in 15 minutes.' });
+    return sendJson(res, 200, { ok: true, email, sendStatus: 'sent', message: 'A 6-digit code was emailed to ' + email + ' from ' + (process.env.EMAIL_FROM || process.env.SMTP_USER || 'teslamotoroffical@gmail.com') + '. It expires in 15 minutes.' });
   }
   if (method === 'GET' && url.pathname === '/api/auth/dev-code') {
     if (!ALLOW_DEV_CODE) return sendJson(res, 403, { error: 'Dev code route is disabled. Set ALLOW_DEV_CODE=true locally only.' });
@@ -1247,7 +1247,7 @@ async function handleApi(req, res, url) {
       'Children: ' + item.childrenCount,
       'Status: Received',
     ]);
-    return sendJson(res, 201, { ok: true, request: item, reference: item.id, note: 'Family Support request saved — request only. No payment is promised and no fee is charged. Robert reviews it and updates the status, which you can follow in your dashboard. Questions: teslamotorofficial@gmail.com.' });
+    return sendJson(res, 201, { ok: true, request: item, reference: item.id, note: 'Family Support request saved — request only. No payment is promised and no fee is charged. Robert reviews it and updates the status, which you can follow in your dashboard. Questions: teslamotoroffical@gmail.com.' });
   }
   if (method === 'GET' && url.pathname === '/api/family-support') {
     return sendJson(res, 200, { requests: own(db.familySupportRequests || []).map(userFamilySupport) });
