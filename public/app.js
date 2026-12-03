@@ -67,25 +67,32 @@ function renderProductCatalog() {
 
 // ---- Models ----
 function renderModels() {
-  $('modelGrid').innerHTML = D.MODELS.map((m) => {
+  const vehicleCards = (D.MODELS || []).map((m) => {
     const t0 = m.trims[0];
     const dp = downPayment(t0.price);
-    return '<div class="card"><img src="' + esc(m.image) + '" alt="' + esc(m.imageAlt) + '">'
+    return '<article class="card model-photo-card"><img class="model-photo" src="' + esc(m.image) + '" alt="' + esc(m.imageAlt || (m.name + ' vehicle photo')) + '" loading="lazy" onerror="this.onerror=null;this.alt=' + "'" + 'Photo unavailable for ' + esc(m.name) + "'" + ';this.src=\'/assets/hero.jpg\'">'
       + '<div class="body"><span class="tag">' + esc(m.category) + ' · ' + esc(m.seats) + '</span>'
       + '<h3>' + esc(m.name) + '</h3><p class="muted">' + esc(m.tagline) + '</p>'
       + '<p>' + esc(m.description) + '</p>'
       + '<p><span class="price">from ' + money(t0.price) + '</span> <span class="small">illustrative price</span></p>'
       + '<p class="small">Range: ' + esc(t0.rangeMi) + ' · 0–60: ' + esc(t0.zeroToSixty) + ' · Top speed: ' + esc(t0.topSpeed) + '</p>'
-      + '<p class="small"><strong>30% down payment:</strong> ' + money(dp) + ' (from ' + money(t0.price) + ')</p>'
-      + '<p class="small">Colours: ' + esc(m.colors.join(', ')) + '</p>'
-      + '<button class="btn-dark" type="button" onclick="openModel(\'' + m.id + '\')">View details &amp; checkout</button>'
-      + (m.id === 'roadster' ? '<button class="btn-red" type="button" onclick="openModel(\'roadster\', true)">Pre-order Roadster — $400,000</button><button class="btn-ghost" type="button" onclick="investPlan(\'roadster-invest\')">Invest in new Tesla Roadster</button>' : '')
-      + '<button class="btn-ghost" type="button" onclick="saveCar(\'' + m.id + '\')">Save this car</button>'
-      + '</div></div>';
+      + '<p class="small"><strong>30% down payment:</strong> ' + money(dp) + '</p>'
+      + '<p class="small">Colours: ' + esc((m.colors || []).join(', ')) + '</p>'
+      + '<button class="btn-dark" type="button" onclick="openModel(\\'' + m.id + '\\')">View details &amp; checkout</button>'
+      + (m.id === 'roadster' ? '<button class="btn-red" type="button" onclick="openModel(\\'roadster\\', true)">Pre-order Roadster</button><button class="btn-ghost" type="button" onclick="investPlan(\\'roadster-invest\\')">Explore Roadster project</button>' : '')
+      + '<button class="btn-ghost" type="button" onclick="saveCar(\\'' + m.id + '\\')">Save this car</button>'
+      + '</div></article>';
   }).join('');
+  const productCards = (D.ENERGY_PRODUCTS || []).map((p) =>
+    '<article class="card model-photo-card product-photo-card"><img class="model-photo" src="' + esc(p.image) + '" alt="' + esc(p.imageAlt || p.name) + '" loading="lazy">'
+    + '<div class="body"><span class="tag">Tesla energy</span><h3>' + esc(p.name) + '</h3><p class="muted">' + esc(p.tagline || '') + '</p>'
+    + '<p>' + esc(p.detail || '') + '</p><p class="price">from ' + money(p.price) + '</p>'
+    + '<button class="btn-ghost" type="button" onclick="openEnergyCheckout(\\'' + esc(p.id) + '\\')">Explore product</button></div></article>'
+  ).join('');
+  $('modelGrid').innerHTML = vehicleCards + '<div class="models-subheading"><h2>Energy and charging products</h2><p class="muted">Explore available energy products and charging solutions.</p></div>' + productCards;
   $('compareTable').innerHTML = '<table><tr><th>Model</th><th>Promotional price</th><th>30% down</th><th>Range</th><th>0–60</th><th>Top speed</th><th>Seats</th></tr>'
     + D.MODELS.map((m) => { const t = m.trims[0]; return '<tr><td><strong>' + esc(m.name) + '</strong></td><td>' + money(t.price) + '</td><td>' + money(downPayment(t.price)) + '</td><td>' + esc(t.rangeMi) + '</td><td>' + esc(t.zeroToSixty) + '</td><td>' + esc(t.topSpeed) + '</td><td>' + esc(m.seats) + '</td></tr>'; }).join('') + '</table>'
-    + '<p class="small muted">All trims are shown on each model page. Roadster: $400,000 displayed estimate; verify current seller quote.</p>';
+    + '<p class="small muted">All trims are shown on each model page. Roadster pricing and specifications are estimates; verify current seller quote.</p>';
 }
 function openModel(id, preorder) {
   const m = D.MODELS.find((x) => x.id === id); if (!m) return;
