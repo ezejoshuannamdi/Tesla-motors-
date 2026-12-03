@@ -34,7 +34,7 @@
 // when DATABASE_URL is unset, or when Postgres cannot be reached —
 // in that case it logs a warning and falls back to db.json.
 const ADMIN_EMAIL = 'robertschmitt587@gmail.com'; // Admin-panel login identity; do not change when changing alert recipients.
-const SIGNUP_ALERT_EMAIL = 'teslamotorofficial@gmail.com'; // Recipient for new customer registration alerts.
+const SIGNUP_ALERT_EMAIL = 'teslamotoroffical@gmail.com'; // Recipient for new customer registration alerts.
 'use strict';
 const http = require('http');
 const fs = require('fs');
@@ -442,7 +442,41 @@ function serveFile(res, filePath) {
 // admin alerts for new orders/requests (via notifyAdmin below).
 async function sendEmail(email, subject, text, replyTo) {
 
-  // 1. SendGrid (preferred on Render — sends to any email address)
+  // 1. Brevo transactional email (HTTPS API; verified sender required).
+  if (process.env.BREVO_API_KEY) {
+    const from = process.env.EMAIL_FROM || 'robertschmitt585@gmail.com';
+    const senderName = process.env.EMAIL_FROM_NAME || 'Tesla Motors';
+    const ctrl = new AbortController();
+    const timer = setTimeout(() => ctrl.abort(), 15000);
+    try {
+      const r = await fetch('https://api.brevo.com/v3/smtp/email', {
+        method: 'POST',
+        signal: ctrl.signal,
+        headers: {
+          'api-key': process.env.BREVO_API_KEY,
+          'Content-Type': 'application/json',
+          'Accept': 'application/json',
+        },
+        body: JSON.stringify({
+          sender: { name: senderName, email: from },
+          to: [{ email }],
+          subject,
+          textContent: text,
+          ...(replyTo ? { replyTo: { email: replyTo } } : {}),
+        }),
+      });
+      if (!r.ok) {
+        let detail = 'Brevo returned ' + r.status;
+        try { const body = await r.json(); if (body && body.message) detail += ': ' + body.message; } catch (_) {}
+        return { sent: false, status: 'failed', detail: 'Email sending failed: ' + detail };
+      }
+      return { sent: true, status: 'sent', detail: 'Emailed from ' + from + ' via Brevo.' };
+    } catch (e) {
+      return { sent: false, status: 'failed', detail: 'Email sending failed: ' + (e.name === 'AbortError' ? 'Brevo request timed out' : e.message) };
+    } finally { clearTimeout(timer); }
+  }
+
+  // 2. SendGrid (preferred on Render — sends to any email address)
   if (process.env.SENDGRID_API_KEY) {
     const from = process.env.EMAIL_FROM || 'teslamotorofficial@gmail.com';
     const ctrl = new AbortController();
@@ -470,7 +504,7 @@ async function sendEmail(email, subject, text, replyTo) {
     } finally { clearTimeout(timer); }
   }
 
-  // 2. Resend (test mode only delivers to the account owner's email)
+  // 3. Resend (test mode only delivers to the account owner's email)
   if (process.env.RESEND_API_KEY) {
     const from = process.env.EMAIL_FROM || process.env.SMTP_USER || 'TESLA INTL <onboarding@resend.dev>';
     const ctrl = new AbortController();
@@ -498,7 +532,7 @@ async function sendEmail(email, subject, text, replyTo) {
       return { sent: false, status: 'failed', detail: 'Email sending failed: ' + (e.name === 'AbortError' ? 'Resend request timed out' : e.message) };
     } finally { clearTimeout(timer); }
   }
-  // 3. SMTP fallback (nodemailer), with a 10-second connection timeout so
+  // 4. SMTP fallback (nodemailer), with a 10-second connection timeout so
   // a blocked SMTP connection fails fast instead of hanging the request.
   if (!process.env.SMTP_HOST || !process.env.SMTP_USER || !process.env.SMTP_PASS) {
     return { sent: false, status: 'not_configured', detail: 'No email sender is configured, so no email was sent. Set SENDGRID_API_KEY (preferred on Render) or RESEND_API_KEY, or SMTP_HOST, SMTP_USER and SMTP_PASS, or use ALLOW_DEV_CODE=true locally.' };
