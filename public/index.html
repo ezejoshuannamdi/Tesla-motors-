@@ -220,7 +220,10 @@
 <div id="botPanel">
   <div style="padding:12px;border-bottom:1px solid #eee;font-weight:800">Support bot <span class="small muted">— answers from this site's information</span></div>
   <div id="botLog"></div>
-  <div class="row"><input id="botInput" placeholder="Ask about prices, payments, receipts…" style="margin:0"><button class="btn-red" type="button" id="botSend">Send</button></div>
+  <div class="row"><input id="botName" placeholder="Your name" style="margin:0"><input id="botEmail" type="email" placeholder="Your email" style="margin:0"></div>
+  <div class="row"><input id="botInput" placeholder="Ask a question or write your message…" style="margin:0"><button class="btn-red" type="button" id="botSend">Ask</button></div>
+  <button class="btn-dark" type="button" id="botContactBtn" style="margin:8px 12px">Send message to human support</button>
+  <p id="botStatus" class="small muted" style="padding:0 12px" role="status" aria-live="polite"></p>
 </div>
 
 <div class="modal" id="authModal"><div class="box">
@@ -244,7 +247,17 @@
     <p><button class="btn-dark btn-big" type="button" id="switchToSignin" style="display:none">An account already exists — tap here to Sign in instead</button></p>
     <p><button class="btn-ghost" type="button" id="closeAuth">Close</button></p>
   </div>
-</div></div>
+</div>
+  <div id="signinPanel" style="display:none">
+    <p>Sign in to access your customer dashboard.</p>
+    <label for="siEmail">Email address</label><input id="siEmail" type="email" autocomplete="username" required>
+    <label for="siPass">Password</label><input id="siPass" type="password" autocomplete="current-password" required>
+    <button class="btn-red btn-big" type="button" id="submitSignin">Sign in</button>
+    <p id="signinMsg" class="small" role="status" aria-live="polite"></p>
+    <p><button class="btn-ghost" type="button" id="switchToSignup">Create a new account</button></p>
+    <p><button class="btn-ghost" type="button" id="closeSignin">Close</button></p>
+  </div>
+</div>
 
 <div class="modal" id="familyPopup"><div class="box">
   <h2>Welcome — need Family Support?</h2>
