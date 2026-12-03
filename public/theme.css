@@ -211,3 +211,84 @@ footer a{color:#c4a7ff!important}
   .nav a{color:#17151c!important}
   header{box-shadow:0 4px 18px rgba(25,15,45,.08)!important}
 }
+
+
+/* Final user-requested finish: orange top bar/actions, with white/black/purple surfaces. */
+:root{
+  --purple:#6d28d9;
+  --purple-deep:#4c1d95;
+  --orange:#f97316;
+  --orange-deep:#ea580c;
+  --page-gutter:clamp(12px,3vw,36px);
+  --content-width:1440px;
+}
+header{
+  background:linear-gradient(110deg,#f97316 0%,#fb923c 100%)!important;
+  border-bottom:3px solid #4c1d95!important;
+  box-shadow:0 5px 22px rgba(35,18,5,.16)!important;
+}
+.nav{background:transparent!important}
+.nav .brand,.nav a{color:#171015!important}
+.nav a:hover,.nav a:focus-visible{color:#4c1d95!important}
+#signupBtn,#signinBtn{
+  display:inline-flex!important;
+  align-items:center;
+  justify-content:center;
+  visibility:visible!important;
+  opacity:1!important;
+  min-height:44px;
+  padding:10px 17px!important;
+  font-weight:800!important;
+  border:2px solid #171015!important;
+  box-shadow:0 3px 10px rgba(0,0,0,.14)!important;
+}
+#signupBtn{background:#171015!important;color:#fff!important}
+#signinBtn{background:#fff!important;color:#171015!important}
+#signupBtn:hover,#signinBtn:hover{transform:translateY(-1px);filter:brightness(.97)}
+h1,h2,h3{scroll-margin-top:110px}
+h2{border-left-color:#f97316!important}
+#dashboard>h3{border-left-color:#f97316!important}
+.notice{border-left:4px solid #f97316!important}
+.btn-red{
+  background:linear-gradient(135deg,#f97316,#ea580c)!important;
+  border:1px solid #c2410c!important;
+  color:#fff!important;
+}
+.btn-ghost{border-color:#6d28d9!important;color:#4c1d95!important}
+#botBtn{background:#6d28d9!important;color:#fff!important}
+:focus-visible{outline:3px solid #f97316!important;outline-offset:3px}
+html,body{width:100%;max-width:100%;overflow-x:hidden}
+body{min-width:320px}
+main{width:100%;max-width:1440px;margin-inline:auto;padding-inline:var(--page-gutter)}
+img,video,iframe,table{max-width:100%}
+.grid{grid-template-columns:repeat(auto-fit,minmax(min(100%,250px),1fr))}
+.card,.panel,.modal .box{min-width:0}
+input,select,textarea,button{max-width:100%;font-size:clamp(14px,1rem,16px)}
+@media(max-width:760px){
+  header{position:sticky;top:0}
+  .nav{
+    display:flex!important;
+    flex-wrap:wrap!important;
+    justify-content:space-between;
+    gap:7px 10px!important;
+    padding:9px var(--page-gutter)!important;
+    overflow:visible!important;
+  }
+  .nav .brand{flex:1 0 100%;font-size:16px!important;letter-spacing:.16em}
+  .nav a{font-size:12px!important;padding:5px 1px!important}
+  .nav .spacer{display:none!important}
+  #authState{display:none!important}
+  #signupBtn,#signinBtn{flex:1 1 calc(50% - 6px);min-width:0;min-height:42px;padding:8px 10px!important}
+  #dashBtn,#adminBtn,#signoutBtn{flex:1 1 auto}
+  .carousel .slides{height:min(68dvh,500px)!important;min-height:290px}
+  .grid{grid-template-columns:minmax(0,1fr)!important}
+  .card img{height:clamp(180px,58vw,260px)}
+  .modal{padding:8px!important}
+  .modal .box{width:100%!important;padding:16px!important}
+}
+@media(min-width:761px) and (max-width:1100px){
+  .nav{gap:8px!important}
+  .nav a{font-size:12px!important}
+  #signupBtn,#signinBtn{padding:8px 12px!important}
+  .grid{grid-template-columns:repeat(2,minmax(0,1fr))}
+}
