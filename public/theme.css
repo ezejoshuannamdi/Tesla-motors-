@@ -309,3 +309,38 @@ input,select,textarea,button{max-width:100%;font-size:clamp(14px,1rem,16px)}
 @media(max-width:640px){
   #models .model-photo-card .model-photo{height:clamp(190px,62vw,260px)}
 }
+
+
+/* Premium showroom and wallet payment layout overrides */
+:root{--red:#e82127;--dark:#0b0d10;--grey:#737780;--light:#f4f5f7;--radius:16px}
+body{background:#f4f5f7;color:#15171b;font-family:Inter,ui-sans-serif,system-ui,-apple-system,"Segoe UI",sans-serif}
+header{background:rgba(10,12,15,.97);border-bottom:1px solid #30343b;backdrop-filter:blur(14px)}
+.nav{max-width:1440px;gap:18px;overflow-x:auto;white-space:nowrap;scrollbar-width:thin}
+.nav a{color:#f5f5f5;text-decoration:none;font-size:13px;font-weight:650;opacity:.84}
+.nav a:hover{opacity:1;color:#fff}
+.brand{color:#fff!important;letter-spacing:.2em;font-weight:900}
+main{max-width:1440px;padding:24px}
+section{background:#fff;border:1px solid #e4e6e9;border-radius:22px;padding:clamp(20px,3vw,38px);margin:26px auto;box-shadow:0 12px 38px rgba(12,16,24,.045)}
+section h2{font-size:clamp(25px,3vw,36px);letter-spacing:-.045em;margin:0 0 12px}
+.panel,.card{border:1px solid #e6e8eb;border-radius:18px;box-shadow:0 8px 24px rgba(12,16,24,.045)}
+.card{overflow:hidden;background:#fff}
+.btn-red,.btn-dark,.btn-ghost{border-radius:999px;padding:11px 19px;font-weight:750;transition:transform .15s ease,filter .15s ease}
+.btn-red:hover,.btn-dark:hover,.btn-ghost:hover{transform:translateY(-1px);filter:brightness(1.05)}
+input,select,textarea{border:1px solid #d9dde3;border-radius:11px;padding:12px 13px;background:#fff}
+input:focus,select:focus,textarea:focus{outline:2px solid rgba(232,33,39,.22);border-color:#e82127}
+.carousel{border-radius:24px;overflow:hidden;box-shadow:0 18px 48px rgba(0,0,0,.18)}
+.grid{gap:18px}
+.wallet-grid{grid-template-columns:repeat(auto-fit,minmax(230px,1fr))}
+.wallet-card{background:#101318;color:#fff;border:1px solid #2c3139}
+.wallet-card h3{color:#fff}
+.wallet-card .mono{overflow-wrap:anywhere;color:#f4f5f7;font-size:13px;line-height:1.7}
+.wallet-card .small{color:#b9bec7}
+.wallet-submit{max-width:760px;margin-top:18px}
+.wallet-submit label{display:block;margin-top:13px;font-weight:700}
+.wallet-submit input,.wallet-submit select{width:100%}
+.payment-status{display:inline-block;border-radius:999px;background:#f0f1f3;padding:3px 9px;font-weight:700;font-size:12px}
+.hash-wrap{display:block;overflow-wrap:anywhere;white-space:normal;margin:6px 0}
+.wallet-actions{display:flex;flex-wrap:wrap;align-items:center;gap:8px;margin-top:12px}
+footer{background:#0b0d10;color:#d7d9de;padding:28px max(24px,calc((100% - 1360px)/2));margin-top:40px}
+footer a{color:#fff}.disclaimer{max-width:1360px;color:#aeb3bd;font-size:12px;line-height:1.7}
+@media(max-width:700px){main{padding:10px}section{padding:18px 14px;margin:14px auto;border-radius:16px}.nav{padding:11px 14px;gap:14px}.nav a{font-size:12px}.carousel{border-radius:16px}.wallet-submit{padding:16px}}
