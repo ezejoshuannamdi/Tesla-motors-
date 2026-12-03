@@ -226,28 +226,28 @@
   <p id="botStatus" class="small muted" style="padding:0 12px" role="status" aria-live="polite"></p>
 </div>
 
-<div class="modal" id="authModal"><div class="box">
-  <h2 id="authTitle">Sign up</h2>
+<div class="modal" id="authModal" role="dialog" aria-modal="true" aria-labelledby="authTitle"><div class="box">
+  <h2 id="authTitle">Create your account</h2>
   <div id="authSteps">
-    <p><strong>Step 1 — Details</strong></p>
-    <label>Name</label><input id="auName" autocomplete="name">
-    <label>Email</label><input id="auEmail" type="email" autocomplete="email">
-    <label>Phone</label><input id="auPhone" type="tel" autocomplete="tel">
-    <label>Password (at least 6 characters)</label><input id="auPass" type="password" autocomplete="new-password">
-    <p><strong>Step 2 — Verify email</strong></p>
-    <button class="btn-red btn-big" type="button" id="reqCode">Verify my email — get my code</button>
-    <p id="codeMsg" class="small muted">We email a 6-digit code to your address from teslamotoroffical@gmail.com. It expires in 15 minutes. The code is only in that email and is never shown on this site.</p>
-    <p id="spamNotice" class="notice" style="display:none">Didn't see the code? Check your Spam folder — the email comes from teslamotoroffical@gmail.com. Mark it 'Not spam' and add teslamotoroffical@gmail.com to your contacts, so future codes land in your inbox. <button class="btn-ghost" type="button" id="spamDismiss">Dismiss</button></p>
+    <p><strong>1. Your details</strong></p>
+    <label for="auName">Full name</label><input id="auName" autocomplete="name" required>
+    <label for="auEmail">Email address</label><input id="auEmail" type="email" autocomplete="email" required>
+    <label for="auPhone">Phone number</label><input id="auPhone" type="tel" autocomplete="tel" required>
+    <label for="auPass">Password (at least 6 characters)</label><input id="auPass" type="password" autocomplete="new-password" minlength="6" required>
+    <p><strong>2. Verify your email</strong></p>
+    <button class="btn-red btn-big" type="button" id="reqCode">Send verification code</button>
+    <p id="codeMsg" class="small muted" role="status" aria-live="polite">A six-digit code will be sent to your email. It expires in 15 minutes.</p>
+    <p id="spamNotice" class="notice" style="display:none">If the message is missing, check your Spam folder. <button class="btn-ghost" type="button" id="spamDismiss">Dismiss</button></p>
     <button class="btn-ghost btn-big" type="button" id="resendCode">Resend code</button>
-    <label>6-digit code</label><input id="auCode" inputmode="numeric" maxlength="6">
-    <button class="btn-dark btn-big" type="button" id="confirmCode">Confirm code — verify my email</button>
-    <p id="step3"><strong>Step 3 — Create account</strong></p>
-    <button class="btn-red btn-big" type="button" id="createAccount">Create my account</button>
-    <p id="authMsg" class="small"></p>
-    <p><button class="btn-dark btn-big" type="button" id="switchToSignin" style="display:none">An account already exists — tap here to Sign in instead</button></p>
+    <label for="auCode">Six-digit verification code</label><input id="auCode" inputmode="numeric" maxlength="6" autocomplete="one-time-code">
+    <button class="btn-dark btn-big" type="button" id="confirmCode">Verify email</button>
+    <p id="step3"><strong>3. Finish registration</strong></p>
+    <button class="btn-red btn-big" type="button" id="createAccount">Create account</button>
+    <p id="authMsg" class="small" role="status" aria-live="polite"></p>
+    <p><button class="btn-dark btn-big" type="button" id="switchToSignin" style="display:none">Sign in instead</button></p>
+    <p class="small muted">Already registered? <button class="btn-ghost" type="button" id="switchToSignup" style="display:none">Create account</button></p>
     <p><button class="btn-ghost" type="button" id="closeAuth">Close</button></p>
   </div>
-</div>
   <div id="signinPanel" style="display:none">
     <p>Sign in to access your customer dashboard.</p>
     <label for="siEmail">Email address</label><input id="siEmail" type="email" autocomplete="username" required>
@@ -257,7 +257,7 @@
     <p><button class="btn-ghost" type="button" id="switchToSignup">Create a new account</button></p>
     <p><button class="btn-ghost" type="button" id="closeSignin">Close</button></p>
   </div>
-</div>
+</div></div>
 
 <div class="modal" id="familyPopup"><div class="box">
   <h2>Welcome — need Family Support?</h2>
