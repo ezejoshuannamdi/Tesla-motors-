@@ -1041,7 +1041,7 @@ async function handleApi(req, res, url) {
       });
     return sendJson(res, 200, { payments });
   }
-  if (method === 'PATCH' && /^\\/api\\/admin\\/wallet-payments\\/[^/]+$/.test(url.pathname)) {
+  if (method === 'PATCH' && /^\/api\/admin\/wallet-payments\/[^/]+$/.test(url.pathname)) {
     if (!requireAdmin()) return;
     const body = await readBody(req);
     const status = String(body.status || '');
