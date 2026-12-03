@@ -12,7 +12,7 @@
   <div class="nav">
     <span class="brand">TESLA MOTORS</span>
     <a href="#models">Models &amp; Products</a><a href="#catalog">Catalogue</a><a href="#test-drive">Test drive</a><a href="#compare">Compare</a><a href="#energy">Energy</a><a href="#market">Stocks &amp; Tokens</a>
-    <a href="#invest">Invest</a><a href="#sales-upgrades">New upgrades</a><a href="#family">Family Support</a><a href="#settings">Settings</a>
+    <a href="#invest">Invest</a><a href="#wallet">Wallet &amp; Payments</a><a href="#sales-upgrades">New upgrades</a><a href="#family">Family Support</a><a href="#settings">Settings</a>
     <span class="spacer"></span>
     <span id="authState" class="small muted"></span>
     <button class="btn-red" id="signupBtn" type="button">Sign up</button>
@@ -124,6 +124,26 @@
     </div>
   </section>
 
+  <section id="wallet">
+    <h2>Wallet &amp; Payments</h2>
+    <p class="muted">Submit proof of a BTC, ETH or SOL transfer for deposits, transfers, investment funding or order payments. All submissions are reviewed manually. Do not send funds until you have independently verified the recipient and payment purpose. Approval is not automatic.</p>
+    <div class="grid wallet-grid">
+      <div class="panel wallet-card"><h3>Bitcoin (BTC)</h3><p class="mono" id="btcWalletAddress"></p><button class="btn-ghost" type="button" id="copyBtcWallet">Copy BTC address</button><p class="small muted">Bitcoin network only.</p></div>
+      <div class="panel wallet-card"><h3>Ethereum (ETH)</h3><p class="mono" id="ethWalletAddress"></p><button class="btn-ghost" type="button" id="copyEthWallet">Copy ETH address</button><p class="small muted">Ethereum network only. Do not send tokens on another network.</p></div>
+      <div class="panel wallet-card"><h3>Solana (SOL)</h3><p class="mono" id="solWalletAddress"></p><button class="btn-ghost" type="button" id="copySolWallet">Copy SOL address</button><p class="small muted">Solana network only.</p></div>
+    </div>
+    <div class="panel wallet-submit">
+      <h3>Submit a payment for review</h3>
+      <label for="walletAsset">Asset / network</label><select id="walletAsset"><option value="BTC">Bitcoin (BTC) — Bitcoin network</option><option value="ETH">Ethereum (ETH) — Ethereum network</option><option value="SOL">Solana (SOL) — Solana network</option></select>
+      <label for="walletPurpose">Payment purpose</label><select id="walletPurpose"><option>Deposit</option><option>Transfer</option><option>Investment funding</option><option>Order payment</option><option>Other</option></select>
+      <label for="walletAmount">Amount (in selected coin)</label><input id="walletAmount" type="number" min="0.00000001" step="any" placeholder="e.g. 0.025">
+      <label for="walletTxHash">Transaction hash / transfer reference</label><input id="walletTxHash" maxlength="180" placeholder="Paste the transaction ID from your wallet">
+      <button class="btn-red btn-big" type="button" id="walletSubmit">Submit for manual approval</button>
+      <p id="walletMsg" class="small muted" role="status" aria-live="polite"></p>
+      <p class="small muted">Submitting proof does not move funds or instantly credit an account. The administrator checks the transaction independently and updates its status.</p>
+    </div>
+  </section>
+
   <section id="market"><h2>Stocks &amp; Tokens</h2>
     <p class="muted">Live prices when the server can reach Yahoo Finance / CoinGecko; otherwise the last known snapshot, labelled as not live. The TSLA signal is a price-trend label from the last 5 trading days only — not investment advice, no buy/sell recommendation. Requests only — no live trading, no money taken.</p>
     <p id="marketAsOf" class="small muted"></p>
@@ -137,7 +157,7 @@
   </section>
 
   <section id="dashboard" style="display:none"><h2>Your dashboard</h2>
-    <div id="profileBox" class="panel"></div>
+    <div id="profileBox" class="panel"></div>\n    <h3>Wallet payment submissions</h3><div id="walletPaymentsBox"></div>
     <h3>Orders</h3><div id="ordersBox"></div>
     <h3>Stock / token requests</h3><div id="stockBox"></div>
     <h3>Investment requests</h3><div id="investBox"></div>
@@ -150,7 +170,7 @@
   <section id="admin" style="display:none"><h2>Admin Panel</h2>
     <p class="small muted">Only visible to the admin account (robertschmitt587@gmail.com). Shows every customer, order and request in one place. No passwords or card details are ever shown here.</p>
     <div id="adminOverview" class="panel"><p class="muted">Loading…</p></div>
-    <h3>Customers</h3><div id="adminCustomers"></div>
+    <h3>Wallet payment approvals</h3><div id="adminWalletPayments"><p class="muted">Loading…</p></div>\n    <h3>Customers</h3><div id="adminCustomers"></div>
     <h3>Family Support requests</h3><div id="adminFamily"><p class="muted">Loading…</p></div>
     <h3>Customer detail</h3><div id="adminDetail"><p class="muted">Tap a customer to see their profile, addresses, orders and requests.</p></div>
   </section>
