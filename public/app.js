@@ -649,8 +649,8 @@ $('testDriveForm')?.addEventListener('submit', async (event) => {
   const time = $('tdTime').value;
   const notes = $('tdNotes').value.trim();
   const form = $('testDriveForm');
-  const emailIsValid = /^[^\\s@]+@[^\\s@]+\\.[^\\s@]+$/.test(email);
-  const phoneDigits = phone.replace(/\\D/g, '');
+  const emailIsValid = /^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email);
+  const phoneDigits = phone.replace(/\D/g, '');
   if (!form.checkValidity() || !model || !name || !emailIsValid || phoneDigits.length < 7 || !location || !date || !time) {
     message.textContent = 'Please enter correct details in all required fields, including a valid email address and phone number.';
     const firstInvalid = form.querySelector(':invalid');
