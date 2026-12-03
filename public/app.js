@@ -44,12 +44,12 @@ function renderProductCatalog() {
       const n = (p.name || '').toLowerCase();
       const model = (D.MODELS || []).find((m) => n.includes(m.name.toLowerCase()));
       const photo = model ? model.image
-        : p.category === 'Charging' ? 'assets/charging.jpg'
-        : p.category === 'Home energy' ? 'assets/powerwall.jpg'
+        : p.category === 'Charging' ? '/assets/charging.jpg'
+        : p.category === 'Home energy' ? '/assets/powerwall.jpg'
         : p.category === 'Vehicles & mobility' ? ((D.MODELS.find((m) => m.id === 'model-y') || D.MODELS[0]).image)
         : p.category === 'Apparel & lifestyle' ? ((D.MODELS.find((m) => m.id === 'roadster') || D.MODELS[0]).image)
         : ((D.MODELS.find((m) => m.id === 'model-3') || D.MODELS[0]).image);
-      const fallback = p.category === 'Home energy' ? 'assets/powerwall.jpg' : 'assets/charging.jpg';
+      const fallback = p.category === 'Home energy' ? '/assets/powerwall.jpg' : '/assets/charging.jpg';
       return '<article class="card catalog-card"><img class="catalog-photo" src="' + esc(photo) + '" alt="' + esc(p.name) + '" loading="lazy" onerror="this.onerror=null;this.src=\'' + fallback + '\'"><div class="body"><span class="tag">' + esc(p.category) + '</span><h3>' + esc(p.name) + '</h3><p class="catalog-price">' + money(p.price) + ' <span class="small">illustrative price</span></p><p class="muted">' + esc(p.description) + '</p><a class="btn-dark catalog-enquire" href="mailto:' + encodeURIComponent(D.SUPPORT_EMAIL) + '?subject=' + encodeURIComponent('Product enquiry: ' + p.name) + '&body=' + encodeURIComponent('Hello, I would like to enquire about ' + p.name + ' at the displayed promotional price of ' + money(p.price) + '. Please confirm current availability, specifications, compatibility and delivery details.\\n\\nThank you.') + '">Request a quote</a></div></article>';
     }).join('');
     if (!shown.length) grid.innerHTML = '<p class="muted">No products match that search. Try another term or category.</p>';
