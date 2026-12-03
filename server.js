@@ -1046,7 +1046,7 @@ async function handleApi(req, res, url) {
     const body = await readBody(req);
     const status = String(body.status || '');
     if (!['Approved', 'Rejected', 'Under review'].includes(status)) return sendJson(res, 400, { error: 'Choose Approved, Rejected or Under review.' });
-    const item = db.orders.find((o) => o.id === parts[4] && String(o.modelId || '').startsWith('wallet-payment:'));
+    const item = db.orders.find((o) => o.id === parts[3] && String(o.modelId || '').startsWith('wallet-payment:'));
     if (!item) return sendJson(res, 404, { error: 'Wallet payment submission not found.' });
     item.status = status;
     item.reviewedAt = new Date().toISOString();
