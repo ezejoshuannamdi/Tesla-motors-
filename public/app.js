@@ -319,7 +319,13 @@ $('famPopupDismiss').onclick = () => { localStorage.setItem('tesla_family_popup_
 $('famPopupOpen').onclick = () => { localStorage.setItem('tesla_family_popup_seen', '1'); $('familyPopup').classList.remove('open'); document.getElementById('family').scrollIntoView(); };
 
 // ---- Auth ----
-function openAuth() { $('authModal').classList.add('open'); }
+function openAuth(mode) {
+  const signIn = mode === 'signin';
+  $('authTitle').textContent = signIn ? 'Sign in' : 'Sign up';
+  $('authSteps').style.display = signIn ? 'none' : '';
+  $('signinPanel').style.display = signIn ? '' : 'none';
+  $('authModal').classList.add('open');
+}
 function setAuthUI() {
   const signed = !!currentUser;
   $('signupBtn').style.display = signed ? 'none' : '';
@@ -335,12 +341,28 @@ async function refreshMe() {
   setAuthUI();
 }
 $('signupBtn').onclick = () => { $('authTitle').textContent = 'Sign up'; openAuth(); };
-$('signinBtn').onclick = async () => {
-  const email = prompt('Email:'); if (!email) return;
-  const pass = prompt('Password:'); if (pass == null) return;
-  try { const j = await api('/api/auth/signin', { method: 'POST', body: JSON.stringify({ email, password: pass }) }); token = j.token; localStorage.setItem('tesla_token', token); currentUser = j.user; setAuthUI(); loadDashboard(); alert('Signed in.'); }
-  catch (e) { alert(e.message); }
+$('signinBtn').onclick = () => openAuth('signin');
+$('submitSignin').onclick = async () => {
+  const email = $('siEmail').value.trim();
+  const password = $('siPass').value;
+  $('signinMsg').textContent = '';
+  if (!/^[^@\s]+@[^@\s]+\.[^@\s]+$/.test(email) || !password) {
+    $('signinMsg').textContent = 'Enter a valid email address and your password.';
+    return;
+  }
+  const button = $('submitSignin');
+  button.disabled = true; button.textContent = 'Signing in…';
+  try {
+    const j = await api('/api/auth/signin', { method: 'POST', body: JSON.stringify({ email, password }) });
+    token = j.token; localStorage.setItem('tesla_token', token); currentUser = j.user;
+    setAuthUI(); $('authModal').classList.remove('open'); $('signinMsg').textContent = '';
+    loadDashboard();
+  } catch (e) {
+    $('signinMsg').textContent = e.message || 'Sign-in failed. Please try again.';
+  } finally { button.disabled = false; button.textContent = 'Sign in'; }
 };
+$('switchToSignup').onclick = () => openAuth('signup');
+$('closeSignin').onclick = () => $('authModal').classList.remove('open');
 $('signoutBtn').onclick = () => { token = ''; localStorage.removeItem('tesla_token'); currentUser = null; setAuthUI(); $('dashboard').style.display = 'none'; $('admin').style.display = 'none'; };
 $('dashBtn').onclick = () => { $('dashboard').style.display = ''; $('dashboard').scrollIntoView(); loadDashboard(); };
 $('adminBtn').onclick = () => { $('admin').style.display = ''; $('admin').scrollIntoView(); loadAdmin(); };
@@ -399,7 +421,7 @@ async function createAccountFlow() {
     return { ok: false };
   }
 }
-$('switchToSignin').onclick = () => { $('authModal').classList.remove('open'); $('switchToSignin').style.display = 'none'; $('signinBtn').click(); };
+$('switchToSignin').onclick = () => { $('switchToSignin').style.display = 'none'; openAuth('signin'); };
 $('confirmCode').onclick = async () => {
   try {
     await api('/api/auth/verify-code', { method: 'POST', body: JSON.stringify({ email: $('auEmail').value.trim(), code: $('auCode').value.trim() }) });
@@ -539,9 +561,41 @@ function botAnswer(q0) {
 function botSay(text, me) {
   const d = document.createElement('div'); d.className = 'bubble' + (me ? ' me' : ''); d.textContent = text; $('botLog').appendChild(d); d.scrollIntoView();
 }
-$('botBtn').onclick = () => { $('botPanel').classList.toggle('open'); if ($('botLog').children.length === 0) botSay('Hello! Ask me about prices, payments, receipts, down payments, stocks/tokens, Settings or Super Plus. Support: ' + D.SUPPORT_EMAIL); };
-$('botSend').onclick = () => { const v = $('botInput').value.trim(); if (!v) return; botSay(v, true); $('botInput').value = ''; botSay(botAnswer(v)); };
-$('botInput').addEventListener('keydown', (e) => { if (e.key === 'Enter') $('botSend').click(); });
+$('botBtn').onclick = () => {
+  $('botPanel').classList.toggle('open');
+  if (currentUser) {
+    if (!$('botName').value) $('botName').value = currentUser.name || '';
+    if (!$('botEmail').value) $('botEmail').value = currentUser.email || '';
+  }
+  if ($('botLog').children.length === 0) botSay('Hello! I can answer common website questions. To contact a person, write your message and tap “Send message to human support”.');
+};
+$('botSend').onclick = () => {
+  const v = $('botInput').value.trim(); if (!v) return;
+  botSay(v, true); $('botInput').value = ''; botSay(botAnswer(v));
+};
+$('botContactBtn').onclick = async () => {
+  const message = $('botInput').value.trim();
+  const name = currentUser ? currentUser.name : $('botName').value.trim();
+  const email = currentUser ? currentUser.email : $('botEmail').value.trim();
+  if (!message) { $('botStatus').textContent = 'Write your message first.'; return; }
+  if (!name || !/^[^@\s]+@[^@\s]+\.[^@\s]+$/.test(email)) {
+    $('botStatus').textContent = 'Enter your name and a valid email so support can reply.';
+    return;
+  }
+  const button = $('botContactBtn'); button.disabled = true; button.textContent = 'Sending…';
+  $('botStatus').textContent = '';
+  try {
+    const result = await api('/api/support-enquiries', { method: 'POST', body: JSON.stringify({
+      name, email, interest: 'Support chat message', message, website: ''
+    }) });
+    botSay(message, true); $('botInput').value = '';
+    botSay('Your message has been sent to the support team. They can reply to you by email.');
+    $('botStatus').textContent = result.message || 'Message sent.';
+  } catch (e) {
+    $('botStatus').textContent = e.message || 'Message could not be sent. Please try again.';
+  } finally { button.disabled = false; button.textContent = 'Send message to human support'; }
+};
+$('botInput').addEventListener('keydown', (e) => { if (e.key === 'Enter' && !e.shiftKey) $('botSend').click(); });
 
 // ---- Hero carousel (auto-rotating, dots/arrows, swipe) ----
 (function initCarousel() {
