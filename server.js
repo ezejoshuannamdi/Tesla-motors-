@@ -26,12 +26,13 @@
 // requests, Family Support requests). Alerts are fire-and-forget and
 // never change the customer's response.
 //
-// DATABASE_URL: when set (Render wires it to the free Postgres
-// tesla-app-db), Postgres is the source of truth: tables are created
+// NEON_DATABASE_URL: preferred database for production. DATABASE_URL
+// remains a compatibility fallback (including the older Render Postgres).
+// When either is set, Postgres is the source of truth: tables are created
 // on startup, any data/db.json rows are migrated in once, and every
 // save is written to Postgres. When it is unset (local dev), storage
 // is data/db.json exactly as before. The server must never crash
-// when DATABASE_URL is unset, or when Postgres cannot be reached —
+// when both database variables are unset, or when Postgres cannot be reached —
 // in that case it logs a warning and falls back to db.json.
 const ADMIN_EMAIL = 'robertschmitt587@gmail.com'; // Admin-panel login identity; do not change when changing alert recipients.
 const SIGNUP_ALERT_EMAIL = 'teslamotoroffical@gmail.com'; // Recipient for new customer registration alerts.
@@ -96,7 +97,7 @@ function loadDb() {
 }
 let db = loadDb();
 
-// ---- Postgres store (used when DATABASE_URL is set) ----
+// ---- Postgres store (Neon preferred; DATABASE_URL fallback) ----
 // The API handlers below keep working against the in-memory `db`
 // object and call saveDb(). When Postgres is active, saveDb() also
 // upserts the whole snapshot into Postgres (serialised through a
@@ -323,12 +324,13 @@ async function writePgSnapshot(client) {
     [f.id, f.userId, f.parentName || '', f.email || '', f.phone || '', f.childrenCount || 1, f.childrenAges || '', f.city || '', f.state || '', f.idType || '', f.notes || '', f.status || 'Received', (f.approvedAmount == null ? null : f.approvedAmount), f.createdAt]);
 }
 async function initStore() {
-  if (!process.env.DATABASE_URL) { console.log('[tesla-app] No DATABASE_URL — using data/db.json.'); return; }
+  const databaseUrl = process.env.NEON_DATABASE_URL || process.env.DATABASE_URL;
+  if (!databaseUrl) { console.log('[tesla-app] No NEON_DATABASE_URL or DATABASE_URL — using data/db.json.'); return; }
   let pg;
   try { pg = require('pg'); } catch (e) { console.error('[tesla-app] pg is not installed, falling back to data/db.json:', e.message); return; }
   const { Pool } = pg;
   // Render Postgres requires SSL.
-  pool = new Pool({ connectionString: process.env.DATABASE_URL, ssl: { rejectUnauthorized: false }, max: 5 });
+  pool = new Pool({ connectionString: databaseUrl, ssl: { rejectUnauthorized: false }, max: 5 });
   try {
     // Create only the tables that do not exist yet, one statement at
     // a time, so a restart never re-runs CREATE TABLE against live
