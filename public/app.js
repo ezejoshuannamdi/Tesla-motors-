@@ -755,7 +755,7 @@ loadBrokers();
       const result = await api('/api/wallet-payments', { method: 'POST', body: JSON.stringify({
         asset, purpose: $('walletPurpose').value, amount, txHash
       }) });
-      msg.textContent = result.message + ' Reference: ' + result.reference;
+      msg.textContent = 'Successfully submitted! Waiting for approval. Reference: ' + result.reference;
       $('walletAmount').value = ''; $('walletTxHash').value = '';
       await loadDashboard();
     } catch (e) { msg.textContent = e.message; }
