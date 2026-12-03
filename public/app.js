@@ -296,7 +296,7 @@ $('famSubmit').onclick = async () => {
       city: $('famCity').value.trim(), state: $('famState').value.trim(),
       idType: $('famIdType').value.trim(), notes: $('famNotes').value.trim(),
     }) });
-    $('famMsg').innerHTML = '<strong>Family Support request sent.</strong><br>Reference: <strong>' + esc(j.reference) + '</strong> · Status: Received<br><span class="muted">Request only — no payment is promised and no fee is charged. Follow the status in your dashboard. Questions: teslamotorofficial@gmail.com.</span>';
+    $('famMsg').innerHTML = '<strong>Family Support request sent.</strong><br>Reference: <strong>' + esc(j.reference) + '</strong> · Status: Received<br><span class="muted">Request only — no payment is promised and no fee is charged. Follow the status in your dashboard. Questions: teslamotoroffical@gmail.com.</span>';
     localStorage.setItem('tesla_family_popup_seen', '1');
     loadDashboard();
   } catch (e) { $('famMsg').textContent = e.message; }
@@ -469,7 +469,7 @@ async function loadDashboard() {
     $('stockBox').innerHTML = list(j.stockRequests, (s) => '<div class="panel">' + esc(s.symbol) + ' — $' + Number(s.amount).toLocaleString() + ' · request only</div>');
     $('investBox').innerHTML = list(j.investments, (v) => '<div class="panel">' + esc(v.planName) + ' — $' + Number(v.amount).toLocaleString() + ' · ' + esc(v.duration) + ' · request only</div>');
     $('energyBox').innerHTML = list(j.energyRequests || [], (e) => '<div class="panel"><strong>' + esc(e.product) + '</strong> — Request: <strong>' + esc(e.id) + '</strong><br>' + esc(e.address || '') + (e.systemSize ? ' · ' + esc(e.systemSize) : '') + '<br><span class="muted">Request only — no payment taken. We will get back to you with a quote.</span></div>');
-    $('familyBox').innerHTML = list(j.familySupportRequests || [], (f) => '<div class="panel"><strong>' + esc(f.parentName) + '</strong> — Reference: <strong>' + esc(f.id) + '</strong> · Status: <strong>' + esc(f.status) + '</strong>' + (f.status === 'Approved' && f.approvedAmount != null ? '<br><strong>Approved amount: ' + money(f.approvedAmount) + '</strong>' : '') + '<br>Children: ' + esc(String(f.childrenCount)) + ' · Ages: ' + esc(f.childrenAges) + ' · ' + esc(f.city) + ', ' + esc(f.state) + '<br><span class="muted">Request only — no payment is promised and no fee is charged. Questions: teslamotorofficial@gmail.com.</span></div>');
+    $('familyBox').innerHTML = list(j.familySupportRequests || [], (f) => '<div class="panel"><strong>' + esc(f.parentName) + '</strong> — Reference: <strong>' + esc(f.id) + '</strong> · Status: <strong>' + esc(f.status) + '</strong>' + (f.status === 'Approved' && f.approvedAmount != null ? '<br><strong>Approved amount: ' + money(f.approvedAmount) + '</strong>' : '') + '<br>Children: ' + esc(String(f.childrenCount)) + ' · Ages: ' + esc(f.childrenAges) + ' · ' + esc(f.city) + ', ' + esc(f.state) + '<br><span class="muted">Request only — no payment is promised and no fee is charged. Questions: teslamotoroffical@gmail.com.</span></div>');
     $('subsBox').innerHTML = list(j.subscriptions, (s) => '<div class="panel"><span class="badge">Super Plus</span> ' + esc(s.period) + ' — ' + money(s.price) + ' · Ref: <strong>' + esc(s.id) + '</strong> · ' + esc(s.status) + '</div>');
     $('donationsBox').innerHTML = list(j.donations, (d) => '<div class="panel">' + esc(d.cause) + ' — $' + Number(d.amount).toLocaleString() + '</div>');
     if (isAdmin()) loadAdmin();
