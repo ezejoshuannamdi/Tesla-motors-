@@ -292,3 +292,20 @@ input,select,textarea,button{max-width:100%;font-size:clamp(14px,1rem,16px)}
   #signupBtn,#signinBtn{padding:8px 12px!important}
   .grid{grid-template-columns:repeat(2,minmax(0,1fr))}
 }
+
+
+/* Models & Products photo gallery */
+#models .model-photo-card{overflow:hidden;display:flex;flex-direction:column}
+#models .model-photo-card .model-photo{
+  display:block;width:100%;height:clamp(190px,24vw,320px);
+  object-fit:cover;object-position:center;background:#f1eff5;
+}
+#models .model-photo-card .body{display:flex;flex-direction:column;gap:9px;flex:1}
+#models .model-photo-card .body>button{width:100%;margin-top:4px}
+#models .models-subheading{grid-column:1/-1;margin-top:18px}
+#models .models-subheading h2{margin-bottom:6px}
+#models #modelGrid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,280px),1fr));gap:clamp(14px,2vw,24px)}
+#models #modelGrid .models-subheading{grid-column:1/-1}
+@media(max-width:640px){
+  #models .model-photo-card .model-photo{height:clamp(190px,62vw,260px)}
+}
