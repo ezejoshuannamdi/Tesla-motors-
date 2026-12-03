@@ -140,3 +140,74 @@ footer{padding-left:var(--page-gutter);padding-right:var(--page-gutter)}
 }
 #dashboard .panel{overflow-wrap:anywhere}
 #dashboard .badge{white-space:nowrap}
+
+
+/* TESLA MOTORS premium palette: clean white, deep black and refined purple. */
+:root{
+  --red:#6d28d9;
+  --dark:#09090b;
+  --grey:#62616b;
+  --light:#f7f6fb;
+  --purple:#6d28d9;
+  --purple-deep:#4c1d95;
+  --purple-soft:#f1ebff;
+  --line:#e7e3ef;
+  color-scheme:light;
+}
+html,body{background:#fff!important;color:#17151c!important}
+body{background:linear-gradient(180deg,#fff 0%,#faf9fc 55%,#f5f2fa 100%)!important}
+header{
+  background:rgba(255,255,255,.97)!important;
+  color:#111!important;
+  border-bottom:1px solid #e5e0ed!important;
+  box-shadow:0 6px 24px rgba(25,15,45,.07)!important;
+  backdrop-filter:blur(14px);
+}
+.nav{background:transparent!important}
+.nav a,.brand{color:#17151c!important}
+.brand{font-weight:850;letter-spacing:.2em}
+.nav a{transition:color .18s ease}
+.nav a:hover,.nav a:focus-visible{color:#6d28d9!important}
+h1,h2,h3,h4{color:#17151c!important}
+h2{border-left:4px solid #6d28d9;padding-left:13px}
+.card,.panel,.upgrade-card,.modal .box{
+  background:#fff!important;color:#17151c!important;
+  border:1px solid #e7e3ef!important;
+  box-shadow:0 10px 30px rgba(31,20,50,.07)!important;
+}
+.card h1,.card h2,.card h3,.panel h1,.panel h2,.panel h3,
+.upgrade-card h1,.upgrade-card h2,.upgrade-card h3{color:#17151c!important}
+.card p,.panel p,.upgrade-card p,.card label,.panel label{color:#393642}
+.muted,.small.muted,.upgrade-muted{color:#686473!important}
+.notice{background:#f5f0ff!important;color:#211631!important;border:1px solid #d8c8ff!important}
+.notice strong{color:#5b21b6}
+input,select,textarea{background:#fff!important;color:#17151c!important;border:1px solid #cfc9da!important}
+input:focus,select:focus,textarea:focus{outline:2px solid #7c3aed!important;outline-offset:2px}
+button,.btn-red,.btn-dark,.btn-ghost{border-radius:8px}
+.btn-red{background:linear-gradient(135deg,#7c3aed,#5521a8)!important;color:#fff!important;border:1px solid #5b21b6!important;box-shadow:0 5px 14px rgba(109,40,217,.2)!important}
+.btn-dark{background:#111015!important;color:#fff!important;border:1px solid #111015!important}
+.btn-ghost{background:#fff!important;color:#4c1d95!important;border:1px solid #c9b7ef!important}
+.tabs button{background:#f5f3f8!important;color:#25212d!important;border:1px solid #e6e0ee}
+.tabs button.active{background:#17151c!important;color:#fff!important;border-color:#17151c}
+.tag,.pill{background:#f1ebff!important;color:#5521a8!important}
+table{background:#fff;color:#17151c}
+th{background:#17151c!important;color:#fff!important}
+td{color:#17151c}
+footer{background:#111015!important;color:#e8e5ed!important;border-top:3px solid #6d28d9!important}
+footer a{color:#c4a7ff!important}
+#botPanel{background:#fff!important;color:#17151c!important;border:1px solid #d8c8ff!important}
+#botPanel .row{background:#fff}
+#botLog{color:#17151c}
+.bubble{background:#f3f1f7!important;color:#17151c!important}
+.bubble.me{background:#eee5ff!important}
+.carousel{border:1px solid #e4dcef;box-shadow:0 16px 42px rgba(20,12,35,.14)}
+#sales-upgrades .upgrade-card{background:#fff!important;color:#17151c!important}
+#sales-upgrades .upgrade-card a{color:#5b21b6;font-weight:700}
+#botBtn{background:#6d28d9!important;color:#fff!important;box-shadow:0 8px 22px rgba(109,40,217,.28)!important}
+#dashboard>h3{border-left-color:#6d28d9!important}
+:focus-visible{outline:2px solid #7c3aed!important;outline-offset:3px}
+@media(max-width:760px){
+  .nav{background:#fff!important}
+  .nav a{color:#17151c!important}
+  header{box-shadow:0 4px 18px rgba(25,15,45,.08)!important}
+}
