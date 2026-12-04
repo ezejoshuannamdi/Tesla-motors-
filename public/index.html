@@ -425,6 +425,15 @@ loadVehicles();renderCatalog();loadTslaMarket();if(token){$('#accountBtn').textC
 
 
 
+<!-- Responsive Brevo chat placement: round button, fixed at the top-right on all screen sizes. -->
+<script>
+  window.BrevoConversationsSetup = {
+    buttonStyle: 'round',
+    buttonPosition: 'rt',
+    buttonSize: 60
+  };
+</script>
+
 <!-- Brevo Conversations live chat -->
 <script>
     (function(d, w, c) {
@@ -439,5 +448,21 @@ loadVehicles();renderCatalog();loadTslaMarket();if(token){$('#accountBtn').textC
     })(document, window, 'BrevoConversations');
 </script>
 <!-- /Brevo Conversations live chat -->
+<script>
+  // Re-apply the top-right placement when the visitor resizes or rotates a device.
+  (function () {
+    function positionSupportChat() {
+      if (typeof window.BrevoConversations === 'function') {
+        window.BrevoConversations('setButtonPosition', 'rt');
+      }
+    }
+    window.addEventListener('resize', positionSupportChat, { passive: true });
+    window.addEventListener('orientationchange', positionSupportChat, { passive: true });
+    document.addEventListener('visibilitychange', function () {
+      if (!document.hidden) positionSupportChat();
+    });
+  })();
+</script>
+
 
 </body></html>
