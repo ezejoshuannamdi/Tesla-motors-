@@ -39,18 +39,6 @@ window.TESLA_DATA = {
           "zeroToSixty": "Configuration dependent",
           "topSpeed": "Configuration dependent",
           "power": "Single motor, RWD"
-        },
-        {
-          "name": "Premium All-Wheel Drive",
-          "officialReferencePrice": 47490,
-          "originalPrice": 47490,
-          "price": 42741,
-          "currency": "USD",
-          "discountPercent": 10,
-          "rangeMi": "Market dependent",
-          "zeroToSixty": "Configuration dependent",
-          "topSpeed": "Configuration dependent",
-          "power": "Dual motor, AWD"
         }
       ],
       "gallery": [
@@ -117,18 +105,6 @@ window.TESLA_DATA = {
           "zeroToSixty": "Configuration dependent",
           "topSpeed": "Configuration dependent",
           "power": "Single motor, RWD"
-        },
-        {
-          "name": "All-Wheel Drive",
-          "officialReferencePrice": 49990,
-          "originalPrice": 49990,
-          "price": 44991,
-          "currency": "USD",
-          "discountPercent": 10,
-          "rangeMi": "Market dependent",
-          "zeroToSixty": "Configuration dependent",
-          "topSpeed": "Configuration dependent",
-          "power": "Dual motor, AWD"
         }
       ],
       "gallery": [
@@ -324,39 +300,15 @@ window.TESLA_DATA = {
       "trims": [
         {
           "name": "Dual Motor All-Wheel Drive",
-          "officialReferencePrice": 74990,
-          "originalPrice": 74990,
-          "price": 67491,
+          "officialReferencePrice": 82490,
+          "originalPrice": 82490,
+          "price": 74241,
           "currency": "USD",
           "discountPercent": 10,
           "rangeMi": "Market dependent",
           "zeroToSixty": "Configuration dependent",
           "topSpeed": "Configuration dependent",
           "power": "Dual motor, AWD"
-        },
-        {
-          "name": "Premium All-Wheel Drive",
-          "officialReferencePrice": 84990,
-          "originalPrice": 84990,
-          "price": 76491,
-          "currency": "USD",
-          "discountPercent": 10,
-          "rangeMi": "Market dependent",
-          "zeroToSixty": "Configuration dependent",
-          "topSpeed": "Configuration dependent",
-          "power": "Dual motor, AWD"
-        },
-        {
-          "name": "Cyberbeast",
-          "officialReferencePrice": 99990,
-          "originalPrice": 99990,
-          "price": 89991,
-          "currency": "USD",
-          "discountPercent": 10,
-          "rangeMi": "Market dependent",
-          "zeroToSixty": "Configuration dependent",
-          "topSpeed": "Configuration dependent",
-          "power": "Tri motor, AWD"
         }
       ],
       "gallery": [
