@@ -2318,6 +2318,171 @@ window.TESLA_DATA = {
       "imageAlt": "Homes & Services product or service illustration",
       "priceLabel": "Request quote",
       "supplierType": "Independent enquiry / service listing"
+    },
+    {
+      "id": "catalog-191",
+      "name": "Home energy system design review",
+      "category": "Homes & Services",
+      "tagline": "Independent home-energy planning service",
+      "detail": "Indicative catalogue entry only. This is not confirmation of Tesla-manufactured stock, seller ownership, compatibility, installation, or availability. Request a written quote and verify all specifications before purchase.",
+      "image": "https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?auto=format&fit=crop&w=1000&q=80",
+      "imageAlt": "Home energy service illustration",
+      "priceLabel": "Request quote",
+      "supplierType": "Independent enquiry / service listing"
+    },
+    {
+      "id": "catalog-192",
+      "name": "Solar-powered home charging concept",
+      "category": "Homes & Services",
+      "tagline": "Independent home-energy planning service",
+      "detail": "Indicative catalogue entry only. This is not confirmation of Tesla-manufactured stock, seller ownership, compatibility, installation, or availability. Request a written quote and verify all specifications before purchase.",
+      "image": "https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?auto=format&fit=crop&w=1000&q=80",
+      "imageAlt": "Home energy service illustration",
+      "priceLabel": "Request quote",
+      "supplierType": "Independent enquiry / service listing"
+    },
+    {
+      "id": "catalog-193",
+      "name": "Battery-backed home essentials package",
+      "category": "Homes & Services",
+      "tagline": "Independent home-energy planning service",
+      "detail": "Indicative catalogue entry only. This is not confirmation of Tesla-manufactured stock, seller ownership, compatibility, installation, or availability. Request a written quote and verify all specifications before purchase.",
+      "image": "https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?auto=format&fit=crop&w=1000&q=80",
+      "imageAlt": "Home energy service illustration",
+      "priceLabel": "Request quote",
+      "supplierType": "Independent enquiry / service listing"
+    },
+    {
+      "id": "catalog-194",
+      "name": "Home energy monitoring service plan",
+      "category": "Homes & Services",
+      "tagline": "Independent home-energy planning service",
+      "detail": "Indicative catalogue entry only. This is not confirmation of Tesla-manufactured stock, seller ownership, compatibility, installation, or availability. Request a written quote and verify all specifications before purchase.",
+      "image": "https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?auto=format&fit=crop&w=1000&q=80",
+      "imageAlt": "Home energy service illustration",
+      "priceLabel": "Request quote",
+      "supplierType": "Independent enquiry / service listing"
+    },
+    {
+      "id": "catalog-195",
+      "name": "Home electrical safety inspection",
+      "category": "Homes & Services",
+      "tagline": "Independent home-energy planning service",
+      "detail": "Indicative catalogue entry only. This is not confirmation of Tesla-manufactured stock, seller ownership, compatibility, installation, or availability. Request a written quote and verify all specifications before purchase.",
+      "image": "https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?auto=format&fit=crop&w=1000&q=80",
+      "imageAlt": "Home energy service illustration",
+      "priceLabel": "Request quote",
+      "supplierType": "Independent enquiry / service listing"
+    },
+    {
+      "id": "catalog-196",
+      "name": "Solar panel output troubleshooting",
+      "category": "Homes & Services",
+      "tagline": "Independent home-energy planning service",
+      "detail": "Indicative catalogue entry only. This is not confirmation of Tesla-manufactured stock, seller ownership, compatibility, installation, or availability. Request a written quote and verify all specifications before purchase.",
+      "image": "https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?auto=format&fit=crop&w=1000&q=80",
+      "imageAlt": "Home energy service illustration",
+      "priceLabel": "Request quote",
+      "supplierType": "Independent enquiry / service listing"
+    },
+    {
+      "id": "catalog-197",
+      "name": "Home battery backup readiness check",
+      "category": "Homes & Services",
+      "tagline": "Independent home-energy planning service",
+      "detail": "Indicative catalogue entry only. This is not confirmation of Tesla-manufactured stock, seller ownership, compatibility, installation, or availability. Request a written quote and verify all specifications before purchase.",
+      "image": "https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?auto=format&fit=crop&w=1000&q=80",
+      "imageAlt": "Home energy service illustration",
+      "priceLabel": "Request quote",
+      "supplierType": "Independent enquiry / service listing"
+    },
+    {
+      "id": "catalog-198",
+      "name": "Residential energy storage upgrade plan",
+      "category": "Homes & Services",
+      "tagline": "Independent home-energy planning service",
+      "detail": "Indicative catalogue entry only. This is not confirmation of Tesla-manufactured stock, seller ownership, compatibility, installation, or availability. Request a written quote and verify all specifications before purchase.",
+      "image": "https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?auto=format&fit=crop&w=1000&q=80",
+      "imageAlt": "Home energy service illustration",
+      "priceLabel": "Request quote",
+      "supplierType": "Independent enquiry / service listing"
+    },
+    {
+      "id": "catalog-199",
+      "name": "Smart-home energy automation consultation",
+      "category": "Homes & Services",
+      "tagline": "Independent home-energy planning service",
+      "detail": "Indicative catalogue entry only. This is not confirmation of Tesla-manufactured stock, seller ownership, compatibility, installation, or availability. Request a written quote and verify all specifications before purchase.",
+      "image": "https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?auto=format&fit=crop&w=1000&q=80",
+      "imageAlt": "Home energy service illustration",
+      "priceLabel": "Request quote",
+      "supplierType": "Independent enquiry / service listing"
+    },
+    {
+      "id": "catalog-200",
+      "name": "Home solar and storage maintenance visit",
+      "category": "Homes & Services",
+      "tagline": "Independent home-energy planning service",
+      "detail": "Indicative catalogue entry only. This is not confirmation of Tesla-manufactured stock, seller ownership, compatibility, installation, or availability. Request a written quote and verify all specifications before purchase.",
+      "image": "https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?auto=format&fit=crop&w=1000&q=80",
+      "imageAlt": "Home energy service illustration",
+      "priceLabel": "Request quote",
+      "supplierType": "Independent enquiry / service listing"
+    },
+    {
+      "id": "catalog-201",
+      "name": "Residential energy project coordination",
+      "category": "Homes & Services",
+      "tagline": "Independent home-energy planning service",
+      "detail": "Indicative catalogue entry only. This is not confirmation of Tesla-manufactured stock, seller ownership, compatibility, installation, or availability. Request a written quote and verify all specifications before purchase.",
+      "image": "https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?auto=format&fit=crop&w=1000&q=80",
+      "imageAlt": "Home energy service illustration",
+      "priceLabel": "Request quote",
+      "supplierType": "Independent enquiry / service listing"
+    },
+    {
+      "id": "catalog-202",
+      "name": "Energy system documentation package",
+      "category": "Homes & Services",
+      "tagline": "Independent home-energy planning service",
+      "detail": "Indicative catalogue entry only. This is not confirmation of Tesla-manufactured stock, seller ownership, compatibility, installation, or availability. Request a written quote and verify all specifications before purchase.",
+      "image": "https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?auto=format&fit=crop&w=1000&q=80",
+      "imageAlt": "Home energy service illustration",
+      "priceLabel": "Request quote",
+      "supplierType": "Independent enquiry / service listing"
+    },
+    {
+      "id": "catalog-203",
+      "name": "Home energy installation planning",
+      "category": "Homes & Services",
+      "tagline": "Independent home-energy planning service",
+      "detail": "Indicative catalogue entry only. This is not confirmation of Tesla-manufactured stock, seller ownership, compatibility, installation, or availability. Request a written quote and verify all specifications before purchase.",
+      "image": "https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?auto=format&fit=crop&w=1000&q=80",
+      "imageAlt": "Home energy service illustration",
+      "priceLabel": "Request quote",
+      "supplierType": "Independent enquiry / service listing"
+    },
+    {
+      "id": "catalog-204",
+      "name": "Solar and storage system handover support",
+      "category": "Homes & Services",
+      "tagline": "Independent home-energy planning service",
+      "detail": "Indicative catalogue entry only. This is not confirmation of Tesla-manufactured stock, seller ownership, compatibility, installation, or availability. Request a written quote and verify all specifications before purchase.",
+      "image": "https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?auto=format&fit=crop&w=1000&q=80",
+      "imageAlt": "Home energy service illustration",
+      "priceLabel": "Request quote",
+      "supplierType": "Independent enquiry / service listing"
+    },
+    {
+      "id": "catalog-205",
+      "name": "Annual home energy optimization review",
+      "category": "Homes & Services",
+      "tagline": "Independent home-energy planning service",
+      "detail": "Indicative catalogue entry only. This is not confirmation of Tesla-manufactured stock, seller ownership, compatibility, installation, or availability. Request a written quote and verify all specifications before purchase.",
+      "image": "https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?auto=format&fit=crop&w=1000&q=80",
+      "imageAlt": "Home energy service illustration",
+      "priceLabel": "Request quote",
+      "supplierType": "Independent enquiry / service listing"
     }
   ]
 };
