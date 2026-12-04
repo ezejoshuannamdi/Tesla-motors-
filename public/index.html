@@ -11,6 +11,39 @@
 @media(max-width:560px){.catalog-grid{grid-template-columns:1fr 1fr;gap:10px}.catalog-card img{height:115px}.catalog-card-body{padding:11px}.catalog-card h3{font-size:14px}.catalog-card p{font-size:11px;min-height:66px}.catalog-toolbar input,.catalog-toolbar select{width:100%}}
 @media(max-width:850px){.navlinks{display:none}.grid{grid-template-columns:repeat(2,minmax(0,1fr))}.feature-row{grid-template-columns:1fr}.hero{min-height:540px}.section{padding:60px 6vw}}
 @media(max-width:560px){.grid{grid-template-columns:1fr}.nav{padding:0 5vw;height:64px}.navright .btn{padding:10px 13px;font-size:12px}.hero{padding:55px 7vw;min-height:510px}.section-head{display:block}.two{grid-template-columns:1fr}.vehicle img{height:220px}}
+
+/* Dynamic catalogue, cart and rotating showcase */
+#catalogGrid{grid-template-columns:repeat(auto-fill,minmax(220px,1fr))}
+.catalog-card{display:flex;flex-direction:column;min-height:100%}
+.catalog-card img{height:165px;object-fit:cover}
+.catalog-card-body{display:flex;flex:1;flex-direction:column}
+.catalog-card-body .catalog-actions{display:flex;gap:8px;flex-wrap:wrap;margin-top:auto;padding-top:12px}
+.catalog-card-body .catalog-actions button{flex:1;min-width:90px}
+.catalog-description{font-size:12px;color:var(--muted);line-height:1.55;min-height:68px}
+.catalog-price{font-weight:800;margin:8px 0}
+.catalog-image-note{font-size:10px;color:var(--muted);margin-top:5px}
+#dynamicShowcase{position:relative;min-height:520px;overflow:hidden;background:#17131f;color:#fff}
+#dynamicShowcase .showcase-slide{position:absolute;inset:0;display:none;align-items:center;padding:70px 9vw;background-size:cover;background-position:center}
+#dynamicShowcase .showcase-slide.active{display:flex}
+#dynamicShowcase .showcase-copy{max-width:560px;background:#17131fbb;padding:26px;border-radius:16px}
+#dynamicShowcase h1{font-size:clamp(38px,6vw,68px);line-height:1;margin:12px 0}
+#dynamicShowcase p{line-height:1.65;color:#eee}
+.showcase-controls{position:absolute;bottom:22px;left:0;right:0;display:flex;justify-content:center;align-items:center;gap:12px;z-index:3}
+.showcase-controls button{border:1px solid #ffffff99;background:#17131f99;color:#fff;border-radius:50%;width:38px;height:38px}
+.showcase-dots{display:flex;gap:8px}
+.showcase-dots button{width:9px;height:9px;padding:0;border:0;background:#ffffff88}
+.showcase-dots button.active{background:#fff;transform:scale(1.25)}
+#catalogCartBar{position:sticky;bottom:10px;z-index:8;display:flex;justify-content:space-between;align-items:center;gap:12px;background:#17131fee;color:#fff;padding:13px 18px;border-radius:14px;margin:18px 0;box-shadow:0 8px 28px #0002}
+#catalogCheckoutModal{display:none;position:fixed;inset:0;z-index:100;background:#100d17bb;align-items:center;justify-content:center;padding:16px}
+#catalogCheckoutModal.open{display:flex}
+#catalogCheckoutModal .checkout-panel{background:#fff;color:var(--ink);width:min(720px,100%);max-height:90vh;overflow:auto;border-radius:18px;padding:24px}
+#catalogCheckoutModal input,#catalogCheckoutModal select,#catalogCheckoutModal textarea{width:100%;border:1px solid var(--line);border-radius:9px;padding:11px;margin:6px 0 12px}
+.wallet-choice{border:1px solid var(--line);border-radius:10px;padding:12px;margin:10px 0;overflow-wrap:anywhere}
+.wallet-choice code{font-size:11px;word-break:break-all}
+.checkout-warning{font-size:12px;line-height:1.55;color:#6d4b16;background:#fff7e6;padding:12px;border-radius:10px}
+.catalog-disclosure{font-size:11px;color:var(--muted);line-height:1.5}
+@media(max-width:600px){#catalogGrid{grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}.catalog-card img{height:112px}.catalog-card-body{padding:10px}.catalog-description{font-size:11px;min-height:80px}#dynamicShowcase{min-height:480px}#dynamicShowcase .showcase-slide{padding:32px 6vw}#dynamicShowcase .showcase-copy{padding:18px}#catalogCartBar{font-size:12px}}
+
 </style>
 </head>
 <body>
@@ -62,4 +95,79 @@ $('#stockRequestForm').onsubmit=async e=>{e.preventDefault();if(!token){showStat
 
 loadVehicles();renderCatalog();loadTslaMarket();if(token){$('#accountBtn').textContent='Account active';loadWalletHistory()}
 </script>
+
+<script>
+/* Independent, resilient catalogue enhancement. Keeps all prices quote-based until verified. */
+(()=> {
+ const data=window.TESLA_DATA||{};
+ const products=Array.isArray(data.CATALOG_PRODUCTS)?data.CATALOG_PRODUCTS:[];
+ const models=Array.isArray(data.MODELS)?data.MODELS:[];
+ const $=s=>document.querySelector(s);
+ const esc=v=>String(v??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+ const details=p=>p.detail||('Explore '+p.name+'. Ask for a written quote to confirm exact specifications, compatibility, availability, delivery and warranty terms.');
+ let cart=[];
+ try{cart=JSON.parse(localStorage.getItem('teslaCatalogCart')||'[]')}catch(_){cart=[]}
+ const saveCart=()=>{try{localStorage.setItem('teslaCatalogCart',JSON.stringify(cart))}catch(_){}};
+ const wallet={BTC:data.BTC_ADDRESS||'',ETH:data.ETH_ADDRESS||'',SOL:data.SOL_ADDRESS||''};
+ function installShowcase(){
+  const old=$('.hero');
+  if(!old||!old.parentNode)return;
+  const featured=models.slice(0,5).map(m=>({title:m.name,subtitle:m.description||m.tagline,image:m.image,href:'#vehicles',cta:'Explore vehicle'}));
+  const used=new Set();products.forEach(p=>{if(!used.has(p.category)){used.add(p.category);featured.push({title:p.category,subtitle:p.tagline||details(p),image:p.image,href:'#catalog',cta:'Browse catalogue'})}});
+  if(!featured.length)return;
+  const section=document.createElement('section');section.id='dynamicShowcase';section.setAttribute('aria-label','Featured products carousel');
+  section.innerHTML=featured.map((p,i)=>'<article class="showcase-slide '+(i===0?'active':'')+'" style="background-image:linear-gradient(90deg,#17131fe8,#17131f35),url(\''+esc(p.image)+'\')"><div class="showcase-copy"><div class="eyebrow">Featured collection · '+(i+1)+' / '+featured.length+'</div><h1>'+esc(p.title)+'</h1><p>'+esc(p.subtitle)+'</p><a class="btn" href="'+esc(p.href)+'">'+esc(p.cta)+'</a></div></article>').join('')+'<div class="showcase-controls"><button type="button" id="showPrev" aria-label="Previous slide">‹</button><div class="showcase-dots">'+featured.map((_,i)=>'<button type="button" data-slide="'+i+'" aria-label="Go to slide '+(i+1)+'" class="'+(i===0?'active':'')+'"></button>').join('')+'</div><button type="button" id="showNext" aria-label="Next slide">›</button></div>';
+  old.parentNode.insertBefore(section,old);old.style.display='none';
+  const slides=[...section.querySelectorAll('.showcase-slide')],dots=[...section.querySelectorAll('.showcase-dots button')];let current=0,timer;
+  const show=n=>{current=(n+slides.length)%slides.length;slides.forEach((x,i)=>x.classList.toggle('active',i===current));dots.forEach((x,i)=>x.classList.toggle('active',i===current))};
+  const start=()=>{clearInterval(timer);timer=setInterval(()=>show(current+1),5500)};
+  section.querySelector('#showPrev').onclick=()=>{show(current-1);start()};
+  section.querySelector('#showNext').onclick=()=>{show(current+1);start()};
+  dots.forEach(d=>d.onclick=()=>{show(Number(d.dataset.slide));start()});
+  section.addEventListener('mouseenter',()=>clearInterval(timer));section.addEventListener('mouseleave',start);start();
+ }
+ function installCartUi(){
+  const catalog=$('#catalog');if(!catalog||$('#catalogCartBar'))return;
+  const bar=document.createElement('div');bar.id='catalogCartBar';bar.innerHTML='<span id="catalogCartCount">Cart: 0 items</span><button class="btn" id="catalogCheckoutBtn" type="button">Review cart / checkout</button>';
+  const grid=$('#catalogGrid');if(grid)grid.after(bar);
+  const modal=document.createElement('div');modal.id='catalogCheckoutModal';modal.innerHTML='<div class="checkout-panel" role="dialog" aria-modal="true" aria-labelledby="catalogCheckoutTitle"><h2 id="catalogCheckoutTitle">Review your enquiry</h2><div id="catalogCartLines"></div><div class="checkout-warning">This independent catalogue is not an official Tesla store. Listings are not verified stock. Prices and availability must be confirmed in writing. Do not send cryptocurrency until you have received and independently checked a written quote and invoice. Blockchain transfers are generally irreversible.</div><form id="catalogCheckoutForm"><label>Your name</label><input name="name" required maxlength="100"><label>Email address</label><input name="email" type="email" required maxlength="160"><label>Phone (optional)</label><input name="phone" maxlength="50"><label>Preferred payment method (for discussion only)</label><select name="paymentPreference"><option value="BTC">Bitcoin (BTC)</option><option value="ETH">Ethereum (ETH)</option><option value="SOL">Solana (SOL)</option><option value="Discuss options">Discuss options first</option></select><label>Delivery location / notes</label><textarea name="message" rows="3" placeholder="Country, city, item options or questions"></textarea><button class="btn" type="submit">Send order and quote request</button> <button class="btn light" type="button" id="catalogCloseBtn">Continue shopping</button><p id="catalogCheckoutStatus" class="small" role="status"></p></form><div id="catalogWalletOptions" hidden></div></div>';
+  document.body.appendChild(modal);
+  const renderCart=()=>{
+   $('#catalogCartCount').textContent='Cart: '+cart.reduce((n,x)=>n+x.qty,0)+' item(s)';
+   $('#catalogCartLines').innerHTML=cart.length?cart.map((x,i)=>'<div class="wallet-choice"><b>'+esc(x.name)+'</b> · Qty '+x.qty+'<div class="small">Price: quote required</div><button type="button" data-remove="'+i+'" class="btn light">Remove</button></div>').join(''):'<p>Your cart is empty. Add products from the catalogue first.</p>';
+   $('#catalogCartLines').querySelectorAll('[data-remove]').forEach(b=>b.onclick=()=>{cart.splice(Number(b.dataset.remove),1);saveCart();renderCart()});
+   $('#catalogCheckoutBtn').disabled=!cart.length;
+  };
+  window.addCatalogItem=id=>{const p=products.find(x=>x.id===id);if(!p)return;const found=cart.find(x=>x.id===id);if(found)found.qty++;else cart.push({id:p.id,name:p.name,qty:1});saveCart();renderCart();$('#catalogCartBar').scrollIntoView({behavior:'smooth',block:'nearest'})};
+  window.showCatalogDetails=id=>{const p=products.find(x=>x.id===id);if(!p)return;const dialog=document.createElement('div');dialog.id='catalogDetailDialog';dialog.style.cssText='position:fixed;inset:0;z-index:110;background:#100d17bb;display:flex;align-items:center;justify-content:center;padding:16px';dialog.innerHTML='<div style="background:white;border-radius:16px;padding:22px;width:min(560px,100%);max-height:90vh;overflow:auto"><img src="'+esc(p.image)+'" alt="'+esc(p.imageAlt||p.name)+'" style="width:100%;max-height:230px;object-fit:cover;border-radius:10px"><p class="small">Illustrative category image</p><span class="pill">'+esc(p.category)+'</span><h2>'+esc(p.name)+'</h2><p>'+esc(p.tagline||'')+'</p><p>'+esc(details(p))+'</p><p class="small">Supplier / listing type: '+esc(p.supplierType||'Independent enquiry listing')+'</p><b>Price: written quote required</b><p><button class="btn" id="detailAdd">Add to cart</button> <button class="btn light" id="detailClose">Close</button></p></div>';document.body.appendChild(dialog);$('#detailAdd').onclick=()=>{dialog.remove();window.addCatalogItem(id)};$('#detailClose').onclick=()=>dialog.remove();dialog.addEventListener('click',e=>{if(e.target===dialog)dialog.remove()})};
+  $('#catalogCheckoutBtn').onclick=()=>{renderCart();modal.classList.add('open')};$('#catalogCloseBtn').onclick=()=>modal.classList.remove('open');
+  $('#catalogCheckoutForm').onsubmit=async e=>{
+   e.preventDefault();if(!cart.length)return;
+   const f=e.currentTarget,fd=new FormData(f),items=cart.map(x=>x.name+' (qty '+x.qty+')').join('\n');
+   const message='Catalogue order / quote request\nItems:\n'+items+'\nPreferred payment discussion: '+fd.get('paymentPreference')+'\nDelivery / customer notes: '+(fd.get('message')||'Not supplied')+'\nPlease confirm item availability, exact price, seller details, shipping, returns and a written invoice before any payment.';
+   const status=$('#catalogCheckoutStatus');status.textContent='Sending your request…';
+   try{const res=await fetch('/api/support-enquiries',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({name:fd.get('name'),email:fd.get('email'),interest:'Catalogue order and written quote',message})});const out=await res.json();if(!res.ok)throw new Error(out.error||'Could not send request.');status.textContent='Request sent. The site operator must confirm availability and send a written quote before you pay. No payment has been taken.';cart=[];saveCart();renderCart();f.reset();}catch(err){status.textContent=err.message+' You can also email '+(data.SUPPORT_EMAIL||'the support address')+'.'}
+  };
+  renderCart();
+ }
+ function renderAllCatalog(){
+  const grid=$('#catalogGrid');if(!grid||!products.length){if(grid)grid.innerHTML='<p>Catalogue data is temporarily unavailable. Please refresh the page.</p>';return}
+  const search=$('#catalogSearch'),category=$('#catalogCategory'),count=$('#catalogCount');
+  const categoryOptions=[...new Set(products.map(p=>p.category))];
+  if(category){const current=category.value||'All';category.innerHTML='<option value="All">All categories</option>'+categoryOptions.map(c=>'<option value="'+esc(c)+'">'+esc(c)+'</option>').join('');category.value=categoryOptions.includes(current)?current:'All'}
+  const render=()=>{
+   const q=(search?.value||'').trim().toLowerCase(),cat=category?.value||'All';
+   const found=products.filter(p=>(cat==='All'||p.category===cat)&&(!q||(p.name+' '+p.category+' '+(p.tagline||'')+' '+details(p)).toLowerCase().includes(q)));
+   grid.innerHTML=found.map(p=>'<article class="catalog-card"><img src="'+esc(p.image)+'" alt="'+esc(p.imageAlt||p.name)+'" loading="lazy"><div class="catalog-card-body"><span class="pill">'+esc(p.category)+'</span><h3>'+esc(p.name)+'</h3><p class="catalog-description">'+esc(p.tagline||'Independent catalogue listing')+'</p><p class="catalog-description">'+esc(details(p))+'</p><div class="catalog-price">Price: written quote required</div><div class="catalog-image-note">Illustrative category image · verify exact item and compatibility</div><div class="catalog-actions"><button class="btn light" type="button" data-details="'+esc(p.id)+'">Details</button><button class="btn" type="button" data-add="'+esc(p.id)+'">Add to cart</button></div></div></article>').join('');
+   if(count)count.textContent=found.length+' of '+products.length+' catalogue listings';
+   grid.querySelectorAll('[data-add]').forEach(b=>b.onclick=()=>window.addCatalogItem(b.dataset.add));
+   grid.querySelectorAll('[data-details]').forEach(b=>b.onclick=()=>window.showCatalogDetails(b.dataset.details));
+  };
+  search?.addEventListener('input',render);category?.addEventListener('change',render);render();
+ }
+ function boot(){installShowcase();renderAllCatalog();installCartUi();}
+ if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',boot,{once:true});else boot();
+})();
+</script>
+
 </body></html>
