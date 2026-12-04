@@ -120,9 +120,9 @@ window.TESLA_DATA = {
         },
         {
           "name": "All-Wheel Drive",
-          "officialReferencePrice": 41990,
-          "originalPrice": 41990,
-          "price": 37791,
+          "officialReferencePrice": 49990,
+          "originalPrice": 49990,
+          "price": 44991,
           "currency": "USD",
           "discountPercent": 10,
           "rangeMi": "Market dependent",
@@ -324,9 +324,9 @@ window.TESLA_DATA = {
       "trims": [
         {
           "name": "Dual Motor All-Wheel Drive",
-          "officialReferencePrice": 82490,
-          "originalPrice": 82490,
-          "price": 74241,
+          "officialReferencePrice": 74990,
+          "originalPrice": 74990,
+          "price": 67491,
           "currency": "USD",
           "discountPercent": 10,
           "rangeMi": "Market dependent",
@@ -336,9 +336,9 @@ window.TESLA_DATA = {
         },
         {
           "name": "Premium All-Wheel Drive",
-          "officialReferencePrice": 97490,
-          "originalPrice": 97490,
-          "price": 87741,
+          "officialReferencePrice": 84990,
+          "originalPrice": 84990,
+          "price": 76491,
           "currency": "USD",
           "discountPercent": 10,
           "rangeMi": "Market dependent",
@@ -348,9 +348,9 @@ window.TESLA_DATA = {
         },
         {
           "name": "Cyberbeast",
-          "officialReferencePrice": 114990,
-          "originalPrice": 114990,
-          "price": 103491,
+          "officialReferencePrice": 99990,
+          "originalPrice": 99990,
+          "price": 89991,
           "currency": "USD",
           "discountPercent": 10,
           "rangeMi": "Market dependent",
@@ -387,7 +387,10 @@ window.TESLA_DATA = {
       ],
       "priceCurrency": "USD",
       "priceNote": "Illustrative independent offer calculated at 10% below the current Tesla US vehicle price reference. Taxes, delivery, registration and options are not included. Confirm availability and final written quote with support.",
-      "priceSource": "https://www.tesla.com/cybertruck/design"
+      "priceSource": "https://www.tesla.com/cybertruck/design",
+      "priceLabel": "$67,491 starting · 10% below Tesla US reference of $74,990",
+      "advertisedPrice": 67491,
+      "referencePrice": 74990
     },
     {
       "id": "roadster",
