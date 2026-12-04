@@ -432,33 +432,33 @@ window.TESLA_DATA = {
       "tagline": "Independent enquiry listing",
       "detail": "Indicative catalogue entry only. This is not confirmation of Tesla-manufactured stock, seller ownership, compatibility, installation, or availability. Request a written quote and verify all specifications before purchase.",
       "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Tesla%20Model%203%20Aero%20Wheel.png",
-      "imageAlt": "Model 3 all-weather floor mats — illustrative category photo",
+      "imageAlt": "Model 3 all-weather floor mats — illustrative category photograph",
       "priceLabel": "Request quote",
       "supplierType": "Third-party accessory; compatibility must be confirmed",
       "gallery": [
         {
           "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Tesla%20Model%203%20Aero%20Wheel.png",
-          "label": "Wheel and rim detail",
-          "credit": "Illustrative category photograph; see source page for reuse terms",
-          "licenseUrl": "https://commons.wikimedia.org/wiki/Category:Accessories"
+          "label": "Tesla Model 3 wheel",
+          "credit": "Real illustrative photograph; attribution and reuse terms on source page",
+          "licenseUrl": "https://commons.wikimedia.org"
         },
         {
           "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Tesla%20Cybertruck%20Wheel%20With%20Goodyear%20Tire.jpg",
-          "label": "Wheel and tire",
-          "credit": "Illustrative category photograph; see source page for reuse terms",
-          "licenseUrl": "https://commons.wikimedia.org/wiki/Category:Accessories"
+          "label": "Cybertruck wheel and tire",
+          "credit": "Real illustrative photograph; attribution and reuse terms on source page",
+          "licenseUrl": "https://commons.wikimedia.org"
         },
         {
           "src": "https://commons.wikimedia.org/wiki/Special:FilePath/The%20tire%20wheel%20of%20TESLA%20MODEL%203.jpg",
-          "label": "Wheel assembly",
-          "credit": "Illustrative category photograph; see source page for reuse terms",
-          "licenseUrl": "https://commons.wikimedia.org/wiki/Category:Accessories"
+          "label": "Tesla wheel detail",
+          "credit": "Real illustrative photograph; attribution and reuse terms on source page",
+          "licenseUrl": "https://commons.wikimedia.org"
         },
         {
           "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Tesla%20wheel%20(2276947358).jpg",
-          "label": "Wheel detail",
-          "credit": "Illustrative category photograph; see source page for reuse terms",
-          "licenseUrl": "https://commons.wikimedia.org/wiki/Category:Accessories"
+          "label": "Tesla alloy wheel",
+          "credit": "Real illustrative photograph; attribution and reuse terms on source page",
+          "licenseUrl": "https://commons.wikimedia.org"
         }
       ]
     },
@@ -469,33 +469,33 @@ window.TESLA_DATA = {
       "tagline": "Independent enquiry listing",
       "detail": "Indicative catalogue entry only. This is not confirmation of Tesla-manufactured stock, seller ownership, compatibility, installation, or availability. Request a written quote and verify all specifications before purchase.",
       "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Tesla%20Model%203%20Aero%20Wheel.png",
-      "imageAlt": "Model Y all-weather floor mats — illustrative category photo",
+      "imageAlt": "Model Y all-weather floor mats — illustrative category photograph",
       "priceLabel": "Request quote",
       "supplierType": "Third-party accessory; compatibility must be confirmed",
       "gallery": [
         {
           "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Tesla%20Model%203%20Aero%20Wheel.png",
-          "label": "Wheel and rim detail",
-          "credit": "Illustrative category photograph; see source page for reuse terms",
-          "licenseUrl": "https://commons.wikimedia.org/wiki/Category:Accessories"
+          "label": "Tesla Model 3 wheel",
+          "credit": "Real illustrative photograph; attribution and reuse terms on source page",
+          "licenseUrl": "https://commons.wikimedia.org"
         },
         {
           "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Tesla%20Cybertruck%20Wheel%20With%20Goodyear%20Tire.jpg",
-          "label": "Wheel and tire",
-          "credit": "Illustrative category photograph; see source page for reuse terms",
-          "licenseUrl": "https://commons.wikimedia.org/wiki/Category:Accessories"
+          "label": "Cybertruck wheel and tire",
+          "credit": "Real illustrative photograph; attribution and reuse terms on source page",
+          "licenseUrl": "https://commons.wikimedia.org"
         },
         {
           "src": "https://commons.wikimedia.org/wiki/Special:FilePath/The%20tire%20wheel%20of%20TESLA%20MODEL%203.jpg",
-          "label": "Wheel assembly",
-          "credit": "Illustrative category photograph; see source page for reuse terms",
-          "licenseUrl": "https://commons.wikimedia.org/wiki/Category:Accessories"
+          "label": "Tesla wheel detail",
+          "credit": "Real illustrative photograph; attribution and reuse terms on source page",
+          "licenseUrl": "https://commons.wikimedia.org"
         },
         {
           "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Tesla%20wheel%20(2276947358).jpg",
-          "label": "Wheel detail",
-          "credit": "Illustrative category photograph; see source page for reuse terms",
-          "licenseUrl": "https://commons.wikimedia.org/wiki/Category:Accessories"
+          "label": "Tesla alloy wheel",
+          "credit": "Real illustrative photograph; attribution and reuse terms on source page",
+          "licenseUrl": "https://commons.wikimedia.org"
         }
       ]
     },
@@ -506,33 +506,33 @@ window.TESLA_DATA = {
       "tagline": "Independent enquiry listing",
       "detail": "Indicative catalogue entry only. This is not confirmation of Tesla-manufactured stock, seller ownership, compatibility, installation, or availability. Request a written quote and verify all specifications before purchase.",
       "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Tesla%20Model%203%20Aero%20Wheel.png",
-      "imageAlt": "Model S all-weather floor mats — illustrative category photo",
+      "imageAlt": "Model S all-weather floor mats — illustrative category photograph",
       "priceLabel": "Request quote",
       "supplierType": "Third-party accessory; compatibility must be confirmed",
       "gallery": [
         {
           "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Tesla%20Model%203%20Aero%20Wheel.png",
-          "label": "Wheel and rim detail",
-          "credit": "Illustrative category photograph; see source page for reuse terms",
-          "licenseUrl": "https://commons.wikimedia.org/wiki/Category:Accessories"
+          "label": "Tesla Model 3 wheel",
+          "credit": "Real illustrative photograph; attribution and reuse terms on source page",
+          "licenseUrl": "https://commons.wikimedia.org"
         },
         {
           "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Tesla%20Cybertruck%20Wheel%20With%20Goodyear%20Tire.jpg",
-          "label": "Wheel and tire",
-          "credit": "Illustrative category photograph; see source page for reuse terms",
-          "licenseUrl": "https://commons.wikimedia.org/wiki/Category:Accessories"
+          "label": "Cybertruck wheel and tire",
+          "credit": "Real illustrative photograph; attribution and reuse terms on source page",
+          "licenseUrl": "https://commons.wikimedia.org"
         },
         {
           "src": "https://commons.wikimedia.org/wiki/Special:FilePath/The%20tire%20wheel%20of%20TESLA%20MODEL%203.jpg",
-          "label": "Wheel assembly",
-          "credit": "Illustrative category photograph; see source page for reuse terms",
-          "licenseUrl": "https://commons.wikimedia.org/wiki/Category:Accessories"
+          "label": "Tesla wheel detail",
+          "credit": "Real illustrative photograph; attribution and reuse terms on source page",
+          "licenseUrl": "https://commons.wikimedia.org"
         },
         {
           "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Tesla%20wheel%20(2276947358).jpg",
-          "label": "Wheel detail",
-          "credit": "Illustrative category photograph; see source page for reuse terms",
-          "licenseUrl": "https://commons.wikimedia.org/wiki/Category:Accessories"
+          "label": "Tesla alloy wheel",
+          "credit": "Real illustrative photograph; attribution and reuse terms on source page",
+          "licenseUrl": "https://commons.wikimedia.org"
         }
       ]
     },
@@ -543,33 +543,33 @@ window.TESLA_DATA = {
       "tagline": "Independent enquiry listing",
       "detail": "Indicative catalogue entry only. This is not confirmation of Tesla-manufactured stock, seller ownership, compatibility, installation, or availability. Request a written quote and verify all specifications before purchase.",
       "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Tesla%20Model%203%20Aero%20Wheel.png",
-      "imageAlt": "Model X all-weather floor mats — illustrative category photo",
+      "imageAlt": "Model X all-weather floor mats — illustrative category photograph",
       "priceLabel": "Request quote",
       "supplierType": "Third-party accessory; compatibility must be confirmed",
       "gallery": [
         {
           "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Tesla%20Model%203%20Aero%20Wheel.png",
-          "label": "Wheel and rim detail",
-          "credit": "Illustrative category photograph; see source page for reuse terms",
-          "licenseUrl": "https://commons.wikimedia.org/wiki/Category:Accessories"
+          "label": "Tesla Model 3 wheel",
+          "credit": "Real illustrative photograph; attribution and reuse terms on source page",
+          "licenseUrl": "https://commons.wikimedia.org"
         },
         {
           "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Tesla%20Cybertruck%20Wheel%20With%20Goodyear%20Tire.jpg",
-          "label": "Wheel and tire",
-          "credit": "Illustrative category photograph; see source page for reuse terms",
-          "licenseUrl": "https://commons.wikimedia.org/wiki/Category:Accessories"
+          "label": "Cybertruck wheel and tire",
+          "credit": "Real illustrative photograph; attribution and reuse terms on source page",
+          "licenseUrl": "https://commons.wikimedia.org"
         },
         {
           "src": "https://commons.wikimedia.org/wiki/Special:FilePath/The%20tire%20wheel%20of%20TESLA%20MODEL%203.jpg",
-          "label": "Wheel assembly",
-          "credit": "Illustrative category photograph; see source page for reuse terms",
-          "licenseUrl": "https://commons.wikimedia.org/wiki/Category:Accessories"
+          "label": "Tesla wheel detail",
+          "credit": "Real illustrative photograph; attribution and reuse terms on source page",
+          "licenseUrl": "https://commons.wikimedia.org"
         },
         {
           "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Tesla%20wheel%20(2276947358).jpg",
-          "label": "Wheel detail",
-          "credit": "Illustrative category photograph; see source page for reuse terms",
-          "licenseUrl": "https://commons.wikimedia.org/wiki/Category:Accessories"
+          "label": "Tesla alloy wheel",
+          "credit": "Real illustrative photograph; attribution and reuse terms on source page",
+          "licenseUrl": "https://commons.wikimedia.org"
         }
       ]
     },
@@ -580,33 +580,33 @@ window.TESLA_DATA = {
       "tagline": "Independent enquiry listing",
       "detail": "Indicative catalogue entry only. This is not confirmation of Tesla-manufactured stock, seller ownership, compatibility, installation, or availability. Request a written quote and verify all specifications before purchase.",
       "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Tesla%20Model%203%20Aero%20Wheel.png",
-      "imageAlt": "Cybertruck all-weather floor mats — illustrative category photo",
+      "imageAlt": "Cybertruck all-weather floor mats — illustrative category photograph",
       "priceLabel": "Request quote",
       "supplierType": "Third-party accessory; compatibility must be confirmed",
       "gallery": [
         {
           "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Tesla%20Model%203%20Aero%20Wheel.png",
-          "label": "Wheel and rim detail",
-          "credit": "Illustrative category photograph; see source page for reuse terms",
-          "licenseUrl": "https://commons.wikimedia.org/wiki/Category:Accessories"
+          "label": "Tesla Model 3 wheel",
+          "credit": "Real illustrative photograph; attribution and reuse terms on source page",
+          "licenseUrl": "https://commons.wikimedia.org"
         },
         {
           "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Tesla%20Cybertruck%20Wheel%20With%20Goodyear%20Tire.jpg",
-          "label": "Wheel and tire",
-          "credit": "Illustrative category photograph; see source page for reuse terms",
-          "licenseUrl": "https://commons.wikimedia.org/wiki/Category:Accessories"
+          "label": "Cybertruck wheel and tire",
+          "credit": "Real illustrative photograph; attribution and reuse terms on source page",
+          "licenseUrl": "https://commons.wikimedia.org"
         },
         {
           "src": "https://commons.wikimedia.org/wiki/Special:FilePath/The%20tire%20wheel%20of%20TESLA%20MODEL%203.jpg",
-          "label": "Wheel assembly",
-          "credit": "Illustrative category photograph; see source page for reuse terms",
-          "licenseUrl": "https://commons.wikimedia.org/wiki/Category:Accessories"
+          "label": "Tesla wheel detail",
+          "credit": "Real illustrative photograph; attribution and reuse terms on source page",
+          "licenseUrl": "https://commons.wikimedia.org"
         },
         {
           "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Tesla%20wheel%20(2276947358).jpg",
-          "label": "Wheel detail",
-          "credit": "Illustrative category photograph; see source page for reuse terms",
-          "licenseUrl": "https://commons.wikimedia.org/wiki/Category:Accessories"
+          "label": "Tesla alloy wheel",
+          "credit": "Real illustrative photograph; attribution and reuse terms on source page",
+          "licenseUrl": "https://commons.wikimedia.org"
         }
       ]
     },
@@ -617,33 +617,33 @@ window.TESLA_DATA = {
       "tagline": "Independent enquiry listing",
       "detail": "Indicative catalogue entry only. This is not confirmation of Tesla-manufactured stock, seller ownership, compatibility, installation, or availability. Request a written quote and verify all specifications before purchase.",
       "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Tesla%20Model%203%20Aero%20Wheel.png",
-      "imageAlt": "Model 3 trunk liner — illustrative category photo",
+      "imageAlt": "Model 3 trunk liner — illustrative category photograph",
       "priceLabel": "Request quote",
       "supplierType": "Third-party accessory; compatibility must be confirmed",
       "gallery": [
         {
           "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Tesla%20Model%203%20Aero%20Wheel.png",
-          "label": "Wheel and rim detail",
-          "credit": "Illustrative category photograph; see source page for reuse terms",
-          "licenseUrl": "https://commons.wikimedia.org/wiki/Category:Accessories"
+          "label": "Tesla Model 3 wheel",
+          "credit": "Real illustrative photograph; attribution and reuse terms on source page",
+          "licenseUrl": "https://commons.wikimedia.org"
         },
         {
           "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Tesla%20Cybertruck%20Wheel%20With%20Goodyear%20Tire.jpg",
-          "label": "Wheel and tire",
-          "credit": "Illustrative category photograph; see source page for reuse terms",
-          "licenseUrl": "https://commons.wikimedia.org/wiki/Category:Accessories"
+          "label": "Cybertruck wheel and tire",
+          "credit": "Real illustrative photograph; attribution and reuse terms on source page",
+          "licenseUrl": "https://commons.wikimedia.org"
         },
         {
           "src": "https://commons.wikimedia.org/wiki/Special:FilePath/The%20tire%20wheel%20of%20TESLA%20MODEL%203.jpg",
-          "label": "Wheel assembly",
-          "credit": "Illustrative category photograph; see source page for reuse terms",
-          "licenseUrl": "https://commons.wikimedia.org/wiki/Category:Accessories"
+          "label": "Tesla wheel detail",
+          "credit": "Real illustrative photograph; attribution and reuse terms on source page",
+          "licenseUrl": "https://commons.wikimedia.org"
         },
         {
           "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Tesla%20wheel%20(2276947358).jpg",
-          "label": "Wheel detail",
-          "credit": "Illustrative category photograph; see source page for reuse terms",
-          "licenseUrl": "https://commons.wikimedia.org/wiki/Category:Accessories"
+          "label": "Tesla alloy wheel",
+          "credit": "Real illustrative photograph; attribution and reuse terms on source page",
+          "licenseUrl": "https://commons.wikimedia.org"
         }
       ]
     },
@@ -654,33 +654,33 @@ window.TESLA_DATA = {
       "tagline": "Independent enquiry listing",
       "detail": "Indicative catalogue entry only. This is not confirmation of Tesla-manufactured stock, seller ownership, compatibility, installation, or availability. Request a written quote and verify all specifications before purchase.",
       "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Tesla%20Model%203%20Aero%20Wheel.png",
-      "imageAlt": "Model Y cargo liner — illustrative category photo",
+      "imageAlt": "Model Y cargo liner — illustrative category photograph",
       "priceLabel": "Request quote",
       "supplierType": "Third-party accessory; compatibility must be confirmed",
       "gallery": [
         {
           "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Tesla%20Model%203%20Aero%20Wheel.png",
-          "label": "Wheel and rim detail",
-          "credit": "Illustrative category photograph; see source page for reuse terms",
-          "licenseUrl": "https://commons.wikimedia.org/wiki/Category:Accessories"
+          "label": "Tesla Model 3 wheel",
+          "credit": "Real illustrative photograph; attribution and reuse terms on source page",
+          "licenseUrl": "https://commons.wikimedia.org"
         },
         {
           "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Tesla%20Cybertruck%20Wheel%20With%20Goodyear%20Tire.jpg",
-          "label": "Wheel and tire",
-          "credit": "Illustrative category photograph; see source page for reuse terms",
-          "licenseUrl": "https://commons.wikimedia.org/wiki/Category:Accessories"
+          "label": "Cybertruck wheel and tire",
+          "credit": "Real illustrative photograph; attribution and reuse terms on source page",
+          "licenseUrl": "https://commons.wikimedia.org"
         },
         {
           "src": "https://commons.wikimedia.org/wiki/Special:FilePath/The%20tire%20wheel%20of%20TESLA%20MODEL%203.jpg",
-          "label": "Wheel assembly",
-          "credit": "Illustrative category photograph; see source page for reuse terms",
-          "licenseUrl": "https://commons.wikimedia.org/wiki/Category:Accessories"
+          "label": "Tesla wheel detail",
+          "credit": "Real illustrative photograph; attribution and reuse terms on source page",
+          "licenseUrl": "https://commons.wikimedia.org"
         },
         {
           "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Tesla%20wheel%20(2276947358).jpg",
-          "label": "Wheel detail",
-          "credit": "Illustrative category photograph; see source page for reuse terms",
-          "licenseUrl": "https://commons.wikimedia.org/wiki/Category:Accessories"
+          "label": "Tesla alloy wheel",
+          "credit": "Real illustrative photograph; attribution and reuse terms on source page",
+          "licenseUrl": "https://commons.wikimedia.org"
         }
       ]
     },
@@ -691,33 +691,33 @@ window.TESLA_DATA = {
       "tagline": "Independent enquiry listing",
       "detail": "Indicative catalogue entry only. This is not confirmation of Tesla-manufactured stock, seller ownership, compatibility, installation, or availability. Request a written quote and verify all specifications before purchase.",
       "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Tesla%20Model%203%20Aero%20Wheel.png",
-      "imageAlt": "Model S cargo liner — illustrative category photo",
+      "imageAlt": "Model S cargo liner — illustrative category photograph",
       "priceLabel": "Request quote",
       "supplierType": "Third-party accessory; compatibility must be confirmed",
       "gallery": [
         {
           "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Tesla%20Model%203%20Aero%20Wheel.png",
-          "label": "Wheel and rim detail",
-          "credit": "Illustrative category photograph; see source page for reuse terms",
-          "licenseUrl": "https://commons.wikimedia.org/wiki/Category:Accessories"
+          "label": "Tesla Model 3 wheel",
+          "credit": "Real illustrative photograph; attribution and reuse terms on source page",
+          "licenseUrl": "https://commons.wikimedia.org"
         },
         {
           "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Tesla%20Cybertruck%20Wheel%20With%20Goodyear%20Tire.jpg",
-          "label": "Wheel and tire",
-          "credit": "Illustrative category photograph; see source page for reuse terms",
-          "licenseUrl": "https://commons.wikimedia.org/wiki/Category:Accessories"
+          "label": "Cybertruck wheel and tire",
+          "credit": "Real illustrative photograph; attribution and reuse terms on source page",
+          "licenseUrl": "https://commons.wikimedia.org"
         },
         {
           "src": "https://commons.wikimedia.org/wiki/Special:FilePath/The%20tire%20wheel%20of%20TESLA%20MODEL%203.jpg",
-          "label": "Wheel assembly",
-          "credit": "Illustrative category photograph; see source page for reuse terms",
-          "licenseUrl": "https://commons.wikimedia.org/wiki/Category:Accessories"
+          "label": "Tesla wheel detail",
+          "credit": "Real illustrative photograph; attribution and reuse terms on source page",
+          "licenseUrl": "https://commons.wikimedia.org"
         },
         {
           "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Tesla%20wheel%20(2276947358).jpg",
-          "label": "Wheel detail",
-          "credit": "Illustrative category photograph; see source page for reuse terms",
-          "licenseUrl": "https://commons.wikimedia.org/wiki/Category:Accessories"
+          "label": "Tesla alloy wheel",
+          "credit": "Real illustrative photograph; attribution and reuse terms on source page",
+          "licenseUrl": "https://commons.wikimedia.org"
         }
       ]
     },
@@ -728,33 +728,33 @@ window.TESLA_DATA = {
       "tagline": "Independent enquiry listing",
       "detail": "Indicative catalogue entry only. This is not confirmation of Tesla-manufactured stock, seller ownership, compatibility, installation, or availability. Request a written quote and verify all specifications before purchase.",
       "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Tesla%20Model%203%20Aero%20Wheel.png",
-      "imageAlt": "Model X cargo liner — illustrative category photo",
+      "imageAlt": "Model X cargo liner — illustrative category photograph",
       "priceLabel": "Request quote",
       "supplierType": "Third-party accessory; compatibility must be confirmed",
       "gallery": [
         {
           "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Tesla%20Model%203%20Aero%20Wheel.png",
-          "label": "Wheel and rim detail",
-          "credit": "Illustrative category photograph; see source page for reuse terms",
-          "licenseUrl": "https://commons.wikimedia.org/wiki/Category:Accessories"
+          "label": "Tesla Model 3 wheel",
+          "credit": "Real illustrative photograph; attribution and reuse terms on source page",
+          "licenseUrl": "https://commons.wikimedia.org"
         },
         {
           "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Tesla%20Cybertruck%20Wheel%20With%20Goodyear%20Tire.jpg",
-          "label": "Wheel and tire",
-          "credit": "Illustrative category photograph; see source page for reuse terms",
-          "licenseUrl": "https://commons.wikimedia.org/wiki/Category:Accessories"
+          "label": "Cybertruck wheel and tire",
+          "credit": "Real illustrative photograph; attribution and reuse terms on source page",
+          "licenseUrl": "https://commons.wikimedia.org"
         },
         {
           "src": "https://commons.wikimedia.org/wiki/Special:FilePath/The%20tire%20wheel%20of%20TESLA%20MODEL%203.jpg",
-          "label": "Wheel assembly",
-          "credit": "Illustrative category photograph; see source page for reuse terms",
-          "licenseUrl": "https://commons.wikimedia.org/wiki/Category:Accessories"
+          "label": "Tesla wheel detail",
+          "credit": "Real illustrative photograph; attribution and reuse terms on source page",
+          "licenseUrl": "https://commons.wikimedia.org"
         },
         {
           "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Tesla%20wheel%20(2276947358).jpg",
-          "label": "Wheel detail",
-          "credit": "Illustrative category photograph; see source page for reuse terms",
-          "licenseUrl": "https://commons.wikimedia.org/wiki/Category:Accessories"
+          "label": "Tesla alloy wheel",
+          "credit": "Real illustrative photograph; attribution and reuse terms on source page",
+          "licenseUrl": "https://commons.wikimedia.org"
         }
       ]
     },
@@ -765,33 +765,33 @@ window.TESLA_DATA = {
       "tagline": "Independent enquiry listing",
       "detail": "Indicative catalogue entry only. This is not confirmation of Tesla-manufactured stock, seller ownership, compatibility, installation, or availability. Request a written quote and verify all specifications before purchase.",
       "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Tesla%20Model%203%20Aero%20Wheel.png",
-      "imageAlt": "Cybertruck bed liner — illustrative category photo",
+      "imageAlt": "Cybertruck bed liner — illustrative category photograph",
       "priceLabel": "Request quote",
       "supplierType": "Third-party accessory; compatibility must be confirmed",
       "gallery": [
         {
           "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Tesla%20Model%203%20Aero%20Wheel.png",
-          "label": "Wheel and rim detail",
-          "credit": "Illustrative category photograph; see source page for reuse terms",
-          "licenseUrl": "https://commons.wikimedia.org/wiki/Category:Accessories"
+          "label": "Tesla Model 3 wheel",
+          "credit": "Real illustrative photograph; attribution and reuse terms on source page",
+          "licenseUrl": "https://commons.wikimedia.org"
         },
         {
           "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Tesla%20Cybertruck%20Wheel%20With%20Goodyear%20Tire.jpg",
-          "label": "Wheel and tire",
-          "credit": "Illustrative category photograph; see source page for reuse terms",
-          "licenseUrl": "https://commons.wikimedia.org/wiki/Category:Accessories"
+          "label": "Cybertruck wheel and tire",
+          "credit": "Real illustrative photograph; attribution and reuse terms on source page",
+          "licenseUrl": "https://commons.wikimedia.org"
         },
         {
           "src": "https://commons.wikimedia.org/wiki/Special:FilePath/The%20tire%20wheel%20of%20TESLA%20MODEL%203.jpg",
-          "label": "Wheel assembly",
-          "credit": "Illustrative category photograph; see source page for reuse terms",
-          "licenseUrl": "https://commons.wikimedia.org/wiki/Category:Accessories"
+          "label": "Tesla wheel detail",
+          "credit": "Real illustrative photograph; attribution and reuse terms on source page",
+          "licenseUrl": "https://commons.wikimedia.org"
         },
         {
           "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Tesla%20wheel%20(2276947358).jpg",
-          "label": "Wheel detail",
-          "credit": "Illustrative category photograph; see source page for reuse terms",
-          "licenseUrl": "https://commons.wikimedia.org/wiki/Category:Accessories"
+          "label": "Tesla alloy wheel",
+          "credit": "Real illustrative photograph; attribution and reuse terms on source page",
+          "licenseUrl": "https://commons.wikimedia.org"
         }
       ]
     },
@@ -802,33 +802,33 @@ window.TESLA_DATA = {
       "tagline": "Independent enquiry listing",
       "detail": "Indicative catalogue entry only. This is not confirmation of Tesla-manufactured stock, seller ownership, compatibility, installation, or availability. Request a written quote and verify all specifications before purchase.",
       "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Tesla%20Model%203%20Aero%20Wheel.png",
-      "imageAlt": "Model 3 sunshade set — illustrative category photo",
+      "imageAlt": "Model 3 sunshade set — illustrative category photograph",
       "priceLabel": "Request quote",
       "supplierType": "Third-party accessory; compatibility must be confirmed",
       "gallery": [
         {
           "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Tesla%20Model%203%20Aero%20Wheel.png",
-          "label": "Wheel and rim detail",
-          "credit": "Illustrative category photograph; see source page for reuse terms",
-          "licenseUrl": "https://commons.wikimedia.org/wiki/Category:Accessories"
+          "label": "Tesla Model 3 wheel",
+          "credit": "Real illustrative photograph; attribution and reuse terms on source page",
+          "licenseUrl": "https://commons.wikimedia.org"
         },
         {
           "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Tesla%20Cybertruck%20Wheel%20With%20Goodyear%20Tire.jpg",
-          "label": "Wheel and tire",
-          "credit": "Illustrative category photograph; see source page for reuse terms",
-          "licenseUrl": "https://commons.wikimedia.org/wiki/Category:Accessories"
+          "label": "Cybertruck wheel and tire",
+          "credit": "Real illustrative photograph; attribution and reuse terms on source page",
+          "licenseUrl": "https://commons.wikimedia.org"
         },
         {
           "src": "https://commons.wikimedia.org/wiki/Special:FilePath/The%20tire%20wheel%20of%20TESLA%20MODEL%203.jpg",
-          "label": "Wheel assembly",
-          "credit": "Illustrative category photograph; see source page for reuse terms",
-          "licenseUrl": "https://commons.wikimedia.org/wiki/Category:Accessories"
+          "label": "Tesla wheel detail",
+          "credit": "Real illustrative photograph; attribution and reuse terms on source page",
+          "licenseUrl": "https://commons.wikimedia.org"
         },
         {
           "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Tesla%20wheel%20(2276947358).jpg",
-          "label": "Wheel detail",
-          "credit": "Illustrative category photograph; see source page for reuse terms",
-          "licenseUrl": "https://commons.wikimedia.org/wiki/Category:Accessories"
+          "label": "Tesla alloy wheel",
+          "credit": "Real illustrative photograph; attribution and reuse terms on source page",
+          "licenseUrl": "https://commons.wikimedia.org"
         }
       ]
     },
@@ -839,33 +839,33 @@ window.TESLA_DATA = {
       "tagline": "Independent enquiry listing",
       "detail": "Indicative catalogue entry only. This is not confirmation of Tesla-manufactured stock, seller ownership, compatibility, installation, or availability. Request a written quote and verify all specifications before purchase.",
       "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Tesla%20Model%203%20Aero%20Wheel.png",
-      "imageAlt": "Model Y panoramic roof sunshade — illustrative category photo",
+      "imageAlt": "Model Y panoramic roof sunshade — illustrative category photograph",
       "priceLabel": "Request quote",
       "supplierType": "Third-party accessory; compatibility must be confirmed",
       "gallery": [
         {
           "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Tesla%20Model%203%20Aero%20Wheel.png",
-          "label": "Wheel and rim detail",
-          "credit": "Illustrative category photograph; see source page for reuse terms",
-          "licenseUrl": "https://commons.wikimedia.org/wiki/Category:Accessories"
+          "label": "Tesla Model 3 wheel",
+          "credit": "Real illustrative photograph; attribution and reuse terms on source page",
+          "licenseUrl": "https://commons.wikimedia.org"
         },
         {
           "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Tesla%20Cybertruck%20Wheel%20With%20Goodyear%20Tire.jpg",
-          "label": "Wheel and tire",
-          "credit": "Illustrative category photograph; see source page for reuse terms",
-          "licenseUrl": "https://commons.wikimedia.org/wiki/Category:Accessories"
+          "label": "Cybertruck wheel and tire",
+          "credit": "Real illustrative photograph; attribution and reuse terms on source page",
+          "licenseUrl": "https://commons.wikimedia.org"
         },
         {
           "src": "https://commons.wikimedia.org/wiki/Special:FilePath/The%20tire%20wheel%20of%20TESLA%20MODEL%203.jpg",
-          "label": "Wheel assembly",
-          "credit": "Illustrative category photograph; see source page for reuse terms",
-          "licenseUrl": "https://commons.wikimedia.org/wiki/Category:Accessories"
+          "label": "Tesla wheel detail",
+          "credit": "Real illustrative photograph; attribution and reuse terms on source page",
+          "licenseUrl": "https://commons.wikimedia.org"
         },
         {
           "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Tesla%20wheel%20(2276947358).jpg",
-          "label": "Wheel detail",
-          "credit": "Illustrative category photograph; see source page for reuse terms",
-          "licenseUrl": "https://commons.wikimedia.org/wiki/Category:Accessories"
+          "label": "Tesla alloy wheel",
+          "credit": "Real illustrative photograph; attribution and reuse terms on source page",
+          "licenseUrl": "https://commons.wikimedia.org"
         }
       ]
     },
@@ -876,33 +876,33 @@ window.TESLA_DATA = {
       "tagline": "Independent enquiry listing",
       "detail": "Indicative catalogue entry only. This is not confirmation of Tesla-manufactured stock, seller ownership, compatibility, installation, or availability. Request a written quote and verify all specifications before purchase.",
       "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Tesla%20Model%203%20Aero%20Wheel.png",
-      "imageAlt": "Model S roof sunshade — illustrative category photo",
+      "imageAlt": "Model S roof sunshade — illustrative category photograph",
       "priceLabel": "Request quote",
       "supplierType": "Third-party accessory; compatibility must be confirmed",
       "gallery": [
         {
           "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Tesla%20Model%203%20Aero%20Wheel.png",
-          "label": "Wheel and rim detail",
-          "credit": "Illustrative category photograph; see source page for reuse terms",
-          "licenseUrl": "https://commons.wikimedia.org/wiki/Category:Accessories"
+          "label": "Tesla Model 3 wheel",
+          "credit": "Real illustrative photograph; attribution and reuse terms on source page",
+          "licenseUrl": "https://commons.wikimedia.org"
         },
         {
           "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Tesla%20Cybertruck%20Wheel%20With%20Goodyear%20Tire.jpg",
-          "label": "Wheel and tire",
-          "credit": "Illustrative category photograph; see source page for reuse terms",
-          "licenseUrl": "https://commons.wikimedia.org/wiki/Category:Accessories"
+          "label": "Cybertruck wheel and tire",
+          "credit": "Real illustrative photograph; attribution and reuse terms on source page",
+          "licenseUrl": "https://commons.wikimedia.org"
         },
         {
           "src": "https://commons.wikimedia.org/wiki/Special:FilePath/The%20tire%20wheel%20of%20TESLA%20MODEL%203.jpg",
-          "label": "Wheel assembly",
-          "credit": "Illustrative category photograph; see source page for reuse terms",
-          "licenseUrl": "https://commons.wikimedia.org/wiki/Category:Accessories"
+          "label": "Tesla wheel detail",
+          "credit": "Real illustrative photograph; attribution and reuse terms on source page",
+          "licenseUrl": "https://commons.wikimedia.org"
         },
         {
           "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Tesla%20wheel%20(2276947358).jpg",
-          "label": "Wheel detail",
-          "credit": "Illustrative category photograph; see source page for reuse terms",
-          "licenseUrl": "https://commons.wikimedia.org/wiki/Category:Accessories"
+          "label": "Tesla alloy wheel",
+          "credit": "Real illustrative photograph; attribution and reuse terms on source page",
+          "licenseUrl": "https://commons.wikimedia.org"
         }
       ]
     },
@@ -913,33 +913,33 @@ window.TESLA_DATA = {
       "tagline": "Independent enquiry listing",
       "detail": "Indicative catalogue entry only. This is not confirmation of Tesla-manufactured stock, seller ownership, compatibility, installation, or availability. Request a written quote and verify all specifications before purchase.",
       "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Tesla%20Model%203%20Aero%20Wheel.png",
-      "imageAlt": "Model X windshield sunshade — illustrative category photo",
+      "imageAlt": "Model X windshield sunshade — illustrative category photograph",
       "priceLabel": "Request quote",
       "supplierType": "Third-party accessory; compatibility must be confirmed",
       "gallery": [
         {
           "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Tesla%20Model%203%20Aero%20Wheel.png",
-          "label": "Wheel and rim detail",
-          "credit": "Illustrative category photograph; see source page for reuse terms",
-          "licenseUrl": "https://commons.wikimedia.org/wiki/Category:Accessories"
+          "label": "Tesla Model 3 wheel",
+          "credit": "Real illustrative photograph; attribution and reuse terms on source page",
+          "licenseUrl": "https://commons.wikimedia.org"
         },
         {
           "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Tesla%20Cybertruck%20Wheel%20With%20Goodyear%20Tire.jpg",
-          "label": "Wheel and tire",
-          "credit": "Illustrative category photograph; see source page for reuse terms",
-          "licenseUrl": "https://commons.wikimedia.org/wiki/Category:Accessories"
+          "label": "Cybertruck wheel and tire",
+          "credit": "Real illustrative photograph; attribution and reuse terms on source page",
+          "licenseUrl": "https://commons.wikimedia.org"
         },
         {
           "src": "https://commons.wikimedia.org/wiki/Special:FilePath/The%20tire%20wheel%20of%20TESLA%20MODEL%203.jpg",
-          "label": "Wheel assembly",
-          "credit": "Illustrative category photograph; see source page for reuse terms",
-          "licenseUrl": "https://commons.wikimedia.org/wiki/Category:Accessories"
+          "label": "Tesla wheel detail",
+          "credit": "Real illustrative photograph; attribution and reuse terms on source page",
+          "licenseUrl": "https://commons.wikimedia.org"
         },
         {
           "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Tesla%20wheel%20(2276947358).jpg",
-          "label": "Wheel detail",
-          "credit": "Illustrative category photograph; see source page for reuse terms",
-          "licenseUrl": "https://commons.wikimedia.org/wiki/Category:Accessories"
+          "label": "Tesla alloy wheel",
+          "credit": "Real illustrative photograph; attribution and reuse terms on source page",
+          "licenseUrl": "https://commons.wikimedia.org"
         }
       ]
     },
@@ -950,33 +950,33 @@ window.TESLA_DATA = {
       "tagline": "Independent enquiry listing",
       "detail": "Indicative catalogue entry only. This is not confirmation of Tesla-manufactured stock, seller ownership, compatibility, installation, or availability. Request a written quote and verify all specifications before purchase.",
       "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Tesla%20Model%203%20Aero%20Wheel.png",
-      "imageAlt": "Cybertruck windshield shade — illustrative category photo",
+      "imageAlt": "Cybertruck windshield shade — illustrative category photograph",
       "priceLabel": "Request quote",
       "supplierType": "Third-party accessory; compatibility must be confirmed",
       "gallery": [
         {
           "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Tesla%20Model%203%20Aero%20Wheel.png",
-          "label": "Wheel and rim detail",
-          "credit": "Illustrative category photograph; see source page for reuse terms",
-          "licenseUrl": "https://commons.wikimedia.org/wiki/Category:Accessories"
+          "label": "Tesla Model 3 wheel",
+          "credit": "Real illustrative photograph; attribution and reuse terms on source page",
+          "licenseUrl": "https://commons.wikimedia.org"
         },
         {
           "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Tesla%20Cybertruck%20Wheel%20With%20Goodyear%20Tire.jpg",
-          "label": "Wheel and tire",
-          "credit": "Illustrative category photograph; see source page for reuse terms",
-          "licenseUrl": "https://commons.wikimedia.org/wiki/Category:Accessories"
+          "label": "Cybertruck wheel and tire",
+          "credit": "Real illustrative photograph; attribution and reuse terms on source page",
+          "licenseUrl": "https://commons.wikimedia.org"
         },
         {
           "src": "https://commons.wikimedia.org/wiki/Special:FilePath/The%20tire%20wheel%20of%20TESLA%20MODEL%203.jpg",
-          "label": "Wheel assembly",
-          "credit": "Illustrative category photograph; see source page for reuse terms",
-          "licenseUrl": "https://commons.wikimedia.org/wiki/Category:Accessories"
+          "label": "Tesla wheel detail",
+          "credit": "Real illustrative photograph; attribution and reuse terms on source page",
+          "licenseUrl": "https://commons.wikimedia.org"
         },
         {
           "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Tesla%20wheel%20(2276947358).jpg",
-          "label": "Wheel detail",
-          "credit": "Illustrative category photograph; see source page for reuse terms",
-          "licenseUrl": "https://commons.wikimedia.org/wiki/Category:Accessories"
+          "label": "Tesla alloy wheel",
+          "credit": "Real illustrative photograph; attribution and reuse terms on source page",
+          "licenseUrl": "https://commons.wikimedia.org"
         }
       ]
     },
@@ -987,33 +987,33 @@ window.TESLA_DATA = {
       "tagline": "Independent enquiry listing",
       "detail": "Indicative catalogue entry only. This is not confirmation of Tesla-manufactured stock, seller ownership, compatibility, installation, or availability. Request a written quote and verify all specifications before purchase.",
       "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Tesla%20Model%203%20Aero%20Wheel.png",
-      "imageAlt": "Model 3 mud flaps — illustrative category photo",
+      "imageAlt": "Model 3 mud flaps — illustrative category photograph",
       "priceLabel": "Request quote",
       "supplierType": "Third-party accessory; compatibility must be confirmed",
       "gallery": [
         {
           "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Tesla%20Model%203%20Aero%20Wheel.png",
-          "label": "Wheel and rim detail",
-          "credit": "Illustrative category photograph; see source page for reuse terms",
-          "licenseUrl": "https://commons.wikimedia.org/wiki/Category:Accessories"
+          "label": "Tesla Model 3 wheel",
+          "credit": "Real illustrative photograph; attribution and reuse terms on source page",
+          "licenseUrl": "https://commons.wikimedia.org"
         },
         {
           "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Tesla%20Cybertruck%20Wheel%20With%20Goodyear%20Tire.jpg",
-          "label": "Wheel and tire",
-          "credit": "Illustrative category photograph; see source page for reuse terms",
-          "licenseUrl": "https://commons.wikimedia.org/wiki/Category:Accessories"
+          "label": "Cybertruck wheel and tire",
+          "credit": "Real illustrative photograph; attribution and reuse terms on source page",
+          "licenseUrl": "https://commons.wikimedia.org"
         },
         {
           "src": "https://commons.wikimedia.org/wiki/Special:FilePath/The%20tire%20wheel%20of%20TESLA%20MODEL%203.jpg",
-          "label": "Wheel assembly",
-          "credit": "Illustrative category photograph; see source page for reuse terms",
-          "licenseUrl": "https://commons.wikimedia.org/wiki/Category:Accessories"
+          "label": "Tesla wheel detail",
+          "credit": "Real illustrative photograph; attribution and reuse terms on source page",
+          "licenseUrl": "https://commons.wikimedia.org"
         },
         {
           "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Tesla%20wheel%20(2276947358).jpg",
-          "label": "Wheel detail",
-          "credit": "Illustrative category photograph; see source page for reuse terms",
-          "licenseUrl": "https://commons.wikimedia.org/wiki/Category:Accessories"
+          "label": "Tesla alloy wheel",
+          "credit": "Real illustrative photograph; attribution and reuse terms on source page",
+          "licenseUrl": "https://commons.wikimedia.org"
         }
       ]
     },
@@ -1024,33 +1024,33 @@ window.TESLA_DATA = {
       "tagline": "Independent enquiry listing",
       "detail": "Indicative catalogue entry only. This is not confirmation of Tesla-manufactured stock, seller ownership, compatibility, installation, or availability. Request a written quote and verify all specifications before purchase.",
       "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Tesla%20Model%203%20Aero%20Wheel.png",
-      "imageAlt": "Model Y mud flaps — illustrative category photo",
+      "imageAlt": "Model Y mud flaps — illustrative category photograph",
       "priceLabel": "Request quote",
       "supplierType": "Third-party accessory; compatibility must be confirmed",
       "gallery": [
         {
           "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Tesla%20Model%203%20Aero%20Wheel.png",
-          "label": "Wheel and rim detail",
-          "credit": "Illustrative category photograph; see source page for reuse terms",
-          "licenseUrl": "https://commons.wikimedia.org/wiki/Category:Accessories"
+          "label": "Tesla Model 3 wheel",
+          "credit": "Real illustrative photograph; attribution and reuse terms on source page",
+          "licenseUrl": "https://commons.wikimedia.org"
         },
         {
           "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Tesla%20Cybertruck%20Wheel%20With%20Goodyear%20Tire.jpg",
-          "label": "Wheel and tire",
-          "credit": "Illustrative category photograph; see source page for reuse terms",
-          "licenseUrl": "https://commons.wikimedia.org/wiki/Category:Accessories"
+          "label": "Cybertruck wheel and tire",
+          "credit": "Real illustrative photograph; attribution and reuse terms on source page",
+          "licenseUrl": "https://commons.wikimedia.org"
         },
         {
           "src": "https://commons.wikimedia.org/wiki/Special:FilePath/The%20tire%20wheel%20of%20TESLA%20MODEL%203.jpg",
-          "label": "Wheel assembly",
-          "credit": "Illustrative category photograph; see source page for reuse terms",
-          "licenseUrl": "https://commons.wikimedia.org/wiki/Category:Accessories"
+          "label": "Tesla wheel detail",
+          "credit": "Real illustrative photograph; attribution and reuse terms on source page",
+          "licenseUrl": "https://commons.wikimedia.org"
         },
         {
           "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Tesla%20wheel%20(2276947358).jpg",
-          "label": "Wheel detail",
-          "credit": "Illustrative category photograph; see source page for reuse terms",
-          "licenseUrl": "https://commons.wikimedia.org/wiki/Category:Accessories"
+          "label": "Tesla alloy wheel",
+          "credit": "Real illustrative photograph; attribution and reuse terms on source page",
+          "licenseUrl": "https://commons.wikimedia.org"
         }
       ]
     },
@@ -1061,33 +1061,33 @@ window.TESLA_DATA = {
       "tagline": "Independent enquiry listing",
       "detail": "Indicative catalogue entry only. This is not confirmation of Tesla-manufactured stock, seller ownership, compatibility, installation, or availability. Request a written quote and verify all specifications before purchase.",
       "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Tesla%20Model%203%20Aero%20Wheel.png",
-      "imageAlt": "Model S mud flaps — illustrative category photo",
+      "imageAlt": "Model S mud flaps — illustrative category photograph",
       "priceLabel": "Request quote",
       "supplierType": "Third-party accessory; compatibility must be confirmed",
       "gallery": [
         {
           "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Tesla%20Model%203%20Aero%20Wheel.png",
-          "label": "Wheel and rim detail",
-          "credit": "Illustrative category photograph; see source page for reuse terms",
-          "licenseUrl": "https://commons.wikimedia.org/wiki/Category:Accessories"
+          "label": "Tesla Model 3 wheel",
+          "credit": "Real illustrative photograph; attribution and reuse terms on source page",
+          "licenseUrl": "https://commons.wikimedia.org"
         },
         {
           "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Tesla%20Cybertruck%20Wheel%20With%20Goodyear%20Tire.jpg",
-          "label": "Wheel and tire",
-          "credit": "Illustrative category photograph; see source page for reuse terms",
-          "licenseUrl": "https://commons.wikimedia.org/wiki/Category:Accessories"
+          "label": "Cybertruck wheel and tire",
+          "credit": "Real illustrative photograph; attribution and reuse terms on source page",
+          "licenseUrl": "https://commons.wikimedia.org"
         },
         {
           "src": "https://commons.wikimedia.org/wiki/Special:FilePath/The%20tire%20wheel%20of%20TESLA%20MODEL%203.jpg",
-          "label": "Wheel assembly",
-          "credit": "Illustrative category photograph; see source page for reuse terms",
-          "licenseUrl": "https://commons.wikimedia.org/wiki/Category:Accessories"
+          "label": "Tesla wheel detail",
+          "credit": "Real illustrative photograph; attribution and reuse terms on source page",
+          "licenseUrl": "https://commons.wikimedia.org"
         },
         {
           "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Tesla%20wheel%20(2276947358).jpg",
-          "label": "Wheel detail",
-          "credit": "Illustrative category photograph; see source page for reuse terms",
-          "licenseUrl": "https://commons.wikimedia.org/wiki/Category:Accessories"
+          "label": "Tesla alloy wheel",
+          "credit": "Real illustrative photograph; attribution and reuse terms on source page",
+          "licenseUrl": "https://commons.wikimedia.org"
         }
       ]
     },
@@ -1098,33 +1098,33 @@ window.TESLA_DATA = {
       "tagline": "Independent enquiry listing",
       "detail": "Indicative catalogue entry only. This is not confirmation of Tesla-manufactured stock, seller ownership, compatibility, installation, or availability. Request a written quote and verify all specifications before purchase.",
       "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Tesla%20Model%203%20Aero%20Wheel.png",
-      "imageAlt": "Model X mud flaps — illustrative category photo",
+      "imageAlt": "Model X mud flaps — illustrative category photograph",
       "priceLabel": "Request quote",
       "supplierType": "Third-party accessory; compatibility must be confirmed",
       "gallery": [
         {
           "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Tesla%20Model%203%20Aero%20Wheel.png",
-          "label": "Wheel and rim detail",
-          "credit": "Illustrative category photograph; see source page for reuse terms",
-          "licenseUrl": "https://commons.wikimedia.org/wiki/Category:Accessories"
+          "label": "Tesla Model 3 wheel",
+          "credit": "Real illustrative photograph; attribution and reuse terms on source page",
+          "licenseUrl": "https://commons.wikimedia.org"
         },
         {
           "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Tesla%20Cybertruck%20Wheel%20With%20Goodyear%20Tire.jpg",
-          "label": "Wheel and tire",
-          "credit": "Illustrative category photograph; see source page for reuse terms",
-          "licenseUrl": "https://commons.wikimedia.org/wiki/Category:Accessories"
+          "label": "Cybertruck wheel and tire",
+          "credit": "Real illustrative photograph; attribution and reuse terms on source page",
+          "licenseUrl": "https://commons.wikimedia.org"
         },
         {
           "src": "https://commons.wikimedia.org/wiki/Special:FilePath/The%20tire%20wheel%20of%20TESLA%20MODEL%203.jpg",
-          "label": "Wheel assembly",
-          "credit": "Illustrative category photograph; see source page for reuse terms",
-          "licenseUrl": "https://commons.wikimedia.org/wiki/Category:Accessories"
+          "label": "Tesla wheel detail",
+          "credit": "Real illustrative photograph; attribution and reuse terms on source page",
+          "licenseUrl": "https://commons.wikimedia.org"
         },
         {
           "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Tesla%20wheel%20(2276947358).jpg",
-          "label": "Wheel detail",
-          "credit": "Illustrative category photograph; see source page for reuse terms",
-          "licenseUrl": "https://commons.wikimedia.org/wiki/Category:Accessories"
+          "label": "Tesla alloy wheel",
+          "credit": "Real illustrative photograph; attribution and reuse terms on source page",
+          "licenseUrl": "https://commons.wikimedia.org"
         }
       ]
     },
@@ -1135,33 +1135,33 @@ window.TESLA_DATA = {
       "tagline": "Independent enquiry listing",
       "detail": "Indicative catalogue entry only. This is not confirmation of Tesla-manufactured stock, seller ownership, compatibility, installation, or availability. Request a written quote and verify all specifications before purchase.",
       "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Tesla%20Model%203%20Aero%20Wheel.png",
-      "imageAlt": "Cybertruck mud flaps — illustrative category photo",
+      "imageAlt": "Cybertruck mud flaps — illustrative category photograph",
       "priceLabel": "Request quote",
       "supplierType": "Third-party accessory; compatibility must be confirmed",
       "gallery": [
         {
           "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Tesla%20Model%203%20Aero%20Wheel.png",
-          "label": "Wheel and rim detail",
-          "credit": "Illustrative category photograph; see source page for reuse terms",
-          "licenseUrl": "https://commons.wikimedia.org/wiki/Category:Accessories"
+          "label": "Tesla Model 3 wheel",
+          "credit": "Real illustrative photograph; attribution and reuse terms on source page",
+          "licenseUrl": "https://commons.wikimedia.org"
         },
         {
           "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Tesla%20Cybertruck%20Wheel%20With%20Goodyear%20Tire.jpg",
-          "label": "Wheel and tire",
-          "credit": "Illustrative category photograph; see source page for reuse terms",
-          "licenseUrl": "https://commons.wikimedia.org/wiki/Category:Accessories"
+          "label": "Cybertruck wheel and tire",
+          "credit": "Real illustrative photograph; attribution and reuse terms on source page",
+          "licenseUrl": "https://commons.wikimedia.org"
         },
         {
           "src": "https://commons.wikimedia.org/wiki/Special:FilePath/The%20tire%20wheel%20of%20TESLA%20MODEL%203.jpg",
-          "label": "Wheel assembly",
-          "credit": "Illustrative category photograph; see source page for reuse terms",
-          "licenseUrl": "https://commons.wikimedia.org/wiki/Category:Accessories"
+          "label": "Tesla wheel detail",
+          "credit": "Real illustrative photograph; attribution and reuse terms on source page",
+          "licenseUrl": "https://commons.wikimedia.org"
         },
         {
           "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Tesla%20wheel%20(2276947358).jpg",
-          "label": "Wheel detail",
-          "credit": "Illustrative category photograph; see source page for reuse terms",
-          "licenseUrl": "https://commons.wikimedia.org/wiki/Category:Accessories"
+          "label": "Tesla alloy wheel",
+          "credit": "Real illustrative photograph; attribution and reuse terms on source page",
+          "licenseUrl": "https://commons.wikimedia.org"
         }
       ]
     },
@@ -1172,33 +1172,33 @@ window.TESLA_DATA = {
       "tagline": "Independent enquiry listing",
       "detail": "Indicative catalogue entry only. This is not confirmation of Tesla-manufactured stock, seller ownership, compatibility, installation, or availability. Request a written quote and verify all specifications before purchase.",
       "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Tesla%20Model%203%20Aero%20Wheel.png",
-      "imageAlt": "Model 3 console organizer — illustrative category photo",
+      "imageAlt": "Model 3 console organizer — illustrative category photograph",
       "priceLabel": "Request quote",
       "supplierType": "Third-party accessory; compatibility must be confirmed",
       "gallery": [
         {
           "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Tesla%20Model%203%20Aero%20Wheel.png",
-          "label": "Wheel and rim detail",
-          "credit": "Illustrative category photograph; see source page for reuse terms",
-          "licenseUrl": "https://commons.wikimedia.org/wiki/Category:Accessories"
+          "label": "Tesla Model 3 wheel",
+          "credit": "Real illustrative photograph; attribution and reuse terms on source page",
+          "licenseUrl": "https://commons.wikimedia.org"
         },
         {
           "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Tesla%20Cybertruck%20Wheel%20With%20Goodyear%20Tire.jpg",
-          "label": "Wheel and tire",
-          "credit": "Illustrative category photograph; see source page for reuse terms",
-          "licenseUrl": "https://commons.wikimedia.org/wiki/Category:Accessories"
+          "label": "Cybertruck wheel and tire",
+          "credit": "Real illustrative photograph; attribution and reuse terms on source page",
+          "licenseUrl": "https://commons.wikimedia.org"
         },
         {
           "src": "https://commons.wikimedia.org/wiki/Special:FilePath/The%20tire%20wheel%20of%20TESLA%20MODEL%203.jpg",
-          "label": "Wheel assembly",
-          "credit": "Illustrative category photograph; see source page for reuse terms",
-          "licenseUrl": "https://commons.wikimedia.org/wiki/Category:Accessories"
+          "label": "Tesla wheel detail",
+          "credit": "Real illustrative photograph; attribution and reuse terms on source page",
+          "licenseUrl": "https://commons.wikimedia.org"
         },
         {
           "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Tesla%20wheel%20(2276947358).jpg",
-          "label": "Wheel detail",
-          "credit": "Illustrative category photograph; see source page for reuse terms",
-          "licenseUrl": "https://commons.wikimedia.org/wiki/Category:Accessories"
+          "label": "Tesla alloy wheel",
+          "credit": "Real illustrative photograph; attribution and reuse terms on source page",
+          "licenseUrl": "https://commons.wikimedia.org"
         }
       ]
     },
@@ -1209,33 +1209,33 @@ window.TESLA_DATA = {
       "tagline": "Independent enquiry listing",
       "detail": "Indicative catalogue entry only. This is not confirmation of Tesla-manufactured stock, seller ownership, compatibility, installation, or availability. Request a written quote and verify all specifications before purchase.",
       "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Tesla%20Model%203%20Aero%20Wheel.png",
-      "imageAlt": "Model Y console organizer — illustrative category photo",
+      "imageAlt": "Model Y console organizer — illustrative category photograph",
       "priceLabel": "Request quote",
       "supplierType": "Third-party accessory; compatibility must be confirmed",
       "gallery": [
         {
           "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Tesla%20Model%203%20Aero%20Wheel.png",
-          "label": "Wheel and rim detail",
-          "credit": "Illustrative category photograph; see source page for reuse terms",
-          "licenseUrl": "https://commons.wikimedia.org/wiki/Category:Accessories"
+          "label": "Tesla Model 3 wheel",
+          "credit": "Real illustrative photograph; attribution and reuse terms on source page",
+          "licenseUrl": "https://commons.wikimedia.org"
         },
         {
           "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Tesla%20Cybertruck%20Wheel%20With%20Goodyear%20Tire.jpg",
-          "label": "Wheel and tire",
-          "credit": "Illustrative category photograph; see source page for reuse terms",
-          "licenseUrl": "https://commons.wikimedia.org/wiki/Category:Accessories"
+          "label": "Cybertruck wheel and tire",
+          "credit": "Real illustrative photograph; attribution and reuse terms on source page",
+          "licenseUrl": "https://commons.wikimedia.org"
         },
         {
           "src": "https://commons.wikimedia.org/wiki/Special:FilePath/The%20tire%20wheel%20of%20TESLA%20MODEL%203.jpg",
-          "label": "Wheel assembly",
-          "credit": "Illustrative category photograph; see source page for reuse terms",
-          "licenseUrl": "https://commons.wikimedia.org/wiki/Category:Accessories"
+          "label": "Tesla wheel detail",
+          "credit": "Real illustrative photograph; attribution and reuse terms on source page",
+          "licenseUrl": "https://commons.wikimedia.org"
         },
         {
           "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Tesla%20wheel%20(2276947358).jpg",
-          "label": "Wheel detail",
-          "credit": "Illustrative category photograph; see source page for reuse terms",
-          "licenseUrl": "https://commons.wikimedia.org/wiki/Category:Accessories"
+          "label": "Tesla alloy wheel",
+          "credit": "Real illustrative photograph; attribution and reuse terms on source page",
+          "licenseUrl": "https://commons.wikimedia.org"
         }
       ]
     },
@@ -1246,33 +1246,33 @@ window.TESLA_DATA = {
       "tagline": "Independent enquiry listing",
       "detail": "Indicative catalogue entry only. This is not confirmation of Tesla-manufactured stock, seller ownership, compatibility, installation, or availability. Request a written quote and verify all specifications before purchase.",
       "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Tesla%20Model%203%20Aero%20Wheel.png",
-      "imageAlt": "Model S console organizer — illustrative category photo",
+      "imageAlt": "Model S console organizer — illustrative category photograph",
       "priceLabel": "Request quote",
       "supplierType": "Third-party accessory; compatibility must be confirmed",
       "gallery": [
         {
           "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Tesla%20Model%203%20Aero%20Wheel.png",
-          "label": "Wheel and rim detail",
-          "credit": "Illustrative category photograph; see source page for reuse terms",
-          "licenseUrl": "https://commons.wikimedia.org/wiki/Category:Accessories"
+          "label": "Tesla Model 3 wheel",
+          "credit": "Real illustrative photograph; attribution and reuse terms on source page",
+          "licenseUrl": "https://commons.wikimedia.org"
         },
         {
           "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Tesla%20Cybertruck%20Wheel%20With%20Goodyear%20Tire.jpg",
-          "label": "Wheel and tire",
-          "credit": "Illustrative category photograph; see source page for reuse terms",
-          "licenseUrl": "https://commons.wikimedia.org/wiki/Category:Accessories"
+          "label": "Cybertruck wheel and tire",
+          "credit": "Real illustrative photograph; attribution and reuse terms on source page",
+          "licenseUrl": "https://commons.wikimedia.org"
         },
         {
           "src": "https://commons.wikimedia.org/wiki/Special:FilePath/The%20tire%20wheel%20of%20TESLA%20MODEL%203.jpg",
-          "label": "Wheel assembly",
-          "credit": "Illustrative category photograph; see source page for reuse terms",
-          "licenseUrl": "https://commons.wikimedia.org/wiki/Category:Accessories"
+          "label": "Tesla wheel detail",
+          "credit": "Real illustrative photograph; attribution and reuse terms on source page",
+          "licenseUrl": "https://commons.wikimedia.org"
         },
         {
           "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Tesla%20wheel%20(2276947358).jpg",
-          "label": "Wheel detail",
-          "credit": "Illustrative category photograph; see source page for reuse terms",
-          "licenseUrl": "https://commons.wikimedia.org/wiki/Category:Accessories"
+          "label": "Tesla alloy wheel",
+          "credit": "Real illustrative photograph; attribution and reuse terms on source page",
+          "licenseUrl": "https://commons.wikimedia.org"
         }
       ]
     },
@@ -1283,33 +1283,33 @@ window.TESLA_DATA = {
       "tagline": "Independent enquiry listing",
       "detail": "Indicative catalogue entry only. This is not confirmation of Tesla-manufactured stock, seller ownership, compatibility, installation, or availability. Request a written quote and verify all specifications before purchase.",
       "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Tesla%20Model%203%20Aero%20Wheel.png",
-      "imageAlt": "Model X console organizer — illustrative category photo",
+      "imageAlt": "Model X console organizer — illustrative category photograph",
       "priceLabel": "Request quote",
       "supplierType": "Third-party accessory; compatibility must be confirmed",
       "gallery": [
         {
           "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Tesla%20Model%203%20Aero%20Wheel.png",
-          "label": "Wheel and rim detail",
-          "credit": "Illustrative category photograph; see source page for reuse terms",
-          "licenseUrl": "https://commons.wikimedia.org/wiki/Category:Accessories"
+          "label": "Tesla Model 3 wheel",
+          "credit": "Real illustrative photograph; attribution and reuse terms on source page",
+          "licenseUrl": "https://commons.wikimedia.org"
         },
         {
           "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Tesla%20Cybertruck%20Wheel%20With%20Goodyear%20Tire.jpg",
-          "label": "Wheel and tire",
-          "credit": "Illustrative category photograph; see source page for reuse terms",
-          "licenseUrl": "https://commons.wikimedia.org/wiki/Category:Accessories"
+          "label": "Cybertruck wheel and tire",
+          "credit": "Real illustrative photograph; attribution and reuse terms on source page",
+          "licenseUrl": "https://commons.wikimedia.org"
         },
         {
           "src": "https://commons.wikimedia.org/wiki/Special:FilePath/The%20tire%20wheel%20of%20TESLA%20MODEL%203.jpg",
-          "label": "Wheel assembly",
-          "credit": "Illustrative category photograph; see source page for reuse terms",
-          "licenseUrl": "https://commons.wikimedia.org/wiki/Category:Accessories"
+          "label": "Tesla wheel detail",
+          "credit": "Real illustrative photograph; attribution and reuse terms on source page",
+          "licenseUrl": "https://commons.wikimedia.org"
         },
         {
           "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Tesla%20wheel%20(2276947358).jpg",
-          "label": "Wheel detail",
-          "credit": "Illustrative category photograph; see source page for reuse terms",
-          "licenseUrl": "https://commons.wikimedia.org/wiki/Category:Accessories"
+          "label": "Tesla alloy wheel",
+          "credit": "Real illustrative photograph; attribution and reuse terms on source page",
+          "licenseUrl": "https://commons.wikimedia.org"
         }
       ]
     },
@@ -1320,33 +1320,33 @@ window.TESLA_DATA = {
       "tagline": "Independent enquiry listing",
       "detail": "Indicative catalogue entry only. This is not confirmation of Tesla-manufactured stock, seller ownership, compatibility, installation, or availability. Request a written quote and verify all specifications before purchase.",
       "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Tesla%20Model%203%20Aero%20Wheel.png",
-      "imageAlt": "Cybertruck center console organizer — illustrative category photo",
+      "imageAlt": "Cybertruck center console organizer — illustrative category photograph",
       "priceLabel": "Request quote",
       "supplierType": "Third-party accessory; compatibility must be confirmed",
       "gallery": [
         {
           "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Tesla%20Model%203%20Aero%20Wheel.png",
-          "label": "Wheel and rim detail",
-          "credit": "Illustrative category photograph; see source page for reuse terms",
-          "licenseUrl": "https://commons.wikimedia.org/wiki/Category:Accessories"
+          "label": "Tesla Model 3 wheel",
+          "credit": "Real illustrative photograph; attribution and reuse terms on source page",
+          "licenseUrl": "https://commons.wikimedia.org"
         },
         {
           "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Tesla%20Cybertruck%20Wheel%20With%20Goodyear%20Tire.jpg",
-          "label": "Wheel and tire",
-          "credit": "Illustrative category photograph; see source page for reuse terms",
-          "licenseUrl": "https://commons.wikimedia.org/wiki/Category:Accessories"
+          "label": "Cybertruck wheel and tire",
+          "credit": "Real illustrative photograph; attribution and reuse terms on source page",
+          "licenseUrl": "https://commons.wikimedia.org"
         },
         {
           "src": "https://commons.wikimedia.org/wiki/Special:FilePath/The%20tire%20wheel%20of%20TESLA%20MODEL%203.jpg",
-          "label": "Wheel assembly",
-          "credit": "Illustrative category photograph; see source page for reuse terms",
-          "licenseUrl": "https://commons.wikimedia.org/wiki/Category:Accessories"
+          "label": "Tesla wheel detail",
+          "credit": "Real illustrative photograph; attribution and reuse terms on source page",
+          "licenseUrl": "https://commons.wikimedia.org"
         },
         {
           "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Tesla%20wheel%20(2276947358).jpg",
-          "label": "Wheel detail",
-          "credit": "Illustrative category photograph; see source page for reuse terms",
-          "licenseUrl": "https://commons.wikimedia.org/wiki/Category:Accessories"
+          "label": "Tesla alloy wheel",
+          "credit": "Real illustrative photograph; attribution and reuse terms on source page",
+          "licenseUrl": "https://commons.wikimedia.org"
         }
       ]
     },
@@ -1357,33 +1357,33 @@ window.TESLA_DATA = {
       "tagline": "Independent enquiry listing",
       "detail": "Indicative catalogue entry only. This is not confirmation of Tesla-manufactured stock, seller ownership, compatibility, installation, or availability. Request a written quote and verify all specifications before purchase.",
       "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Tesla%20Model%203%20Aero%20Wheel.png",
-      "imageAlt": "Model 3 seat-back protectors — illustrative category photo",
+      "imageAlt": "Model 3 seat-back protectors — illustrative category photograph",
       "priceLabel": "Request quote",
       "supplierType": "Third-party accessory; compatibility must be confirmed",
       "gallery": [
         {
           "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Tesla%20Model%203%20Aero%20Wheel.png",
-          "label": "Wheel and rim detail",
-          "credit": "Illustrative category photograph; see source page for reuse terms",
-          "licenseUrl": "https://commons.wikimedia.org/wiki/Category:Accessories"
+          "label": "Tesla Model 3 wheel",
+          "credit": "Real illustrative photograph; attribution and reuse terms on source page",
+          "licenseUrl": "https://commons.wikimedia.org"
         },
         {
           "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Tesla%20Cybertruck%20Wheel%20With%20Goodyear%20Tire.jpg",
-          "label": "Wheel and tire",
-          "credit": "Illustrative category photograph; see source page for reuse terms",
-          "licenseUrl": "https://commons.wikimedia.org/wiki/Category:Accessories"
+          "label": "Cybertruck wheel and tire",
+          "credit": "Real illustrative photograph; attribution and reuse terms on source page",
+          "licenseUrl": "https://commons.wikimedia.org"
         },
         {
           "src": "https://commons.wikimedia.org/wiki/Special:FilePath/The%20tire%20wheel%20of%20TESLA%20MODEL%203.jpg",
-          "label": "Wheel assembly",
-          "credit": "Illustrative category photograph; see source page for reuse terms",
-          "licenseUrl": "https://commons.wikimedia.org/wiki/Category:Accessories"
+          "label": "Tesla wheel detail",
+          "credit": "Real illustrative photograph; attribution and reuse terms on source page",
+          "licenseUrl": "https://commons.wikimedia.org"
         },
         {
           "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Tesla%20wheel%20(2276947358).jpg",
-          "label": "Wheel detail",
-          "credit": "Illustrative category photograph; see source page for reuse terms",
-          "licenseUrl": "https://commons.wikimedia.org/wiki/Category:Accessories"
+          "label": "Tesla alloy wheel",
+          "credit": "Real illustrative photograph; attribution and reuse terms on source page",
+          "licenseUrl": "https://commons.wikimedia.org"
         }
       ]
     },
@@ -1394,33 +1394,33 @@ window.TESLA_DATA = {
       "tagline": "Independent enquiry listing",
       "detail": "Indicative catalogue entry only. This is not confirmation of Tesla-manufactured stock, seller ownership, compatibility, installation, or availability. Request a written quote and verify all specifications before purchase.",
       "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Tesla%20Model%203%20Aero%20Wheel.png",
-      "imageAlt": "Model Y seat-back protectors — illustrative category photo",
+      "imageAlt": "Model Y seat-back protectors — illustrative category photograph",
       "priceLabel": "Request quote",
       "supplierType": "Third-party accessory; compatibility must be confirmed",
       "gallery": [
         {
           "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Tesla%20Model%203%20Aero%20Wheel.png",
-          "label": "Wheel and rim detail",
-          "credit": "Illustrative category photograph; see source page for reuse terms",
-          "licenseUrl": "https://commons.wikimedia.org/wiki/Category:Accessories"
+          "label": "Tesla Model 3 wheel",
+          "credit": "Real illustrative photograph; attribution and reuse terms on source page",
+          "licenseUrl": "https://commons.wikimedia.org"
         },
         {
           "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Tesla%20Cybertruck%20Wheel%20With%20Goodyear%20Tire.jpg",
-          "label": "Wheel and tire",
-          "credit": "Illustrative category photograph; see source page for reuse terms",
-          "licenseUrl": "https://commons.wikimedia.org/wiki/Category:Accessories"
+          "label": "Cybertruck wheel and tire",
+          "credit": "Real illustrative photograph; attribution and reuse terms on source page",
+          "licenseUrl": "https://commons.wikimedia.org"
         },
         {
           "src": "https://commons.wikimedia.org/wiki/Special:FilePath/The%20tire%20wheel%20of%20TESLA%20MODEL%203.jpg",
-          "label": "Wheel assembly",
-          "credit": "Illustrative category photograph; see source page for reuse terms",
-          "licenseUrl": "https://commons.wikimedia.org/wiki/Category:Accessories"
+          "label": "Tesla wheel detail",
+          "credit": "Real illustrative photograph; attribution and reuse terms on source page",
+          "licenseUrl": "https://commons.wikimedia.org"
         },
         {
           "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Tesla%20wheel%20(2276947358).jpg",
-          "label": "Wheel detail",
-          "credit": "Illustrative category photograph; see source page for reuse terms",
-          "licenseUrl": "https://commons.wikimedia.org/wiki/Category:Accessories"
+          "label": "Tesla alloy wheel",
+          "credit": "Real illustrative photograph; attribution and reuse terms on source page",
+          "licenseUrl": "https://commons.wikimedia.org"
         }
       ]
     },
@@ -1431,33 +1431,33 @@ window.TESLA_DATA = {
       "tagline": "Independent enquiry listing",
       "detail": "Indicative catalogue entry only. This is not confirmation of Tesla-manufactured stock, seller ownership, compatibility, installation, or availability. Request a written quote and verify all specifications before purchase.",
       "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Tesla%20Model%203%20Aero%20Wheel.png",
-      "imageAlt": "Model S seat-back protectors — illustrative category photo",
+      "imageAlt": "Model S seat-back protectors — illustrative category photograph",
       "priceLabel": "Request quote",
       "supplierType": "Third-party accessory; compatibility must be confirmed",
       "gallery": [
         {
           "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Tesla%20Model%203%20Aero%20Wheel.png",
-          "label": "Wheel and rim detail",
-          "credit": "Illustrative category photograph; see source page for reuse terms",
-          "licenseUrl": "https://commons.wikimedia.org/wiki/Category:Accessories"
+          "label": "Tesla Model 3 wheel",
+          "credit": "Real illustrative photograph; attribution and reuse terms on source page",
+          "licenseUrl": "https://commons.wikimedia.org"
         },
         {
           "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Tesla%20Cybertruck%20Wheel%20With%20Goodyear%20Tire.jpg",
-          "label": "Wheel and tire",
-          "credit": "Illustrative category photograph; see source page for reuse terms",
-          "licenseUrl": "https://commons.wikimedia.org/wiki/Category:Accessories"
+          "label": "Cybertruck wheel and tire",
+          "credit": "Real illustrative photograph; attribution and reuse terms on source page",
+          "licenseUrl": "https://commons.wikimedia.org"
         },
         {
           "src": "https://commons.wikimedia.org/wiki/Special:FilePath/The%20tire%20wheel%20of%20TESLA%20MODEL%203.jpg",
-          "label": "Wheel assembly",
-          "credit": "Illustrative category photograph; see source page for reuse terms",
-          "licenseUrl": "https://commons.wikimedia.org/wiki/Category:Accessories"
+          "label": "Tesla wheel detail",
+          "credit": "Real illustrative photograph; attribution and reuse terms on source page",
+          "licenseUrl": "https://commons.wikimedia.org"
         },
         {
           "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Tesla%20wheel%20(2276947358).jpg",
-          "label": "Wheel detail",
-          "credit": "Illustrative category photograph; see source page for reuse terms",
-          "licenseUrl": "https://commons.wikimedia.org/wiki/Category:Accessories"
+          "label": "Tesla alloy wheel",
+          "credit": "Real illustrative photograph; attribution and reuse terms on source page",
+          "licenseUrl": "https://commons.wikimedia.org"
         }
       ]
     },
@@ -1468,33 +1468,33 @@ window.TESLA_DATA = {
       "tagline": "Independent enquiry listing",
       "detail": "Indicative catalogue entry only. This is not confirmation of Tesla-manufactured stock, seller ownership, compatibility, installation, or availability. Request a written quote and verify all specifications before purchase.",
       "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Tesla%20Model%203%20Aero%20Wheel.png",
-      "imageAlt": "Model X seat-back protectors — illustrative category photo",
+      "imageAlt": "Model X seat-back protectors — illustrative category photograph",
       "priceLabel": "Request quote",
       "supplierType": "Third-party accessory; compatibility must be confirmed",
       "gallery": [
         {
           "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Tesla%20Model%203%20Aero%20Wheel.png",
-          "label": "Wheel and rim detail",
-          "credit": "Illustrative category photograph; see source page for reuse terms",
-          "licenseUrl": "https://commons.wikimedia.org/wiki/Category:Accessories"
+          "label": "Tesla Model 3 wheel",
+          "credit": "Real illustrative photograph; attribution and reuse terms on source page",
+          "licenseUrl": "https://commons.wikimedia.org"
         },
         {
           "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Tesla%20Cybertruck%20Wheel%20With%20Goodyear%20Tire.jpg",
-          "label": "Wheel and tire",
-          "credit": "Illustrative category photograph; see source page for reuse terms",
-          "licenseUrl": "https://commons.wikimedia.org/wiki/Category:Accessories"
+          "label": "Cybertruck wheel and tire",
+          "credit": "Real illustrative photograph; attribution and reuse terms on source page",
+          "licenseUrl": "https://commons.wikimedia.org"
         },
         {
           "src": "https://commons.wikimedia.org/wiki/Special:FilePath/The%20tire%20wheel%20of%20TESLA%20MODEL%203.jpg",
-          "label": "Wheel assembly",
-          "credit": "Illustrative category photograph; see source page for reuse terms",
-          "licenseUrl": "https://commons.wikimedia.org/wiki/Category:Accessories"
+          "label": "Tesla wheel detail",
+          "credit": "Real illustrative photograph; attribution and reuse terms on source page",
+          "licenseUrl": "https://commons.wikimedia.org"
         },
         {
           "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Tesla%20wheel%20(2276947358).jpg",
-          "label": "Wheel detail",
-          "credit": "Illustrative category photograph; see source page for reuse terms",
-          "licenseUrl": "https://commons.wikimedia.org/wiki/Category:Accessories"
+          "label": "Tesla alloy wheel",
+          "credit": "Real illustrative photograph; attribution and reuse terms on source page",
+          "licenseUrl": "https://commons.wikimedia.org"
         }
       ]
     },
@@ -1505,33 +1505,33 @@ window.TESLA_DATA = {
       "tagline": "Independent enquiry listing",
       "detail": "Indicative catalogue entry only. This is not confirmation of Tesla-manufactured stock, seller ownership, compatibility, installation, or availability. Request a written quote and verify all specifications before purchase.",
       "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Tesla%20Model%203%20Aero%20Wheel.png",
-      "imageAlt": "Cybertruck seat-back protectors — illustrative category photo",
+      "imageAlt": "Cybertruck seat-back protectors — illustrative category photograph",
       "priceLabel": "Request quote",
       "supplierType": "Third-party accessory; compatibility must be confirmed",
       "gallery": [
         {
           "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Tesla%20Model%203%20Aero%20Wheel.png",
-          "label": "Wheel and rim detail",
-          "credit": "Illustrative category photograph; see source page for reuse terms",
-          "licenseUrl": "https://commons.wikimedia.org/wiki/Category:Accessories"
+          "label": "Tesla Model 3 wheel",
+          "credit": "Real illustrative photograph; attribution and reuse terms on source page",
+          "licenseUrl": "https://commons.wikimedia.org"
         },
         {
           "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Tesla%20Cybertruck%20Wheel%20With%20Goodyear%20Tire.jpg",
-          "label": "Wheel and tire",
-          "credit": "Illustrative category photograph; see source page for reuse terms",
-          "licenseUrl": "https://commons.wikimedia.org/wiki/Category:Accessories"
+          "label": "Cybertruck wheel and tire",
+          "credit": "Real illustrative photograph; attribution and reuse terms on source page",
+          "licenseUrl": "https://commons.wikimedia.org"
         },
         {
           "src": "https://commons.wikimedia.org/wiki/Special:FilePath/The%20tire%20wheel%20of%20TESLA%20MODEL%203.jpg",
-          "label": "Wheel assembly",
-          "credit": "Illustrative category photograph; see source page for reuse terms",
-          "licenseUrl": "https://commons.wikimedia.org/wiki/Category:Accessories"
+          "label": "Tesla wheel detail",
+          "credit": "Real illustrative photograph; attribution and reuse terms on source page",
+          "licenseUrl": "https://commons.wikimedia.org"
         },
         {
           "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Tesla%20wheel%20(2276947358).jpg",
-          "label": "Wheel detail",
-          "credit": "Illustrative category photograph; see source page for reuse terms",
-          "licenseUrl": "https://commons.wikimedia.org/wiki/Category:Accessories"
+          "label": "Tesla alloy wheel",
+          "credit": "Real illustrative photograph; attribution and reuse terms on source page",
+          "licenseUrl": "https://commons.wikimedia.org"
         }
       ]
     },
@@ -1542,33 +1542,33 @@ window.TESLA_DATA = {
       "tagline": "Independent enquiry listing",
       "detail": "Indicative catalogue entry only. This is not confirmation of Tesla-manufactured stock, seller ownership, compatibility, installation, or availability. Request a written quote and verify all specifications before purchase.",
       "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Tesla%20Model%203%20Aero%20Wheel.png",
-      "imageAlt": "Model 3 door-sill guards — illustrative category photo",
+      "imageAlt": "Model 3 door-sill guards — illustrative category photograph",
       "priceLabel": "Request quote",
       "supplierType": "Third-party accessory; compatibility must be confirmed",
       "gallery": [
         {
           "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Tesla%20Model%203%20Aero%20Wheel.png",
-          "label": "Wheel and rim detail",
-          "credit": "Illustrative category photograph; see source page for reuse terms",
-          "licenseUrl": "https://commons.wikimedia.org/wiki/Category:Accessories"
+          "label": "Tesla Model 3 wheel",
+          "credit": "Real illustrative photograph; attribution and reuse terms on source page",
+          "licenseUrl": "https://commons.wikimedia.org"
         },
         {
           "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Tesla%20Cybertruck%20Wheel%20With%20Goodyear%20Tire.jpg",
-          "label": "Wheel and tire",
-          "credit": "Illustrative category photograph; see source page for reuse terms",
-          "licenseUrl": "https://commons.wikimedia.org/wiki/Category:Accessories"
+          "label": "Cybertruck wheel and tire",
+          "credit": "Real illustrative photograph; attribution and reuse terms on source page",
+          "licenseUrl": "https://commons.wikimedia.org"
         },
         {
           "src": "https://commons.wikimedia.org/wiki/Special:FilePath/The%20tire%20wheel%20of%20TESLA%20MODEL%203.jpg",
-          "label": "Wheel assembly",
-          "credit": "Illustrative category photograph; see source page for reuse terms",
-          "licenseUrl": "https://commons.wikimedia.org/wiki/Category:Accessories"
+          "label": "Tesla wheel detail",
+          "credit": "Real illustrative photograph; attribution and reuse terms on source page",
+          "licenseUrl": "https://commons.wikimedia.org"
         },
         {
           "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Tesla%20wheel%20(2276947358).jpg",
-          "label": "Wheel detail",
-          "credit": "Illustrative category photograph; see source page for reuse terms",
-          "licenseUrl": "https://commons.wikimedia.org/wiki/Category:Accessories"
+          "label": "Tesla alloy wheel",
+          "credit": "Real illustrative photograph; attribution and reuse terms on source page",
+          "licenseUrl": "https://commons.wikimedia.org"
         }
       ]
     },
@@ -1579,33 +1579,33 @@ window.TESLA_DATA = {
       "tagline": "Independent enquiry listing",
       "detail": "Indicative catalogue entry only. This is not confirmation of Tesla-manufactured stock, seller ownership, compatibility, installation, or availability. Request a written quote and verify all specifications before purchase.",
       "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Tesla%20Model%203%20Aero%20Wheel.png",
-      "imageAlt": "Model Y door-sill guards — illustrative category photo",
+      "imageAlt": "Model Y door-sill guards — illustrative category photograph",
       "priceLabel": "Request quote",
       "supplierType": "Third-party accessory; compatibility must be confirmed",
       "gallery": [
         {
           "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Tesla%20Model%203%20Aero%20Wheel.png",
-          "label": "Wheel and rim detail",
-          "credit": "Illustrative category photograph; see source page for reuse terms",
-          "licenseUrl": "https://commons.wikimedia.org/wiki/Category:Accessories"
+          "label": "Tesla Model 3 wheel",
+          "credit": "Real illustrative photograph; attribution and reuse terms on source page",
+          "licenseUrl": "https://commons.wikimedia.org"
         },
         {
           "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Tesla%20Cybertruck%20Wheel%20With%20Goodyear%20Tire.jpg",
-          "label": "Wheel and tire",
-          "credit": "Illustrative category photograph; see source page for reuse terms",
-          "licenseUrl": "https://commons.wikimedia.org/wiki/Category:Accessories"
+          "label": "Cybertruck wheel and tire",
+          "credit": "Real illustrative photograph; attribution and reuse terms on source page",
+          "licenseUrl": "https://commons.wikimedia.org"
         },
         {
           "src": "https://commons.wikimedia.org/wiki/Special:FilePath/The%20tire%20wheel%20of%20TESLA%20MODEL%203.jpg",
-          "label": "Wheel assembly",
-          "credit": "Illustrative category photograph; see source page for reuse terms",
-          "licenseUrl": "https://commons.wikimedia.org/wiki/Category:Accessories"
+          "label": "Tesla wheel detail",
+          "credit": "Real illustrative photograph; attribution and reuse terms on source page",
+          "licenseUrl": "https://commons.wikimedia.org"
         },
         {
           "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Tesla%20wheel%20(2276947358).jpg",
-          "label": "Wheel detail",
-          "credit": "Illustrative category photograph; see source page for reuse terms",
-          "licenseUrl": "https://commons.wikimedia.org/wiki/Category:Accessories"
+          "label": "Tesla alloy wheel",
+          "credit": "Real illustrative photograph; attribution and reuse terms on source page",
+          "licenseUrl": "https://commons.wikimedia.org"
         }
       ]
     },
@@ -1616,33 +1616,33 @@ window.TESLA_DATA = {
       "tagline": "Independent enquiry listing",
       "detail": "Indicative catalogue entry only. This is not confirmation of Tesla-manufactured stock, seller ownership, compatibility, installation, or availability. Request a written quote and verify all specifications before purchase.",
       "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Tesla%20Model%203%20Aero%20Wheel.png",
-      "imageAlt": "Model S door-sill guards — illustrative category photo",
+      "imageAlt": "Model S door-sill guards — illustrative category photograph",
       "priceLabel": "Request quote",
       "supplierType": "Third-party accessory; compatibility must be confirmed",
       "gallery": [
         {
           "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Tesla%20Model%203%20Aero%20Wheel.png",
-          "label": "Wheel and rim detail",
-          "credit": "Illustrative category photograph; see source page for reuse terms",
-          "licenseUrl": "https://commons.wikimedia.org/wiki/Category:Accessories"
+          "label": "Tesla Model 3 wheel",
+          "credit": "Real illustrative photograph; attribution and reuse terms on source page",
+          "licenseUrl": "https://commons.wikimedia.org"
         },
         {
           "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Tesla%20Cybertruck%20Wheel%20With%20Goodyear%20Tire.jpg",
-          "label": "Wheel and tire",
-          "credit": "Illustrative category photograph; see source page for reuse terms",
-          "licenseUrl": "https://commons.wikimedia.org/wiki/Category:Accessories"
+          "label": "Cybertruck wheel and tire",
+          "credit": "Real illustrative photograph; attribution and reuse terms on source page",
+          "licenseUrl": "https://commons.wikimedia.org"
         },
         {
           "src": "https://commons.wikimedia.org/wiki/Special:FilePath/The%20tire%20wheel%20of%20TESLA%20MODEL%203.jpg",
-          "label": "Wheel assembly",
-          "credit": "Illustrative category photograph; see source page for reuse terms",
-          "licenseUrl": "https://commons.wikimedia.org/wiki/Category:Accessories"
+          "label": "Tesla wheel detail",
+          "credit": "Real illustrative photograph; attribution and reuse terms on source page",
+          "licenseUrl": "https://commons.wikimedia.org"
         },
         {
           "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Tesla%20wheel%20(2276947358).jpg",
-          "label": "Wheel detail",
-          "credit": "Illustrative category photograph; see source page for reuse terms",
-          "licenseUrl": "https://commons.wikimedia.org/wiki/Category:Accessories"
+          "label": "Tesla alloy wheel",
+          "credit": "Real illustrative photograph; attribution and reuse terms on source page",
+          "licenseUrl": "https://commons.wikimedia.org"
         }
       ]
     },
@@ -1653,33 +1653,33 @@ window.TESLA_DATA = {
       "tagline": "Independent enquiry listing",
       "detail": "Indicative catalogue entry only. This is not confirmation of Tesla-manufactured stock, seller ownership, compatibility, installation, or availability. Request a written quote and verify all specifications before purchase.",
       "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Tesla%20Model%203%20Aero%20Wheel.png",
-      "imageAlt": "Model X door-sill guards — illustrative category photo",
+      "imageAlt": "Model X door-sill guards — illustrative category photograph",
       "priceLabel": "Request quote",
       "supplierType": "Third-party accessory; compatibility must be confirmed",
       "gallery": [
         {
           "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Tesla%20Model%203%20Aero%20Wheel.png",
-          "label": "Wheel and rim detail",
-          "credit": "Illustrative category photograph; see source page for reuse terms",
-          "licenseUrl": "https://commons.wikimedia.org/wiki/Category:Accessories"
+          "label": "Tesla Model 3 wheel",
+          "credit": "Real illustrative photograph; attribution and reuse terms on source page",
+          "licenseUrl": "https://commons.wikimedia.org"
         },
         {
           "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Tesla%20Cybertruck%20Wheel%20With%20Goodyear%20Tire.jpg",
-          "label": "Wheel and tire",
-          "credit": "Illustrative category photograph; see source page for reuse terms",
-          "licenseUrl": "https://commons.wikimedia.org/wiki/Category:Accessories"
+          "label": "Cybertruck wheel and tire",
+          "credit": "Real illustrative photograph; attribution and reuse terms on source page",
+          "licenseUrl": "https://commons.wikimedia.org"
         },
         {
           "src": "https://commons.wikimedia.org/wiki/Special:FilePath/The%20tire%20wheel%20of%20TESLA%20MODEL%203.jpg",
-          "label": "Wheel assembly",
-          "credit": "Illustrative category photograph; see source page for reuse terms",
-          "licenseUrl": "https://commons.wikimedia.org/wiki/Category:Accessories"
+          "label": "Tesla wheel detail",
+          "credit": "Real illustrative photograph; attribution and reuse terms on source page",
+          "licenseUrl": "https://commons.wikimedia.org"
         },
         {
           "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Tesla%20wheel%20(2276947358).jpg",
-          "label": "Wheel detail",
-          "credit": "Illustrative category photograph; see source page for reuse terms",
-          "licenseUrl": "https://commons.wikimedia.org/wiki/Category:Accessories"
+          "label": "Tesla alloy wheel",
+          "credit": "Real illustrative photograph; attribution and reuse terms on source page",
+          "licenseUrl": "https://commons.wikimedia.org"
         }
       ]
     },
@@ -1690,33 +1690,33 @@ window.TESLA_DATA = {
       "tagline": "Independent enquiry listing",
       "detail": "Indicative catalogue entry only. This is not confirmation of Tesla-manufactured stock, seller ownership, compatibility, installation, or availability. Request a written quote and verify all specifications before purchase.",
       "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Tesla%20Model%203%20Aero%20Wheel.png",
-      "imageAlt": "Cybertruck door-sill guards — illustrative category photo",
+      "imageAlt": "Cybertruck door-sill guards — illustrative category photograph",
       "priceLabel": "Request quote",
       "supplierType": "Third-party accessory; compatibility must be confirmed",
       "gallery": [
         {
           "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Tesla%20Model%203%20Aero%20Wheel.png",
-          "label": "Wheel and rim detail",
-          "credit": "Illustrative category photograph; see source page for reuse terms",
-          "licenseUrl": "https://commons.wikimedia.org/wiki/Category:Accessories"
+          "label": "Tesla Model 3 wheel",
+          "credit": "Real illustrative photograph; attribution and reuse terms on source page",
+          "licenseUrl": "https://commons.wikimedia.org"
         },
         {
           "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Tesla%20Cybertruck%20Wheel%20With%20Goodyear%20Tire.jpg",
-          "label": "Wheel and tire",
-          "credit": "Illustrative category photograph; see source page for reuse terms",
-          "licenseUrl": "https://commons.wikimedia.org/wiki/Category:Accessories"
+          "label": "Cybertruck wheel and tire",
+          "credit": "Real illustrative photograph; attribution and reuse terms on source page",
+          "licenseUrl": "https://commons.wikimedia.org"
         },
         {
           "src": "https://commons.wikimedia.org/wiki/Special:FilePath/The%20tire%20wheel%20of%20TESLA%20MODEL%203.jpg",
-          "label": "Wheel assembly",
-          "credit": "Illustrative category photograph; see source page for reuse terms",
-          "licenseUrl": "https://commons.wikimedia.org/wiki/Category:Accessories"
+          "label": "Tesla wheel detail",
+          "credit": "Real illustrative photograph; attribution and reuse terms on source page",
+          "licenseUrl": "https://commons.wikimedia.org"
         },
         {
           "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Tesla%20wheel%20(2276947358).jpg",
-          "label": "Wheel detail",
-          "credit": "Illustrative category photograph; see source page for reuse terms",
-          "licenseUrl": "https://commons.wikimedia.org/wiki/Category:Accessories"
+          "label": "Tesla alloy wheel",
+          "credit": "Real illustrative photograph; attribution and reuse terms on source page",
+          "licenseUrl": "https://commons.wikimedia.org"
         }
       ]
     },
@@ -1727,33 +1727,33 @@ window.TESLA_DATA = {
       "tagline": "Independent enquiry listing",
       "detail": "Indicative catalogue entry only. This is not confirmation of Tesla-manufactured stock, seller ownership, compatibility, installation, or availability. Request a written quote and verify all specifications before purchase.",
       "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Tesla%20Model%203%20Aero%20Wheel.png",
-      "imageAlt": "Model 3 cargo hooks — illustrative category photo",
+      "imageAlt": "Model 3 cargo hooks — illustrative category photograph",
       "priceLabel": "Request quote",
       "supplierType": "Third-party accessory; compatibility must be confirmed",
       "gallery": [
         {
           "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Tesla%20Model%203%20Aero%20Wheel.png",
-          "label": "Wheel and rim detail",
-          "credit": "Illustrative category photograph; see source page for reuse terms",
-          "licenseUrl": "https://commons.wikimedia.org/wiki/Category:Accessories"
+          "label": "Tesla Model 3 wheel",
+          "credit": "Real illustrative photograph; attribution and reuse terms on source page",
+          "licenseUrl": "https://commons.wikimedia.org"
         },
         {
           "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Tesla%20Cybertruck%20Wheel%20With%20Goodyear%20Tire.jpg",
-          "label": "Wheel and tire",
-          "credit": "Illustrative category photograph; see source page for reuse terms",
-          "licenseUrl": "https://commons.wikimedia.org/wiki/Category:Accessories"
+          "label": "Cybertruck wheel and tire",
+          "credit": "Real illustrative photograph; attribution and reuse terms on source page",
+          "licenseUrl": "https://commons.wikimedia.org"
         },
         {
           "src": "https://commons.wikimedia.org/wiki/Special:FilePath/The%20tire%20wheel%20of%20TESLA%20MODEL%203.jpg",
-          "label": "Wheel assembly",
-          "credit": "Illustrative category photograph; see source page for reuse terms",
-          "licenseUrl": "https://commons.wikimedia.org/wiki/Category:Accessories"
+          "label": "Tesla wheel detail",
+          "credit": "Real illustrative photograph; attribution and reuse terms on source page",
+          "licenseUrl": "https://commons.wikimedia.org"
         },
         {
           "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Tesla%20wheel%20(2276947358).jpg",
-          "label": "Wheel detail",
-          "credit": "Illustrative category photograph; see source page for reuse terms",
-          "licenseUrl": "https://commons.wikimedia.org/wiki/Category:Accessories"
+          "label": "Tesla alloy wheel",
+          "credit": "Real illustrative photograph; attribution and reuse terms on source page",
+          "licenseUrl": "https://commons.wikimedia.org"
         }
       ]
     },
@@ -1764,33 +1764,33 @@ window.TESLA_DATA = {
       "tagline": "Independent enquiry listing",
       "detail": "Indicative catalogue entry only. This is not confirmation of Tesla-manufactured stock, seller ownership, compatibility, installation, or availability. Request a written quote and verify all specifications before purchase.",
       "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Tesla%20Model%203%20Aero%20Wheel.png",
-      "imageAlt": "Model Y cargo hooks — illustrative category photo",
+      "imageAlt": "Model Y cargo hooks — illustrative category photograph",
       "priceLabel": "Request quote",
       "supplierType": "Third-party accessory; compatibility must be confirmed",
       "gallery": [
         {
           "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Tesla%20Model%203%20Aero%20Wheel.png",
-          "label": "Wheel and rim detail",
-          "credit": "Illustrative category photograph; see source page for reuse terms",
-          "licenseUrl": "https://commons.wikimedia.org/wiki/Category:Accessories"
+          "label": "Tesla Model 3 wheel",
+          "credit": "Real illustrative photograph; attribution and reuse terms on source page",
+          "licenseUrl": "https://commons.wikimedia.org"
         },
         {
           "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Tesla%20Cybertruck%20Wheel%20With%20Goodyear%20Tire.jpg",
-          "label": "Wheel and tire",
-          "credit": "Illustrative category photograph; see source page for reuse terms",
-          "licenseUrl": "https://commons.wikimedia.org/wiki/Category:Accessories"
+          "label": "Cybertruck wheel and tire",
+          "credit": "Real illustrative photograph; attribution and reuse terms on source page",
+          "licenseUrl": "https://commons.wikimedia.org"
         },
         {
           "src": "https://commons.wikimedia.org/wiki/Special:FilePath/The%20tire%20wheel%20of%20TESLA%20MODEL%203.jpg",
-          "label": "Wheel assembly",
-          "credit": "Illustrative category photograph; see source page for reuse terms",
-          "licenseUrl": "https://commons.wikimedia.org/wiki/Category:Accessories"
+          "label": "Tesla wheel detail",
+          "credit": "Real illustrative photograph; attribution and reuse terms on source page",
+          "licenseUrl": "https://commons.wikimedia.org"
         },
         {
           "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Tesla%20wheel%20(2276947358).jpg",
-          "label": "Wheel detail",
-          "credit": "Illustrative category photograph; see source page for reuse terms",
-          "licenseUrl": "https://commons.wikimedia.org/wiki/Category:Accessories"
+          "label": "Tesla alloy wheel",
+          "credit": "Real illustrative photograph; attribution and reuse terms on source page",
+          "licenseUrl": "https://commons.wikimedia.org"
         }
       ]
     },
@@ -1801,33 +1801,33 @@ window.TESLA_DATA = {
       "tagline": "Independent enquiry listing",
       "detail": "Indicative catalogue entry only. This is not confirmation of Tesla-manufactured stock, seller ownership, compatibility, installation, or availability. Request a written quote and verify all specifications before purchase.",
       "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Tesla%20Model%203%20Aero%20Wheel.png",
-      "imageAlt": "Model S cargo organizers — illustrative category photo",
+      "imageAlt": "Model S cargo organizers — illustrative category photograph",
       "priceLabel": "Request quote",
       "supplierType": "Third-party accessory; compatibility must be confirmed",
       "gallery": [
         {
           "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Tesla%20Model%203%20Aero%20Wheel.png",
-          "label": "Wheel and rim detail",
-          "credit": "Illustrative category photograph; see source page for reuse terms",
-          "licenseUrl": "https://commons.wikimedia.org/wiki/Category:Accessories"
+          "label": "Tesla Model 3 wheel",
+          "credit": "Real illustrative photograph; attribution and reuse terms on source page",
+          "licenseUrl": "https://commons.wikimedia.org"
         },
         {
           "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Tesla%20Cybertruck%20Wheel%20With%20Goodyear%20Tire.jpg",
-          "label": "Wheel and tire",
-          "credit": "Illustrative category photograph; see source page for reuse terms",
-          "licenseUrl": "https://commons.wikimedia.org/wiki/Category:Accessories"
+          "label": "Cybertruck wheel and tire",
+          "credit": "Real illustrative photograph; attribution and reuse terms on source page",
+          "licenseUrl": "https://commons.wikimedia.org"
         },
         {
           "src": "https://commons.wikimedia.org/wiki/Special:FilePath/The%20tire%20wheel%20of%20TESLA%20MODEL%203.jpg",
-          "label": "Wheel assembly",
-          "credit": "Illustrative category photograph; see source page for reuse terms",
-          "licenseUrl": "https://commons.wikimedia.org/wiki/Category:Accessories"
+          "label": "Tesla wheel detail",
+          "credit": "Real illustrative photograph; attribution and reuse terms on source page",
+          "licenseUrl": "https://commons.wikimedia.org"
         },
         {
           "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Tesla%20wheel%20(2276947358).jpg",
-          "label": "Wheel detail",
-          "credit": "Illustrative category photograph; see source page for reuse terms",
-          "licenseUrl": "https://commons.wikimedia.org/wiki/Category:Accessories"
+          "label": "Tesla alloy wheel",
+          "credit": "Real illustrative photograph; attribution and reuse terms on source page",
+          "licenseUrl": "https://commons.wikimedia.org"
         }
       ]
     },
@@ -1838,33 +1838,33 @@ window.TESLA_DATA = {
       "tagline": "Independent enquiry listing",
       "detail": "Indicative catalogue entry only. This is not confirmation of Tesla-manufactured stock, seller ownership, compatibility, installation, or availability. Request a written quote and verify all specifications before purchase.",
       "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Tesla%20Model%203%20Aero%20Wheel.png",
-      "imageAlt": "Model X cargo organizers — illustrative category photo",
+      "imageAlt": "Model X cargo organizers — illustrative category photograph",
       "priceLabel": "Request quote",
       "supplierType": "Third-party accessory; compatibility must be confirmed",
       "gallery": [
         {
           "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Tesla%20Model%203%20Aero%20Wheel.png",
-          "label": "Wheel and rim detail",
-          "credit": "Illustrative category photograph; see source page for reuse terms",
-          "licenseUrl": "https://commons.wikimedia.org/wiki/Category:Accessories"
+          "label": "Tesla Model 3 wheel",
+          "credit": "Real illustrative photograph; attribution and reuse terms on source page",
+          "licenseUrl": "https://commons.wikimedia.org"
         },
         {
           "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Tesla%20Cybertruck%20Wheel%20With%20Goodyear%20Tire.jpg",
-          "label": "Wheel and tire",
-          "credit": "Illustrative category photograph; see source page for reuse terms",
-          "licenseUrl": "https://commons.wikimedia.org/wiki/Category:Accessories"
+          "label": "Cybertruck wheel and tire",
+          "credit": "Real illustrative photograph; attribution and reuse terms on source page",
+          "licenseUrl": "https://commons.wikimedia.org"
         },
         {
           "src": "https://commons.wikimedia.org/wiki/Special:FilePath/The%20tire%20wheel%20of%20TESLA%20MODEL%203.jpg",
-          "label": "Wheel assembly",
-          "credit": "Illustrative category photograph; see source page for reuse terms",
-          "licenseUrl": "https://commons.wikimedia.org/wiki/Category:Accessories"
+          "label": "Tesla wheel detail",
+          "credit": "Real illustrative photograph; attribution and reuse terms on source page",
+          "licenseUrl": "https://commons.wikimedia.org"
         },
         {
           "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Tesla%20wheel%20(2276947358).jpg",
-          "label": "Wheel detail",
-          "credit": "Illustrative category photograph; see source page for reuse terms",
-          "licenseUrl": "https://commons.wikimedia.org/wiki/Category:Accessories"
+          "label": "Tesla alloy wheel",
+          "credit": "Real illustrative photograph; attribution and reuse terms on source page",
+          "licenseUrl": "https://commons.wikimedia.org"
         }
       ]
     },
@@ -1875,33 +1875,33 @@ window.TESLA_DATA = {
       "tagline": "Independent enquiry listing",
       "detail": "Indicative catalogue entry only. This is not confirmation of Tesla-manufactured stock, seller ownership, compatibility, installation, or availability. Request a written quote and verify all specifications before purchase.",
       "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Tesla%20Model%203%20Aero%20Wheel.png",
-      "imageAlt": "Cybertruck bed storage divider — illustrative category photo",
+      "imageAlt": "Cybertruck bed storage divider — illustrative category photograph",
       "priceLabel": "Request quote",
       "supplierType": "Third-party accessory; compatibility must be confirmed",
       "gallery": [
         {
           "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Tesla%20Model%203%20Aero%20Wheel.png",
-          "label": "Wheel and rim detail",
-          "credit": "Illustrative category photograph; see source page for reuse terms",
-          "licenseUrl": "https://commons.wikimedia.org/wiki/Category:Accessories"
+          "label": "Tesla Model 3 wheel",
+          "credit": "Real illustrative photograph; attribution and reuse terms on source page",
+          "licenseUrl": "https://commons.wikimedia.org"
         },
         {
           "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Tesla%20Cybertruck%20Wheel%20With%20Goodyear%20Tire.jpg",
-          "label": "Wheel and tire",
-          "credit": "Illustrative category photograph; see source page for reuse terms",
-          "licenseUrl": "https://commons.wikimedia.org/wiki/Category:Accessories"
+          "label": "Cybertruck wheel and tire",
+          "credit": "Real illustrative photograph; attribution and reuse terms on source page",
+          "licenseUrl": "https://commons.wikimedia.org"
         },
         {
           "src": "https://commons.wikimedia.org/wiki/Special:FilePath/The%20tire%20wheel%20of%20TESLA%20MODEL%203.jpg",
-          "label": "Wheel assembly",
-          "credit": "Illustrative category photograph; see source page for reuse terms",
-          "licenseUrl": "https://commons.wikimedia.org/wiki/Category:Accessories"
+          "label": "Tesla wheel detail",
+          "credit": "Real illustrative photograph; attribution and reuse terms on source page",
+          "licenseUrl": "https://commons.wikimedia.org"
         },
         {
           "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Tesla%20wheel%20(2276947358).jpg",
-          "label": "Wheel detail",
-          "credit": "Illustrative category photograph; see source page for reuse terms",
-          "licenseUrl": "https://commons.wikimedia.org/wiki/Category:Accessories"
+          "label": "Tesla alloy wheel",
+          "credit": "Real illustrative photograph; attribution and reuse terms on source page",
+          "licenseUrl": "https://commons.wikimedia.org"
         }
       ]
     },
@@ -1911,34 +1911,34 @@ window.TESLA_DATA = {
       "category": "Charging",
       "tagline": "Independent enquiry listing",
       "detail": "Indicative catalogue entry only. This is not confirmation of Tesla-manufactured stock, seller ownership, compatibility, installation, or availability. Request a written quote and verify all specifications before purchase.",
-      "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Tesla%20Supercharger%20station.jpg",
-      "imageAlt": "Universal home charging cable — illustrative category photo",
+      "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Tesla-type-2-supercharger-outlet-1008.jpg",
+      "imageAlt": "Universal home charging cable — illustrative category photograph",
       "priceLabel": "Request quote",
       "supplierType": "Independent enquiry / service listing",
       "gallery": [
         {
-          "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Tesla%20Supercharger%20station.jpg",
-          "label": "Charging station",
-          "credit": "Illustrative category photograph; see source page for reuse terms",
-          "licenseUrl": "https://commons.wikimedia.org/wiki/Category:Charging"
+          "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Tesla-type-2-supercharger-outlet-1008.jpg",
+          "label": "Tesla charging connector",
+          "credit": "Real illustrative photograph; attribution and reuse terms on source page",
+          "licenseUrl": "https://commons.wikimedia.org"
         },
         {
-          "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Tesla%20Supercharger%20in%20use.jpg",
-          "label": "Vehicle charging",
-          "credit": "Illustrative category photograph; see source page for reuse terms",
-          "licenseUrl": "https://commons.wikimedia.org/wiki/Category:Charging"
+          "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Tesla%20Wall%20Connector.jpg",
+          "label": "Home wall connector",
+          "credit": "Real illustrative photograph; attribution and reuse terms on source page",
+          "licenseUrl": "https://commons.wikimedia.org"
         },
         {
-          "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Tesla%20charging%20connector.jpg",
-          "label": "Charging connector",
-          "credit": "Illustrative category photograph; see source page for reuse terms",
-          "licenseUrl": "https://commons.wikimedia.org/wiki/Category:Charging"
+          "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Tesla-type-2-supercharger-outlet-1004.jpg",
+          "label": "Charging plug detail",
+          "credit": "Real illustrative photograph; attribution and reuse terms on source page",
+          "licenseUrl": "https://commons.wikimedia.org"
         },
         {
-          "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Tesla%20Supercharger%20cable.jpg",
-          "label": "Charging cable",
-          "credit": "Illustrative category photograph; see source page for reuse terms",
-          "licenseUrl": "https://commons.wikimedia.org/wiki/Category:Charging"
+          "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Tesla%20Wall%20Connector%20charge%20point%20at%20Wagga%20Wagga%20Airport.jpg",
+          "label": "Installed wall connector",
+          "credit": "Real illustrative photograph; attribution and reuse terms on source page",
+          "licenseUrl": "https://commons.wikimedia.org"
         }
       ]
     },
@@ -1948,34 +1948,34 @@ window.TESLA_DATA = {
       "category": "Charging",
       "tagline": "Independent enquiry listing",
       "detail": "Indicative catalogue entry only. This is not confirmation of Tesla-manufactured stock, seller ownership, compatibility, installation, or availability. Request a written quote and verify all specifications before purchase.",
-      "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Tesla%20Supercharger%20station.jpg",
-      "imageAlt": "Wall connector installation assessment — illustrative category photo",
+      "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Tesla-type-2-supercharger-outlet-1008.jpg",
+      "imageAlt": "Wall connector installation assessment — illustrative category photograph",
       "priceLabel": "Request quote",
       "supplierType": "Independent enquiry / service listing",
       "gallery": [
         {
-          "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Tesla%20Supercharger%20station.jpg",
-          "label": "Charging station",
-          "credit": "Illustrative category photograph; see source page for reuse terms",
-          "licenseUrl": "https://commons.wikimedia.org/wiki/Category:Charging"
+          "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Tesla-type-2-supercharger-outlet-1008.jpg",
+          "label": "Tesla charging connector",
+          "credit": "Real illustrative photograph; attribution and reuse terms on source page",
+          "licenseUrl": "https://commons.wikimedia.org"
         },
         {
-          "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Tesla%20Supercharger%20in%20use.jpg",
-          "label": "Vehicle charging",
-          "credit": "Illustrative category photograph; see source page for reuse terms",
-          "licenseUrl": "https://commons.wikimedia.org/wiki/Category:Charging"
+          "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Tesla%20Wall%20Connector.jpg",
+          "label": "Home wall connector",
+          "credit": "Real illustrative photograph; attribution and reuse terms on source page",
+          "licenseUrl": "https://commons.wikimedia.org"
         },
         {
-          "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Tesla%20charging%20connector.jpg",
-          "label": "Charging connector",
-          "credit": "Illustrative category photograph; see source page for reuse terms",
-          "licenseUrl": "https://commons.wikimedia.org/wiki/Category:Charging"
+          "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Tesla-type-2-supercharger-outlet-1004.jpg",
+          "label": "Charging plug detail",
+          "credit": "Real illustrative photograph; attribution and reuse terms on source page",
+          "licenseUrl": "https://commons.wikimedia.org"
         },
         {
-          "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Tesla%20Supercharger%20cable.jpg",
-          "label": "Charging cable",
-          "credit": "Illustrative category photograph; see source page for reuse terms",
-          "licenseUrl": "https://commons.wikimedia.org/wiki/Category:Charging"
+          "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Tesla%20Wall%20Connector%20charge%20point%20at%20Wagga%20Wagga%20Airport.jpg",
+          "label": "Installed wall connector",
+          "credit": "Real illustrative photograph; attribution and reuse terms on source page",
+          "licenseUrl": "https://commons.wikimedia.org"
         }
       ]
     },
@@ -1985,34 +1985,34 @@ window.TESLA_DATA = {
       "category": "Charging",
       "tagline": "Independent enquiry listing",
       "detail": "Indicative catalogue entry only. This is not confirmation of Tesla-manufactured stock, seller ownership, compatibility, installation, or availability. Request a written quote and verify all specifications before purchase.",
-      "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Tesla%20Supercharger%20station.jpg",
-      "imageAlt": "Mobile connector travel kit — illustrative category photo",
+      "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Tesla-type-2-supercharger-outlet-1008.jpg",
+      "imageAlt": "Mobile connector travel kit — illustrative category photograph",
       "priceLabel": "Request quote",
       "supplierType": "Independent enquiry / service listing",
       "gallery": [
         {
-          "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Tesla%20Supercharger%20station.jpg",
-          "label": "Charging station",
-          "credit": "Illustrative category photograph; see source page for reuse terms",
-          "licenseUrl": "https://commons.wikimedia.org/wiki/Category:Charging"
+          "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Tesla-type-2-supercharger-outlet-1008.jpg",
+          "label": "Tesla charging connector",
+          "credit": "Real illustrative photograph; attribution and reuse terms on source page",
+          "licenseUrl": "https://commons.wikimedia.org"
         },
         {
-          "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Tesla%20Supercharger%20in%20use.jpg",
-          "label": "Vehicle charging",
-          "credit": "Illustrative category photograph; see source page for reuse terms",
-          "licenseUrl": "https://commons.wikimedia.org/wiki/Category:Charging"
+          "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Tesla%20Wall%20Connector.jpg",
+          "label": "Home wall connector",
+          "credit": "Real illustrative photograph; attribution and reuse terms on source page",
+          "licenseUrl": "https://commons.wikimedia.org"
         },
         {
-          "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Tesla%20charging%20connector.jpg",
-          "label": "Charging connector",
-          "credit": "Illustrative category photograph; see source page for reuse terms",
-          "licenseUrl": "https://commons.wikimedia.org/wiki/Category:Charging"
+          "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Tesla-type-2-supercharger-outlet-1004.jpg",
+          "label": "Charging plug detail",
+          "credit": "Real illustrative photograph; attribution and reuse terms on source page",
+          "licenseUrl": "https://commons.wikimedia.org"
         },
         {
-          "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Tesla%20Supercharger%20cable.jpg",
-          "label": "Charging cable",
-          "credit": "Illustrative category photograph; see source page for reuse terms",
-          "licenseUrl": "https://commons.wikimedia.org/wiki/Category:Charging"
+          "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Tesla%20Wall%20Connector%20charge%20point%20at%20Wagga%20Wagga%20Airport.jpg",
+          "label": "Installed wall connector",
+          "credit": "Real illustrative photograph; attribution and reuse terms on source page",
+          "licenseUrl": "https://commons.wikimedia.org"
         }
       ]
     },
@@ -2022,34 +2022,34 @@ window.TESLA_DATA = {
       "category": "Charging",
       "tagline": "Independent enquiry listing",
       "detail": "Indicative catalogue entry only. This is not confirmation of Tesla-manufactured stock, seller ownership, compatibility, installation, or availability. Request a written quote and verify all specifications before purchase.",
-      "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Tesla%20Supercharger%20station.jpg",
-      "imageAlt": "NEMA outlet adapter set — illustrative category photo",
+      "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Tesla-type-2-supercharger-outlet-1008.jpg",
+      "imageAlt": "NEMA outlet adapter set — illustrative category photograph",
       "priceLabel": "Request quote",
       "supplierType": "Independent enquiry / service listing",
       "gallery": [
         {
-          "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Tesla%20Supercharger%20station.jpg",
-          "label": "Charging station",
-          "credit": "Illustrative category photograph; see source page for reuse terms",
-          "licenseUrl": "https://commons.wikimedia.org/wiki/Category:Charging"
+          "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Tesla-type-2-supercharger-outlet-1008.jpg",
+          "label": "Tesla charging connector",
+          "credit": "Real illustrative photograph; attribution and reuse terms on source page",
+          "licenseUrl": "https://commons.wikimedia.org"
         },
         {
-          "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Tesla%20Supercharger%20in%20use.jpg",
-          "label": "Vehicle charging",
-          "credit": "Illustrative category photograph; see source page for reuse terms",
-          "licenseUrl": "https://commons.wikimedia.org/wiki/Category:Charging"
+          "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Tesla%20Wall%20Connector.jpg",
+          "label": "Home wall connector",
+          "credit": "Real illustrative photograph; attribution and reuse terms on source page",
+          "licenseUrl": "https://commons.wikimedia.org"
         },
         {
-          "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Tesla%20charging%20connector.jpg",
-          "label": "Charging connector",
-          "credit": "Illustrative category photograph; see source page for reuse terms",
-          "licenseUrl": "https://commons.wikimedia.org/wiki/Category:Charging"
+          "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Tesla-type-2-supercharger-outlet-1004.jpg",
+          "label": "Charging plug detail",
+          "credit": "Real illustrative photograph; attribution and reuse terms on source page",
+          "licenseUrl": "https://commons.wikimedia.org"
         },
         {
-          "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Tesla%20Supercharger%20cable.jpg",
-          "label": "Charging cable",
-          "credit": "Illustrative category photograph; see source page for reuse terms",
-          "licenseUrl": "https://commons.wikimedia.org/wiki/Category:Charging"
+          "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Tesla%20Wall%20Connector%20charge%20point%20at%20Wagga%20Wagga%20Airport.jpg",
+          "label": "Installed wall connector",
+          "credit": "Real illustrative photograph; attribution and reuse terms on source page",
+          "licenseUrl": "https://commons.wikimedia.org"
         }
       ]
     },
@@ -2059,34 +2059,34 @@ window.TESLA_DATA = {
       "category": "Charging",
       "tagline": "Independent enquiry listing",
       "detail": "Indicative catalogue entry only. This is not confirmation of Tesla-manufactured stock, seller ownership, compatibility, installation, or availability. Request a written quote and verify all specifications before purchase.",
-      "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Tesla%20Supercharger%20station.jpg",
-      "imageAlt": "J1772 charging adapter — illustrative category photo",
+      "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Tesla-type-2-supercharger-outlet-1008.jpg",
+      "imageAlt": "J1772 charging adapter — illustrative category photograph",
       "priceLabel": "Request quote",
       "supplierType": "Independent enquiry / service listing",
       "gallery": [
         {
-          "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Tesla%20Supercharger%20station.jpg",
-          "label": "Charging station",
-          "credit": "Illustrative category photograph; see source page for reuse terms",
-          "licenseUrl": "https://commons.wikimedia.org/wiki/Category:Charging"
+          "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Tesla-type-2-supercharger-outlet-1008.jpg",
+          "label": "Tesla charging connector",
+          "credit": "Real illustrative photograph; attribution and reuse terms on source page",
+          "licenseUrl": "https://commons.wikimedia.org"
         },
         {
-          "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Tesla%20Supercharger%20in%20use.jpg",
-          "label": "Vehicle charging",
-          "credit": "Illustrative category photograph; see source page for reuse terms",
-          "licenseUrl": "https://commons.wikimedia.org/wiki/Category:Charging"
+          "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Tesla%20Wall%20Connector.jpg",
+          "label": "Home wall connector",
+          "credit": "Real illustrative photograph; attribution and reuse terms on source page",
+          "licenseUrl": "https://commons.wikimedia.org"
         },
         {
-          "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Tesla%20charging%20connector.jpg",
-          "label": "Charging connector",
-          "credit": "Illustrative category photograph; see source page for reuse terms",
-          "licenseUrl": "https://commons.wikimedia.org/wiki/Category:Charging"
+          "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Tesla-type-2-supercharger-outlet-1004.jpg",
+          "label": "Charging plug detail",
+          "credit": "Real illustrative photograph; attribution and reuse terms on source page",
+          "licenseUrl": "https://commons.wikimedia.org"
         },
         {
-          "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Tesla%20Supercharger%20cable.jpg",
-          "label": "Charging cable",
-          "credit": "Illustrative category photograph; see source page for reuse terms",
-          "licenseUrl": "https://commons.wikimedia.org/wiki/Category:Charging"
+          "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Tesla%20Wall%20Connector%20charge%20point%20at%20Wagga%20Wagga%20Airport.jpg",
+          "label": "Installed wall connector",
+          "credit": "Real illustrative photograph; attribution and reuse terms on source page",
+          "licenseUrl": "https://commons.wikimedia.org"
         }
       ]
     },
@@ -2096,34 +2096,34 @@ window.TESLA_DATA = {
       "category": "Charging",
       "tagline": "Independent enquiry listing",
       "detail": "Indicative catalogue entry only. This is not confirmation of Tesla-manufactured stock, seller ownership, compatibility, installation, or availability. Request a written quote and verify all specifications before purchase.",
-      "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Tesla%20Supercharger%20station.jpg",
-      "imageAlt": "CCS charging adapter compatibility check — illustrative category photo",
+      "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Tesla-type-2-supercharger-outlet-1008.jpg",
+      "imageAlt": "CCS charging adapter compatibility check — illustrative category photograph",
       "priceLabel": "Request quote",
       "supplierType": "Independent enquiry / service listing",
       "gallery": [
         {
-          "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Tesla%20Supercharger%20station.jpg",
-          "label": "Charging station",
-          "credit": "Illustrative category photograph; see source page for reuse terms",
-          "licenseUrl": "https://commons.wikimedia.org/wiki/Category:Charging"
+          "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Tesla-type-2-supercharger-outlet-1008.jpg",
+          "label": "Tesla charging connector",
+          "credit": "Real illustrative photograph; attribution and reuse terms on source page",
+          "licenseUrl": "https://commons.wikimedia.org"
         },
         {
-          "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Tesla%20Supercharger%20in%20use.jpg",
-          "label": "Vehicle charging",
-          "credit": "Illustrative category photograph; see source page for reuse terms",
-          "licenseUrl": "https://commons.wikimedia.org/wiki/Category:Charging"
+          "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Tesla%20Wall%20Connector.jpg",
+          "label": "Home wall connector",
+          "credit": "Real illustrative photograph; attribution and reuse terms on source page",
+          "licenseUrl": "https://commons.wikimedia.org"
         },
         {
-          "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Tesla%20charging%20connector.jpg",
-          "label": "Charging connector",
-          "credit": "Illustrative category photograph; see source page for reuse terms",
-          "licenseUrl": "https://commons.wikimedia.org/wiki/Category:Charging"
+          "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Tesla-type-2-supercharger-outlet-1004.jpg",
+          "label": "Charging plug detail",
+          "credit": "Real illustrative photograph; attribution and reuse terms on source page",
+          "licenseUrl": "https://commons.wikimedia.org"
         },
         {
-          "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Tesla%20Supercharger%20cable.jpg",
-          "label": "Charging cable",
-          "credit": "Illustrative category photograph; see source page for reuse terms",
-          "licenseUrl": "https://commons.wikimedia.org/wiki/Category:Charging"
+          "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Tesla%20Wall%20Connector%20charge%20point%20at%20Wagga%20Wagga%20Airport.jpg",
+          "label": "Installed wall connector",
+          "credit": "Real illustrative photograph; attribution and reuse terms on source page",
+          "licenseUrl": "https://commons.wikimedia.org"
         }
       ]
     },
@@ -2133,34 +2133,34 @@ window.TESLA_DATA = {
       "category": "Charging",
       "tagline": "Independent enquiry listing",
       "detail": "Indicative catalogue entry only. This is not confirmation of Tesla-manufactured stock, seller ownership, compatibility, installation, or availability. Request a written quote and verify all specifications before purchase.",
-      "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Tesla%20Supercharger%20station.jpg",
-      "imageAlt": "Charging cable storage bag — illustrative category photo",
+      "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Tesla-type-2-supercharger-outlet-1008.jpg",
+      "imageAlt": "Charging cable storage bag — illustrative category photograph",
       "priceLabel": "Request quote",
       "supplierType": "Independent enquiry / service listing",
       "gallery": [
         {
-          "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Tesla%20Supercharger%20station.jpg",
-          "label": "Charging station",
-          "credit": "Illustrative category photograph; see source page for reuse terms",
-          "licenseUrl": "https://commons.wikimedia.org/wiki/Category:Charging"
+          "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Tesla-type-2-supercharger-outlet-1008.jpg",
+          "label": "Tesla charging connector",
+          "credit": "Real illustrative photograph; attribution and reuse terms on source page",
+          "licenseUrl": "https://commons.wikimedia.org"
         },
         {
-          "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Tesla%20Supercharger%20in%20use.jpg",
-          "label": "Vehicle charging",
-          "credit": "Illustrative category photograph; see source page for reuse terms",
-          "licenseUrl": "https://commons.wikimedia.org/wiki/Category:Charging"
+          "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Tesla%20Wall%20Connector.jpg",
+          "label": "Home wall connector",
+          "credit": "Real illustrative photograph; attribution and reuse terms on source page",
+          "licenseUrl": "https://commons.wikimedia.org"
         },
         {
-          "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Tesla%20charging%20connector.jpg",
-          "label": "Charging connector",
-          "credit": "Illustrative category photograph; see source page for reuse terms",
-          "licenseUrl": "https://commons.wikimedia.org/wiki/Category:Charging"
+          "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Tesla-type-2-supercharger-outlet-1004.jpg",
+          "label": "Charging plug detail",
+          "credit": "Real illustrative photograph; attribution and reuse terms on source page",
+          "licenseUrl": "https://commons.wikimedia.org"
         },
         {
-          "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Tesla%20Supercharger%20cable.jpg",
-          "label": "Charging cable",
-          "credit": "Illustrative category photograph; see source page for reuse terms",
-          "licenseUrl": "https://commons.wikimedia.org/wiki/Category:Charging"
+          "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Tesla%20Wall%20Connector%20charge%20point%20at%20Wagga%20Wagga%20Airport.jpg",
+          "label": "Installed wall connector",
+          "credit": "Real illustrative photograph; attribution and reuse terms on source page",
+          "licenseUrl": "https://commons.wikimedia.org"
         }
       ]
     },
@@ -2170,34 +2170,34 @@ window.TESLA_DATA = {
       "category": "Charging",
       "tagline": "Independent enquiry listing",
       "detail": "Indicative catalogue entry only. This is not confirmation of Tesla-manufactured stock, seller ownership, compatibility, installation, or availability. Request a written quote and verify all specifications before purchase.",
-      "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Tesla%20Supercharger%20station.jpg",
-      "imageAlt": "Charging cable wall holster — illustrative category photo",
+      "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Tesla-type-2-supercharger-outlet-1008.jpg",
+      "imageAlt": "Charging cable wall holster — illustrative category photograph",
       "priceLabel": "Request quote",
       "supplierType": "Independent enquiry / service listing",
       "gallery": [
         {
-          "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Tesla%20Supercharger%20station.jpg",
-          "label": "Charging station",
-          "credit": "Illustrative category photograph; see source page for reuse terms",
-          "licenseUrl": "https://commons.wikimedia.org/wiki/Category:Charging"
+          "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Tesla-type-2-supercharger-outlet-1008.jpg",
+          "label": "Tesla charging connector",
+          "credit": "Real illustrative photograph; attribution and reuse terms on source page",
+          "licenseUrl": "https://commons.wikimedia.org"
         },
         {
-          "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Tesla%20Supercharger%20in%20use.jpg",
-          "label": "Vehicle charging",
-          "credit": "Illustrative category photograph; see source page for reuse terms",
-          "licenseUrl": "https://commons.wikimedia.org/wiki/Category:Charging"
+          "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Tesla%20Wall%20Connector.jpg",
+          "label": "Home wall connector",
+          "credit": "Real illustrative photograph; attribution and reuse terms on source page",
+          "licenseUrl": "https://commons.wikimedia.org"
         },
         {
-          "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Tesla%20charging%20connector.jpg",
-          "label": "Charging connector",
-          "credit": "Illustrative category photograph; see source page for reuse terms",
-          "licenseUrl": "https://commons.wikimedia.org/wiki/Category:Charging"
+          "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Tesla-type-2-supercharger-outlet-1004.jpg",
+          "label": "Charging plug detail",
+          "credit": "Real illustrative photograph; attribution and reuse terms on source page",
+          "licenseUrl": "https://commons.wikimedia.org"
         },
         {
-          "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Tesla%20Supercharger%20cable.jpg",
-          "label": "Charging cable",
-          "credit": "Illustrative category photograph; see source page for reuse terms",
-          "licenseUrl": "https://commons.wikimedia.org/wiki/Category:Charging"
+          "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Tesla%20Wall%20Connector%20charge%20point%20at%20Wagga%20Wagga%20Airport.jpg",
+          "label": "Installed wall connector",
+          "credit": "Real illustrative photograph; attribution and reuse terms on source page",
+          "licenseUrl": "https://commons.wikimedia.org"
         }
       ]
     },
@@ -2207,34 +2207,34 @@ window.TESLA_DATA = {
       "category": "Charging",
       "tagline": "Independent enquiry listing",
       "detail": "Indicative catalogue entry only. This is not confirmation of Tesla-manufactured stock, seller ownership, compatibility, installation, or availability. Request a written quote and verify all specifications before purchase.",
-      "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Tesla%20Supercharger%20station.jpg",
-      "imageAlt": "Weatherproof charging cable cover — illustrative category photo",
+      "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Tesla-type-2-supercharger-outlet-1008.jpg",
+      "imageAlt": "Weatherproof charging cable cover — illustrative category photograph",
       "priceLabel": "Request quote",
       "supplierType": "Independent enquiry / service listing",
       "gallery": [
         {
-          "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Tesla%20Supercharger%20station.jpg",
-          "label": "Charging station",
-          "credit": "Illustrative category photograph; see source page for reuse terms",
-          "licenseUrl": "https://commons.wikimedia.org/wiki/Category:Charging"
+          "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Tesla-type-2-supercharger-outlet-1008.jpg",
+          "label": "Tesla charging connector",
+          "credit": "Real illustrative photograph; attribution and reuse terms on source page",
+          "licenseUrl": "https://commons.wikimedia.org"
         },
         {
-          "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Tesla%20Supercharger%20in%20use.jpg",
-          "label": "Vehicle charging",
-          "credit": "Illustrative category photograph; see source page for reuse terms",
-          "licenseUrl": "https://commons.wikimedia.org/wiki/Category:Charging"
+          "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Tesla%20Wall%20Connector.jpg",
+          "label": "Home wall connector",
+          "credit": "Real illustrative photograph; attribution and reuse terms on source page",
+          "licenseUrl": "https://commons.wikimedia.org"
         },
         {
-          "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Tesla%20charging%20connector.jpg",
-          "label": "Charging connector",
-          "credit": "Illustrative category photograph; see source page for reuse terms",
-          "licenseUrl": "https://commons.wikimedia.org/wiki/Category:Charging"
+          "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Tesla-type-2-supercharger-outlet-1004.jpg",
+          "label": "Charging plug detail",
+          "credit": "Real illustrative photograph; attribution and reuse terms on source page",
+          "licenseUrl": "https://commons.wikimedia.org"
         },
         {
-          "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Tesla%20Supercharger%20cable.jpg",
-          "label": "Charging cable",
-          "credit": "Illustrative category photograph; see source page for reuse terms",
-          "licenseUrl": "https://commons.wikimedia.org/wiki/Category:Charging"
+          "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Tesla%20Wall%20Connector%20charge%20point%20at%20Wagga%20Wagga%20Airport.jpg",
+          "label": "Installed wall connector",
+          "credit": "Real illustrative photograph; attribution and reuse terms on source page",
+          "licenseUrl": "https://commons.wikimedia.org"
         }
       ]
     },
@@ -2244,34 +2244,34 @@ window.TESLA_DATA = {
       "category": "Charging",
       "tagline": "Independent enquiry listing",
       "detail": "Indicative catalogue entry only. This is not confirmation of Tesla-manufactured stock, seller ownership, compatibility, installation, or availability. Request a written quote and verify all specifications before purchase.",
-      "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Tesla%20Supercharger%20station.jpg",
-      "imageAlt": "Outdoor charging pedestal — illustrative category photo",
+      "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Tesla-type-2-supercharger-outlet-1008.jpg",
+      "imageAlt": "Outdoor charging pedestal — illustrative category photograph",
       "priceLabel": "Request quote",
       "supplierType": "Independent enquiry / service listing",
       "gallery": [
         {
-          "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Tesla%20Supercharger%20station.jpg",
-          "label": "Charging station",
-          "credit": "Illustrative category photograph; see source page for reuse terms",
-          "licenseUrl": "https://commons.wikimedia.org/wiki/Category:Charging"
+          "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Tesla-type-2-supercharger-outlet-1008.jpg",
+          "label": "Tesla charging connector",
+          "credit": "Real illustrative photograph; attribution and reuse terms on source page",
+          "licenseUrl": "https://commons.wikimedia.org"
         },
         {
-          "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Tesla%20Supercharger%20in%20use.jpg",
-          "label": "Vehicle charging",
-          "credit": "Illustrative category photograph; see source page for reuse terms",
-          "licenseUrl": "https://commons.wikimedia.org/wiki/Category:Charging"
+          "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Tesla%20Wall%20Connector.jpg",
+          "label": "Home wall connector",
+          "credit": "Real illustrative photograph; attribution and reuse terms on source page",
+          "licenseUrl": "https://commons.wikimedia.org"
         },
         {
-          "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Tesla%20charging%20connector.jpg",
-          "label": "Charging connector",
-          "credit": "Illustrative category photograph; see source page for reuse terms",
-          "licenseUrl": "https://commons.wikimedia.org/wiki/Category:Charging"
+          "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Tesla-type-2-supercharger-outlet-1004.jpg",
+          "label": "Charging plug detail",
+          "credit": "Real illustrative photograph; attribution and reuse terms on source page",
+          "licenseUrl": "https://commons.wikimedia.org"
         },
         {
-          "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Tesla%20Supercharger%20cable.jpg",
-          "label": "Charging cable",
-          "credit": "Illustrative category photograph; see source page for reuse terms",
-          "licenseUrl": "https://commons.wikimedia.org/wiki/Category:Charging"
+          "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Tesla%20Wall%20Connector%20charge%20point%20at%20Wagga%20Wagga%20Airport.jpg",
+          "label": "Installed wall connector",
+          "credit": "Real illustrative photograph; attribution and reuse terms on source page",
+          "licenseUrl": "https://commons.wikimedia.org"
         }
       ]
     },
@@ -2281,34 +2281,34 @@ window.TESLA_DATA = {
       "category": "Charging",
       "tagline": "Independent enquiry listing",
       "detail": "Indicative catalogue entry only. This is not confirmation of Tesla-manufactured stock, seller ownership, compatibility, installation, or availability. Request a written quote and verify all specifications before purchase.",
-      "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Tesla%20Supercharger%20station.jpg",
-      "imageAlt": "Single-port home charging station — illustrative category photo",
+      "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Tesla-type-2-supercharger-outlet-1008.jpg",
+      "imageAlt": "Single-port home charging station — illustrative category photograph",
       "priceLabel": "Request quote",
       "supplierType": "Independent enquiry / service listing",
       "gallery": [
         {
-          "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Tesla%20Supercharger%20station.jpg",
-          "label": "Charging station",
-          "credit": "Illustrative category photograph; see source page for reuse terms",
-          "licenseUrl": "https://commons.wikimedia.org/wiki/Category:Charging"
+          "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Tesla-type-2-supercharger-outlet-1008.jpg",
+          "label": "Tesla charging connector",
+          "credit": "Real illustrative photograph; attribution and reuse terms on source page",
+          "licenseUrl": "https://commons.wikimedia.org"
         },
         {
-          "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Tesla%20Supercharger%20in%20use.jpg",
-          "label": "Vehicle charging",
-          "credit": "Illustrative category photograph; see source page for reuse terms",
-          "licenseUrl": "https://commons.wikimedia.org/wiki/Category:Charging"
+          "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Tesla%20Wall%20Connector.jpg",
+          "label": "Home wall connector",
+          "credit": "Real illustrative photograph; attribution and reuse terms on source page",
+          "licenseUrl": "https://commons.wikimedia.org"
         },
         {
-          "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Tesla%20charging%20connector.jpg",
-          "label": "Charging connector",
-          "credit": "Illustrative category photograph; see source page for reuse terms",
-          "licenseUrl": "https://commons.wikimedia.org/wiki/Category:Charging"
+          "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Tesla-type-2-supercharger-outlet-1004.jpg",
+          "label": "Charging plug detail",
+          "credit": "Real illustrative photograph; attribution and reuse terms on source page",
+          "licenseUrl": "https://commons.wikimedia.org"
         },
         {
-          "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Tesla%20Supercharger%20cable.jpg",
-          "label": "Charging cable",
-          "credit": "Illustrative category photograph; see source page for reuse terms",
-          "licenseUrl": "https://commons.wikimedia.org/wiki/Category:Charging"
+          "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Tesla%20Wall%20Connector%20charge%20point%20at%20Wagga%20Wagga%20Airport.jpg",
+          "label": "Installed wall connector",
+          "credit": "Real illustrative photograph; attribution and reuse terms on source page",
+          "licenseUrl": "https://commons.wikimedia.org"
         }
       ]
     },
@@ -2318,34 +2318,34 @@ window.TESLA_DATA = {
       "category": "Charging",
       "tagline": "Independent enquiry listing",
       "detail": "Indicative catalogue entry only. This is not confirmation of Tesla-manufactured stock, seller ownership, compatibility, installation, or availability. Request a written quote and verify all specifications before purchase.",
-      "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Tesla%20Supercharger%20station.jpg",
-      "imageAlt": "Dual-port charging station assessment — illustrative category photo",
+      "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Tesla-type-2-supercharger-outlet-1008.jpg",
+      "imageAlt": "Dual-port charging station assessment — illustrative category photograph",
       "priceLabel": "Request quote",
       "supplierType": "Independent enquiry / service listing",
       "gallery": [
         {
-          "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Tesla%20Supercharger%20station.jpg",
-          "label": "Charging station",
-          "credit": "Illustrative category photograph; see source page for reuse terms",
-          "licenseUrl": "https://commons.wikimedia.org/wiki/Category:Charging"
+          "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Tesla-type-2-supercharger-outlet-1008.jpg",
+          "label": "Tesla charging connector",
+          "credit": "Real illustrative photograph; attribution and reuse terms on source page",
+          "licenseUrl": "https://commons.wikimedia.org"
         },
         {
-          "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Tesla%20Supercharger%20in%20use.jpg",
-          "label": "Vehicle charging",
-          "credit": "Illustrative category photograph; see source page for reuse terms",
-          "licenseUrl": "https://commons.wikimedia.org/wiki/Category:Charging"
+          "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Tesla%20Wall%20Connector.jpg",
+          "label": "Home wall connector",
+          "credit": "Real illustrative photograph; attribution and reuse terms on source page",
+          "licenseUrl": "https://commons.wikimedia.org"
         },
         {
-          "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Tesla%20charging%20connector.jpg",
-          "label": "Charging connector",
-          "credit": "Illustrative category photograph; see source page for reuse terms",
-          "licenseUrl": "https://commons.wikimedia.org/wiki/Category:Charging"
+          "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Tesla-type-2-supercharger-outlet-1004.jpg",
+          "label": "Charging plug detail",
+          "credit": "Real illustrative photograph; attribution and reuse terms on source page",
+          "licenseUrl": "https://commons.wikimedia.org"
         },
         {
-          "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Tesla%20Supercharger%20cable.jpg",
-          "label": "Charging cable",
-          "credit": "Illustrative category photograph; see source page for reuse terms",
-          "licenseUrl": "https://commons.wikimedia.org/wiki/Category:Charging"
+          "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Tesla%20Wall%20Connector%20charge%20point%20at%20Wagga%20Wagga%20Airport.jpg",
+          "label": "Installed wall connector",
+          "credit": "Real illustrative photograph; attribution and reuse terms on source page",
+          "licenseUrl": "https://commons.wikimedia.org"
         }
       ]
     },
@@ -2355,34 +2355,34 @@ window.TESLA_DATA = {
       "category": "Charging",
       "tagline": "Independent enquiry listing",
       "detail": "Indicative catalogue entry only. This is not confirmation of Tesla-manufactured stock, seller ownership, compatibility, installation, or availability. Request a written quote and verify all specifications before purchase.",
-      "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Tesla%20Supercharger%20station.jpg",
-      "imageAlt": "Garage cable management rail — illustrative category photo",
+      "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Tesla-type-2-supercharger-outlet-1008.jpg",
+      "imageAlt": "Garage cable management rail — illustrative category photograph",
       "priceLabel": "Request quote",
       "supplierType": "Independent enquiry / service listing",
       "gallery": [
         {
-          "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Tesla%20Supercharger%20station.jpg",
-          "label": "Charging station",
-          "credit": "Illustrative category photograph; see source page for reuse terms",
-          "licenseUrl": "https://commons.wikimedia.org/wiki/Category:Charging"
+          "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Tesla-type-2-supercharger-outlet-1008.jpg",
+          "label": "Tesla charging connector",
+          "credit": "Real illustrative photograph; attribution and reuse terms on source page",
+          "licenseUrl": "https://commons.wikimedia.org"
         },
         {
-          "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Tesla%20Supercharger%20in%20use.jpg",
-          "label": "Vehicle charging",
-          "credit": "Illustrative category photograph; see source page for reuse terms",
-          "licenseUrl": "https://commons.wikimedia.org/wiki/Category:Charging"
+          "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Tesla%20Wall%20Connector.jpg",
+          "label": "Home wall connector",
+          "credit": "Real illustrative photograph; attribution and reuse terms on source page",
+          "licenseUrl": "https://commons.wikimedia.org"
         },
         {
-          "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Tesla%20charging%20connector.jpg",
-          "label": "Charging connector",
-          "credit": "Illustrative category photograph; see source page for reuse terms",
-          "licenseUrl": "https://commons.wikimedia.org/wiki/Category:Charging"
+          "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Tesla-type-2-supercharger-outlet-1004.jpg",
+          "label": "Charging plug detail",
+          "credit": "Real illustrative photograph; attribution and reuse terms on source page",
+          "licenseUrl": "https://commons.wikimedia.org"
         },
         {
-          "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Tesla%20Supercharger%20cable.jpg",
-          "label": "Charging cable",
-          "credit": "Illustrative category photograph; see source page for reuse terms",
-          "licenseUrl": "https://commons.wikimedia.org/wiki/Category:Charging"
+          "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Tesla%20Wall%20Connector%20charge%20point%20at%20Wagga%20Wagga%20Airport.jpg",
+          "label": "Installed wall connector",
+          "credit": "Real illustrative photograph; attribution and reuse terms on source page",
+          "licenseUrl": "https://commons.wikimedia.org"
         }
       ]
     },
@@ -2392,34 +2392,34 @@ window.TESLA_DATA = {
       "category": "Charging",
       "tagline": "Independent enquiry listing",
       "detail": "Indicative catalogue entry only. This is not confirmation of Tesla-manufactured stock, seller ownership, compatibility, installation, or availability. Request a written quote and verify all specifications before purchase.",
-      "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Tesla%20Supercharger%20station.jpg",
-      "imageAlt": "Charging station bollard — illustrative category photo",
+      "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Tesla-type-2-supercharger-outlet-1008.jpg",
+      "imageAlt": "Charging station bollard — illustrative category photograph",
       "priceLabel": "Request quote",
       "supplierType": "Independent enquiry / service listing",
       "gallery": [
         {
-          "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Tesla%20Supercharger%20station.jpg",
-          "label": "Charging station",
-          "credit": "Illustrative category photograph; see source page for reuse terms",
-          "licenseUrl": "https://commons.wikimedia.org/wiki/Category:Charging"
+          "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Tesla-type-2-supercharger-outlet-1008.jpg",
+          "label": "Tesla charging connector",
+          "credit": "Real illustrative photograph; attribution and reuse terms on source page",
+          "licenseUrl": "https://commons.wikimedia.org"
         },
         {
-          "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Tesla%20Supercharger%20in%20use.jpg",
-          "label": "Vehicle charging",
-          "credit": "Illustrative category photograph; see source page for reuse terms",
-          "licenseUrl": "https://commons.wikimedia.org/wiki/Category:Charging"
+          "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Tesla%20Wall%20Connector.jpg",
+          "label": "Home wall connector",
+          "credit": "Real illustrative photograph; attribution and reuse terms on source page",
+          "licenseUrl": "https://commons.wikimedia.org"
         },
         {
-          "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Tesla%20charging%20connector.jpg",
-          "label": "Charging connector",
-          "credit": "Illustrative category photograph; see source page for reuse terms",
-          "licenseUrl": "https://commons.wikimedia.org/wiki/Category:Charging"
+          "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Tesla-type-2-supercharger-outlet-1004.jpg",
+          "label": "Charging plug detail",
+          "credit": "Real illustrative photograph; attribution and reuse terms on source page",
+          "licenseUrl": "https://commons.wikimedia.org"
         },
         {
-          "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Tesla%20Supercharger%20cable.jpg",
-          "label": "Charging cable",
-          "credit": "Illustrative category photograph; see source page for reuse terms",
-          "licenseUrl": "https://commons.wikimedia.org/wiki/Category:Charging"
+          "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Tesla%20Wall%20Connector%20charge%20point%20at%20Wagga%20Wagga%20Airport.jpg",
+          "label": "Installed wall connector",
+          "credit": "Real illustrative photograph; attribution and reuse terms on source page",
+          "licenseUrl": "https://commons.wikimedia.org"
         }
       ]
     },
@@ -2429,34 +2429,34 @@ window.TESLA_DATA = {
       "category": "Charging",
       "tagline": "Independent enquiry listing",
       "detail": "Indicative catalogue entry only. This is not confirmation of Tesla-manufactured stock, seller ownership, compatibility, installation, or availability. Request a written quote and verify all specifications before purchase.",
-      "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Tesla%20Supercharger%20station.jpg",
-      "imageAlt": "Charging station protective cover — illustrative category photo",
+      "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Tesla-type-2-supercharger-outlet-1008.jpg",
+      "imageAlt": "Charging station protective cover — illustrative category photograph",
       "priceLabel": "Request quote",
       "supplierType": "Independent enquiry / service listing",
       "gallery": [
         {
-          "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Tesla%20Supercharger%20station.jpg",
-          "label": "Charging station",
-          "credit": "Illustrative category photograph; see source page for reuse terms",
-          "licenseUrl": "https://commons.wikimedia.org/wiki/Category:Charging"
+          "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Tesla-type-2-supercharger-outlet-1008.jpg",
+          "label": "Tesla charging connector",
+          "credit": "Real illustrative photograph; attribution and reuse terms on source page",
+          "licenseUrl": "https://commons.wikimedia.org"
         },
         {
-          "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Tesla%20Supercharger%20in%20use.jpg",
-          "label": "Vehicle charging",
-          "credit": "Illustrative category photograph; see source page for reuse terms",
-          "licenseUrl": "https://commons.wikimedia.org/wiki/Category:Charging"
+          "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Tesla%20Wall%20Connector.jpg",
+          "label": "Home wall connector",
+          "credit": "Real illustrative photograph; attribution and reuse terms on source page",
+          "licenseUrl": "https://commons.wikimedia.org"
         },
         {
-          "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Tesla%20charging%20connector.jpg",
-          "label": "Charging connector",
-          "credit": "Illustrative category photograph; see source page for reuse terms",
-          "licenseUrl": "https://commons.wikimedia.org/wiki/Category:Charging"
+          "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Tesla-type-2-supercharger-outlet-1004.jpg",
+          "label": "Charging plug detail",
+          "credit": "Real illustrative photograph; attribution and reuse terms on source page",
+          "licenseUrl": "https://commons.wikimedia.org"
         },
         {
-          "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Tesla%20Supercharger%20cable.jpg",
-          "label": "Charging cable",
-          "credit": "Illustrative category photograph; see source page for reuse terms",
-          "licenseUrl": "https://commons.wikimedia.org/wiki/Category:Charging"
+          "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Tesla%20Wall%20Connector%20charge%20point%20at%20Wagga%20Wagga%20Airport.jpg",
+          "label": "Installed wall connector",
+          "credit": "Real illustrative photograph; attribution and reuse terms on source page",
+          "licenseUrl": "https://commons.wikimedia.org"
         }
       ]
     },
@@ -2466,34 +2466,34 @@ window.TESLA_DATA = {
       "category": "Charging",
       "tagline": "Independent enquiry listing",
       "detail": "Indicative catalogue entry only. This is not confirmation of Tesla-manufactured stock, seller ownership, compatibility, installation, or availability. Request a written quote and verify all specifications before purchase.",
-      "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Tesla%20Supercharger%20station.jpg",
-      "imageAlt": "Portable EV charging case — illustrative category photo",
+      "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Tesla-type-2-supercharger-outlet-1008.jpg",
+      "imageAlt": "Portable EV charging case — illustrative category photograph",
       "priceLabel": "Request quote",
       "supplierType": "Independent enquiry / service listing",
       "gallery": [
         {
-          "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Tesla%20Supercharger%20station.jpg",
-          "label": "Charging station",
-          "credit": "Illustrative category photograph; see source page for reuse terms",
-          "licenseUrl": "https://commons.wikimedia.org/wiki/Category:Charging"
+          "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Tesla-type-2-supercharger-outlet-1008.jpg",
+          "label": "Tesla charging connector",
+          "credit": "Real illustrative photograph; attribution and reuse terms on source page",
+          "licenseUrl": "https://commons.wikimedia.org"
         },
         {
-          "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Tesla%20Supercharger%20in%20use.jpg",
-          "label": "Vehicle charging",
-          "credit": "Illustrative category photograph; see source page for reuse terms",
-          "licenseUrl": "https://commons.wikimedia.org/wiki/Category:Charging"
+          "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Tesla%20Wall%20Connector.jpg",
+          "label": "Home wall connector",
+          "credit": "Real illustrative photograph; attribution and reuse terms on source page",
+          "licenseUrl": "https://commons.wikimedia.org"
         },
         {
-          "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Tesla%20charging%20connector.jpg",
-          "label": "Charging connector",
-          "credit": "Illustrative category photograph; see source page for reuse terms",
-          "licenseUrl": "https://commons.wikimedia.org/wiki/Category:Charging"
+          "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Tesla-type-2-supercharger-outlet-1004.jpg",
+          "label": "Charging plug detail",
+          "credit": "Real illustrative photograph; attribution and reuse terms on source page",
+          "licenseUrl": "https://commons.wikimedia.org"
         },
         {
-          "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Tesla%20Supercharger%20cable.jpg",
-          "label": "Charging cable",
-          "credit": "Illustrative category photograph; see source page for reuse terms",
-          "licenseUrl": "https://commons.wikimedia.org/wiki/Category:Charging"
+          "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Tesla%20Wall%20Connector%20charge%20point%20at%20Wagga%20Wagga%20Airport.jpg",
+          "label": "Installed wall connector",
+          "credit": "Real illustrative photograph; attribution and reuse terms on source page",
+          "licenseUrl": "https://commons.wikimedia.org"
         }
       ]
     },
@@ -2503,34 +2503,34 @@ window.TESLA_DATA = {
       "category": "Charging",
       "tagline": "Independent enquiry listing",
       "detail": "Indicative catalogue entry only. This is not confirmation of Tesla-manufactured stock, seller ownership, compatibility, installation, or availability. Request a written quote and verify all specifications before purchase.",
-      "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Tesla%20Supercharger%20station.jpg",
-      "imageAlt": "EV charging extension cable assessment — illustrative category photo",
+      "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Tesla-type-2-supercharger-outlet-1008.jpg",
+      "imageAlt": "EV charging extension cable assessment — illustrative category photograph",
       "priceLabel": "Request quote",
       "supplierType": "Independent enquiry / service listing",
       "gallery": [
         {
-          "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Tesla%20Supercharger%20station.jpg",
-          "label": "Charging station",
-          "credit": "Illustrative category photograph; see source page for reuse terms",
-          "licenseUrl": "https://commons.wikimedia.org/wiki/Category:Charging"
+          "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Tesla-type-2-supercharger-outlet-1008.jpg",
+          "label": "Tesla charging connector",
+          "credit": "Real illustrative photograph; attribution and reuse terms on source page",
+          "licenseUrl": "https://commons.wikimedia.org"
         },
         {
-          "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Tesla%20Supercharger%20in%20use.jpg",
-          "label": "Vehicle charging",
-          "credit": "Illustrative category photograph; see source page for reuse terms",
-          "licenseUrl": "https://commons.wikimedia.org/wiki/Category:Charging"
+          "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Tesla%20Wall%20Connector.jpg",
+          "label": "Home wall connector",
+          "credit": "Real illustrative photograph; attribution and reuse terms on source page",
+          "licenseUrl": "https://commons.wikimedia.org"
         },
         {
-          "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Tesla%20charging%20connector.jpg",
-          "label": "Charging connector",
-          "credit": "Illustrative category photograph; see source page for reuse terms",
-          "licenseUrl": "https://commons.wikimedia.org/wiki/Category:Charging"
+          "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Tesla-type-2-supercharger-outlet-1004.jpg",
+          "label": "Charging plug detail",
+          "credit": "Real illustrative photograph; attribution and reuse terms on source page",
+          "licenseUrl": "https://commons.wikimedia.org"
         },
         {
-          "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Tesla%20Supercharger%20cable.jpg",
-          "label": "Charging cable",
-          "credit": "Illustrative category photograph; see source page for reuse terms",
-          "licenseUrl": "https://commons.wikimedia.org/wiki/Category:Charging"
+          "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Tesla%20Wall%20Connector%20charge%20point%20at%20Wagga%20Wagga%20Airport.jpg",
+          "label": "Installed wall connector",
+          "credit": "Real illustrative photograph; attribution and reuse terms on source page",
+          "licenseUrl": "https://commons.wikimedia.org"
         }
       ]
     },
@@ -2540,34 +2540,34 @@ window.TESLA_DATA = {
       "category": "Charging",
       "tagline": "Independent enquiry listing",
       "detail": "Indicative catalogue entry only. This is not confirmation of Tesla-manufactured stock, seller ownership, compatibility, installation, or availability. Request a written quote and verify all specifications before purchase.",
-      "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Tesla%20Supercharger%20station.jpg",
-      "imageAlt": "Charging station load management — illustrative category photo",
+      "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Tesla-type-2-supercharger-outlet-1008.jpg",
+      "imageAlt": "Charging station load management — illustrative category photograph",
       "priceLabel": "Request quote",
       "supplierType": "Independent enquiry / service listing",
       "gallery": [
         {
-          "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Tesla%20Supercharger%20station.jpg",
-          "label": "Charging station",
-          "credit": "Illustrative category photograph; see source page for reuse terms",
-          "licenseUrl": "https://commons.wikimedia.org/wiki/Category:Charging"
+          "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Tesla-type-2-supercharger-outlet-1008.jpg",
+          "label": "Tesla charging connector",
+          "credit": "Real illustrative photograph; attribution and reuse terms on source page",
+          "licenseUrl": "https://commons.wikimedia.org"
         },
         {
-          "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Tesla%20Supercharger%20in%20use.jpg",
-          "label": "Vehicle charging",
-          "credit": "Illustrative category photograph; see source page for reuse terms",
-          "licenseUrl": "https://commons.wikimedia.org/wiki/Category:Charging"
+          "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Tesla%20Wall%20Connector.jpg",
+          "label": "Home wall connector",
+          "credit": "Real illustrative photograph; attribution and reuse terms on source page",
+          "licenseUrl": "https://commons.wikimedia.org"
         },
         {
-          "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Tesla%20charging%20connector.jpg",
-          "label": "Charging connector",
-          "credit": "Illustrative category photograph; see source page for reuse terms",
-          "licenseUrl": "https://commons.wikimedia.org/wiki/Category:Charging"
+          "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Tesla-type-2-supercharger-outlet-1004.jpg",
+          "label": "Charging plug detail",
+          "credit": "Real illustrative photograph; attribution and reuse terms on source page",
+          "licenseUrl": "https://commons.wikimedia.org"
         },
         {
-          "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Tesla%20Supercharger%20cable.jpg",
-          "label": "Charging cable",
-          "credit": "Illustrative category photograph; see source page for reuse terms",
-          "licenseUrl": "https://commons.wikimedia.org/wiki/Category:Charging"
+          "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Tesla%20Wall%20Connector%20charge%20point%20at%20Wagga%20Wagga%20Airport.jpg",
+          "label": "Installed wall connector",
+          "credit": "Real illustrative photograph; attribution and reuse terms on source page",
+          "licenseUrl": "https://commons.wikimedia.org"
         }
       ]
     },
@@ -2577,34 +2577,34 @@ window.TESLA_DATA = {
       "category": "Charging",
       "tagline": "Independent enquiry listing",
       "detail": "Indicative catalogue entry only. This is not confirmation of Tesla-manufactured stock, seller ownership, compatibility, installation, or availability. Request a written quote and verify all specifications before purchase.",
-      "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Tesla%20Supercharger%20station.jpg",
-      "imageAlt": "Smart charging energy monitor — illustrative category photo",
+      "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Tesla-type-2-supercharger-outlet-1008.jpg",
+      "imageAlt": "Smart charging energy monitor — illustrative category photograph",
       "priceLabel": "Request quote",
       "supplierType": "Independent enquiry / service listing",
       "gallery": [
         {
-          "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Tesla%20Supercharger%20station.jpg",
-          "label": "Charging station",
-          "credit": "Illustrative category photograph; see source page for reuse terms",
-          "licenseUrl": "https://commons.wikimedia.org/wiki/Category:Charging"
+          "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Tesla-type-2-supercharger-outlet-1008.jpg",
+          "label": "Tesla charging connector",
+          "credit": "Real illustrative photograph; attribution and reuse terms on source page",
+          "licenseUrl": "https://commons.wikimedia.org"
         },
         {
-          "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Tesla%20Supercharger%20in%20use.jpg",
-          "label": "Vehicle charging",
-          "credit": "Illustrative category photograph; see source page for reuse terms",
-          "licenseUrl": "https://commons.wikimedia.org/wiki/Category:Charging"
+          "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Tesla%20Wall%20Connector.jpg",
+          "label": "Home wall connector",
+          "credit": "Real illustrative photograph; attribution and reuse terms on source page",
+          "licenseUrl": "https://commons.wikimedia.org"
         },
         {
-          "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Tesla%20charging%20connector.jpg",
-          "label": "Charging connector",
-          "credit": "Illustrative category photograph; see source page for reuse terms",
-          "licenseUrl": "https://commons.wikimedia.org/wiki/Category:Charging"
+          "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Tesla-type-2-supercharger-outlet-1004.jpg",
+          "label": "Charging plug detail",
+          "credit": "Real illustrative photograph; attribution and reuse terms on source page",
+          "licenseUrl": "https://commons.wikimedia.org"
         },
         {
-          "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Tesla%20Supercharger%20cable.jpg",
-          "label": "Charging cable",
-          "credit": "Illustrative category photograph; see source page for reuse terms",
-          "licenseUrl": "https://commons.wikimedia.org/wiki/Category:Charging"
+          "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Tesla%20Wall%20Connector%20charge%20point%20at%20Wagga%20Wagga%20Airport.jpg",
+          "label": "Installed wall connector",
+          "credit": "Real illustrative photograph; attribution and reuse terms on source page",
+          "licenseUrl": "https://commons.wikimedia.org"
         }
       ]
     },
@@ -2614,34 +2614,34 @@ window.TESLA_DATA = {
       "category": "Charging",
       "tagline": "Independent enquiry listing",
       "detail": "Indicative catalogue entry only. This is not confirmation of Tesla-manufactured stock, seller ownership, compatibility, installation, or availability. Request a written quote and verify all specifications before purchase.",
-      "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Tesla%20Supercharger%20station.jpg",
-      "imageAlt": "Home electrical panel assessment — illustrative category photo",
+      "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Tesla-type-2-supercharger-outlet-1008.jpg",
+      "imageAlt": "Home electrical panel assessment — illustrative category photograph",
       "priceLabel": "Request quote",
       "supplierType": "Independent enquiry / service listing",
       "gallery": [
         {
-          "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Tesla%20Supercharger%20station.jpg",
-          "label": "Charging station",
-          "credit": "Illustrative category photograph; see source page for reuse terms",
-          "licenseUrl": "https://commons.wikimedia.org/wiki/Category:Charging"
+          "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Tesla-type-2-supercharger-outlet-1008.jpg",
+          "label": "Tesla charging connector",
+          "credit": "Real illustrative photograph; attribution and reuse terms on source page",
+          "licenseUrl": "https://commons.wikimedia.org"
         },
         {
-          "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Tesla%20Supercharger%20in%20use.jpg",
-          "label": "Vehicle charging",
-          "credit": "Illustrative category photograph; see source page for reuse terms",
-          "licenseUrl": "https://commons.wikimedia.org/wiki/Category:Charging"
+          "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Tesla%20Wall%20Connector.jpg",
+          "label": "Home wall connector",
+          "credit": "Real illustrative photograph; attribution and reuse terms on source page",
+          "licenseUrl": "https://commons.wikimedia.org"
         },
         {
-          "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Tesla%20charging%20connector.jpg",
-          "label": "Charging connector",
-          "credit": "Illustrative category photograph; see source page for reuse terms",
-          "licenseUrl": "https://commons.wikimedia.org/wiki/Category:Charging"
+          "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Tesla-type-2-supercharger-outlet-1004.jpg",
+          "label": "Charging plug detail",
+          "credit": "Real illustrative photograph; attribution and reuse terms on source page",
+          "licenseUrl": "https://commons.wikimedia.org"
         },
         {
-          "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Tesla%20Supercharger%20cable.jpg",
-          "label": "Charging cable",
-          "credit": "Illustrative category photograph; see source page for reuse terms",
-          "licenseUrl": "https://commons.wikimedia.org/wiki/Category:Charging"
+          "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Tesla%20Wall%20Connector%20charge%20point%20at%20Wagga%20Wagga%20Airport.jpg",
+          "label": "Installed wall connector",
+          "credit": "Real illustrative photograph; attribution and reuse terms on source page",
+          "licenseUrl": "https://commons.wikimedia.org"
         }
       ]
     },
@@ -2651,34 +2651,34 @@ window.TESLA_DATA = {
       "category": "Charging",
       "tagline": "Independent enquiry listing",
       "detail": "Indicative catalogue entry only. This is not confirmation of Tesla-manufactured stock, seller ownership, compatibility, installation, or availability. Request a written quote and verify all specifications before purchase.",
-      "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Tesla%20Supercharger%20station.jpg",
-      "imageAlt": "Dedicated circuit installation quote — illustrative category photo",
+      "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Tesla-type-2-supercharger-outlet-1008.jpg",
+      "imageAlt": "Dedicated circuit installation quote — illustrative category photograph",
       "priceLabel": "Request quote",
       "supplierType": "Independent enquiry / service listing",
       "gallery": [
         {
-          "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Tesla%20Supercharger%20station.jpg",
-          "label": "Charging station",
-          "credit": "Illustrative category photograph; see source page for reuse terms",
-          "licenseUrl": "https://commons.wikimedia.org/wiki/Category:Charging"
+          "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Tesla-type-2-supercharger-outlet-1008.jpg",
+          "label": "Tesla charging connector",
+          "credit": "Real illustrative photograph; attribution and reuse terms on source page",
+          "licenseUrl": "https://commons.wikimedia.org"
         },
         {
-          "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Tesla%20Supercharger%20in%20use.jpg",
-          "label": "Vehicle charging",
-          "credit": "Illustrative category photograph; see source page for reuse terms",
-          "licenseUrl": "https://commons.wikimedia.org/wiki/Category:Charging"
+          "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Tesla%20Wall%20Connector.jpg",
+          "label": "Home wall connector",
+          "credit": "Real illustrative photograph; attribution and reuse terms on source page",
+          "licenseUrl": "https://commons.wikimedia.org"
         },
         {
-          "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Tesla%20charging%20connector.jpg",
-          "label": "Charging connector",
-          "credit": "Illustrative category photograph; see source page for reuse terms",
-          "licenseUrl": "https://commons.wikimedia.org/wiki/Category:Charging"
+          "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Tesla-type-2-supercharger-outlet-1004.jpg",
+          "label": "Charging plug detail",
+          "credit": "Real illustrative photograph; attribution and reuse terms on source page",
+          "licenseUrl": "https://commons.wikimedia.org"
         },
         {
-          "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Tesla%20Supercharger%20cable.jpg",
-          "label": "Charging cable",
-          "credit": "Illustrative category photograph; see source page for reuse terms",
-          "licenseUrl": "https://commons.wikimedia.org/wiki/Category:Charging"
+          "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Tesla%20Wall%20Connector%20charge%20point%20at%20Wagga%20Wagga%20Airport.jpg",
+          "label": "Installed wall connector",
+          "credit": "Real illustrative photograph; attribution and reuse terms on source page",
+          "licenseUrl": "https://commons.wikimedia.org"
         }
       ]
     },
@@ -2688,34 +2688,34 @@ window.TESLA_DATA = {
       "category": "Charging",
       "tagline": "Independent enquiry listing",
       "detail": "Indicative catalogue entry only. This is not confirmation of Tesla-manufactured stock, seller ownership, compatibility, installation, or availability. Request a written quote and verify all specifications before purchase.",
-      "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Tesla%20Supercharger%20station.jpg",
-      "imageAlt": "Garage charging setup consultation — illustrative category photo",
+      "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Tesla-type-2-supercharger-outlet-1008.jpg",
+      "imageAlt": "Garage charging setup consultation — illustrative category photograph",
       "priceLabel": "Request quote",
       "supplierType": "Independent enquiry / service listing",
       "gallery": [
         {
-          "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Tesla%20Supercharger%20station.jpg",
-          "label": "Charging station",
-          "credit": "Illustrative category photograph; see source page for reuse terms",
-          "licenseUrl": "https://commons.wikimedia.org/wiki/Category:Charging"
+          "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Tesla-type-2-supercharger-outlet-1008.jpg",
+          "label": "Tesla charging connector",
+          "credit": "Real illustrative photograph; attribution and reuse terms on source page",
+          "licenseUrl": "https://commons.wikimedia.org"
         },
         {
-          "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Tesla%20Supercharger%20in%20use.jpg",
-          "label": "Vehicle charging",
-          "credit": "Illustrative category photograph; see source page for reuse terms",
-          "licenseUrl": "https://commons.wikimedia.org/wiki/Category:Charging"
+          "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Tesla%20Wall%20Connector.jpg",
+          "label": "Home wall connector",
+          "credit": "Real illustrative photograph; attribution and reuse terms on source page",
+          "licenseUrl": "https://commons.wikimedia.org"
         },
         {
-          "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Tesla%20charging%20connector.jpg",
-          "label": "Charging connector",
-          "credit": "Illustrative category photograph; see source page for reuse terms",
-          "licenseUrl": "https://commons.wikimedia.org/wiki/Category:Charging"
+          "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Tesla-type-2-supercharger-outlet-1004.jpg",
+          "label": "Charging plug detail",
+          "credit": "Real illustrative photograph; attribution and reuse terms on source page",
+          "licenseUrl": "https://commons.wikimedia.org"
         },
         {
-          "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Tesla%20Supercharger%20cable.jpg",
-          "label": "Charging cable",
-          "credit": "Illustrative category photograph; see source page for reuse terms",
-          "licenseUrl": "https://commons.wikimedia.org/wiki/Category:Charging"
+          "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Tesla%20Wall%20Connector%20charge%20point%20at%20Wagga%20Wagga%20Airport.jpg",
+          "label": "Installed wall connector",
+          "credit": "Real illustrative photograph; attribution and reuse terms on source page",
+          "licenseUrl": "https://commons.wikimedia.org"
         }
       ]
     },
@@ -2725,34 +2725,34 @@ window.TESLA_DATA = {
       "category": "Charging",
       "tagline": "Independent enquiry listing",
       "detail": "Indicative catalogue entry only. This is not confirmation of Tesla-manufactured stock, seller ownership, compatibility, installation, or availability. Request a written quote and verify all specifications before purchase.",
-      "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Tesla%20Supercharger%20station.jpg",
-      "imageAlt": "Outdoor charging setup consultation — illustrative category photo",
+      "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Tesla-type-2-supercharger-outlet-1008.jpg",
+      "imageAlt": "Outdoor charging setup consultation — illustrative category photograph",
       "priceLabel": "Request quote",
       "supplierType": "Independent enquiry / service listing",
       "gallery": [
         {
-          "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Tesla%20Supercharger%20station.jpg",
-          "label": "Charging station",
-          "credit": "Illustrative category photograph; see source page for reuse terms",
-          "licenseUrl": "https://commons.wikimedia.org/wiki/Category:Charging"
+          "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Tesla-type-2-supercharger-outlet-1008.jpg",
+          "label": "Tesla charging connector",
+          "credit": "Real illustrative photograph; attribution and reuse terms on source page",
+          "licenseUrl": "https://commons.wikimedia.org"
         },
         {
-          "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Tesla%20Supercharger%20in%20use.jpg",
-          "label": "Vehicle charging",
-          "credit": "Illustrative category photograph; see source page for reuse terms",
-          "licenseUrl": "https://commons.wikimedia.org/wiki/Category:Charging"
+          "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Tesla%20Wall%20Connector.jpg",
+          "label": "Home wall connector",
+          "credit": "Real illustrative photograph; attribution and reuse terms on source page",
+          "licenseUrl": "https://commons.wikimedia.org"
         },
         {
-          "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Tesla%20charging%20connector.jpg",
-          "label": "Charging connector",
-          "credit": "Illustrative category photograph; see source page for reuse terms",
-          "licenseUrl": "https://commons.wikimedia.org/wiki/Category:Charging"
+          "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Tesla-type-2-supercharger-outlet-1004.jpg",
+          "label": "Charging plug detail",
+          "credit": "Real illustrative photograph; attribution and reuse terms on source page",
+          "licenseUrl": "https://commons.wikimedia.org"
         },
         {
-          "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Tesla%20Supercharger%20cable.jpg",
-          "label": "Charging cable",
-          "credit": "Illustrative category photograph; see source page for reuse terms",
-          "licenseUrl": "https://commons.wikimedia.org/wiki/Category:Charging"
+          "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Tesla%20Wall%20Connector%20charge%20point%20at%20Wagga%20Wagga%20Airport.jpg",
+          "label": "Installed wall connector",
+          "credit": "Real illustrative photograph; attribution and reuse terms on source page",
+          "licenseUrl": "https://commons.wikimedia.org"
         }
       ]
     },
@@ -2762,34 +2762,34 @@ window.TESLA_DATA = {
       "category": "Charging",
       "tagline": "Independent enquiry listing",
       "detail": "Indicative catalogue entry only. This is not confirmation of Tesla-manufactured stock, seller ownership, compatibility, installation, or availability. Request a written quote and verify all specifications before purchase.",
-      "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Tesla%20Supercharger%20station.jpg",
-      "imageAlt": "Apartment charging feasibility review — illustrative category photo",
+      "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Tesla-type-2-supercharger-outlet-1008.jpg",
+      "imageAlt": "Apartment charging feasibility review — illustrative category photograph",
       "priceLabel": "Request quote",
       "supplierType": "Independent enquiry / service listing",
       "gallery": [
         {
-          "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Tesla%20Supercharger%20station.jpg",
-          "label": "Charging station",
-          "credit": "Illustrative category photograph; see source page for reuse terms",
-          "licenseUrl": "https://commons.wikimedia.org/wiki/Category:Charging"
+          "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Tesla-type-2-supercharger-outlet-1008.jpg",
+          "label": "Tesla charging connector",
+          "credit": "Real illustrative photograph; attribution and reuse terms on source page",
+          "licenseUrl": "https://commons.wikimedia.org"
         },
         {
-          "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Tesla%20Supercharger%20in%20use.jpg",
-          "label": "Vehicle charging",
-          "credit": "Illustrative category photograph; see source page for reuse terms",
-          "licenseUrl": "https://commons.wikimedia.org/wiki/Category:Charging"
+          "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Tesla%20Wall%20Connector.jpg",
+          "label": "Home wall connector",
+          "credit": "Real illustrative photograph; attribution and reuse terms on source page",
+          "licenseUrl": "https://commons.wikimedia.org"
         },
         {
-          "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Tesla%20charging%20connector.jpg",
-          "label": "Charging connector",
-          "credit": "Illustrative category photograph; see source page for reuse terms",
-          "licenseUrl": "https://commons.wikimedia.org/wiki/Category:Charging"
+          "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Tesla-type-2-supercharger-outlet-1004.jpg",
+          "label": "Charging plug detail",
+          "credit": "Real illustrative photograph; attribution and reuse terms on source page",
+          "licenseUrl": "https://commons.wikimedia.org"
         },
         {
-          "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Tesla%20Supercharger%20cable.jpg",
-          "label": "Charging cable",
-          "credit": "Illustrative category photograph; see source page for reuse terms",
-          "licenseUrl": "https://commons.wikimedia.org/wiki/Category:Charging"
+          "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Tesla%20Wall%20Connector%20charge%20point%20at%20Wagga%20Wagga%20Airport.jpg",
+          "label": "Installed wall connector",
+          "credit": "Real illustrative photograph; attribution and reuse terms on source page",
+          "licenseUrl": "https://commons.wikimedia.org"
         }
       ]
     },
@@ -2799,34 +2799,34 @@ window.TESLA_DATA = {
       "category": "Charging",
       "tagline": "Independent enquiry listing",
       "detail": "Indicative catalogue entry only. This is not confirmation of Tesla-manufactured stock, seller ownership, compatibility, installation, or availability. Request a written quote and verify all specifications before purchase.",
-      "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Tesla%20Supercharger%20station.jpg",
-      "imageAlt": "Workplace charging feasibility review — illustrative category photo",
+      "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Tesla-type-2-supercharger-outlet-1008.jpg",
+      "imageAlt": "Workplace charging feasibility review — illustrative category photograph",
       "priceLabel": "Request quote",
       "supplierType": "Independent enquiry / service listing",
       "gallery": [
         {
-          "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Tesla%20Supercharger%20station.jpg",
-          "label": "Charging station",
-          "credit": "Illustrative category photograph; see source page for reuse terms",
-          "licenseUrl": "https://commons.wikimedia.org/wiki/Category:Charging"
+          "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Tesla-type-2-supercharger-outlet-1008.jpg",
+          "label": "Tesla charging connector",
+          "credit": "Real illustrative photograph; attribution and reuse terms on source page",
+          "licenseUrl": "https://commons.wikimedia.org"
         },
         {
-          "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Tesla%20Supercharger%20in%20use.jpg",
-          "label": "Vehicle charging",
-          "credit": "Illustrative category photograph; see source page for reuse terms",
-          "licenseUrl": "https://commons.wikimedia.org/wiki/Category:Charging"
+          "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Tesla%20Wall%20Connector.jpg",
+          "label": "Home wall connector",
+          "credit": "Real illustrative photograph; attribution and reuse terms on source page",
+          "licenseUrl": "https://commons.wikimedia.org"
         },
         {
-          "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Tesla%20charging%20connector.jpg",
-          "label": "Charging connector",
-          "credit": "Illustrative category photograph; see source page for reuse terms",
-          "licenseUrl": "https://commons.wikimedia.org/wiki/Category:Charging"
+          "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Tesla-type-2-supercharger-outlet-1004.jpg",
+          "label": "Charging plug detail",
+          "credit": "Real illustrative photograph; attribution and reuse terms on source page",
+          "licenseUrl": "https://commons.wikimedia.org"
         },
         {
-          "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Tesla%20Supercharger%20cable.jpg",
-          "label": "Charging cable",
-          "credit": "Illustrative category photograph; see source page for reuse terms",
-          "licenseUrl": "https://commons.wikimedia.org/wiki/Category:Charging"
+          "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Tesla%20Wall%20Connector%20charge%20point%20at%20Wagga%20Wagga%20Airport.jpg",
+          "label": "Installed wall connector",
+          "credit": "Real illustrative photograph; attribution and reuse terms on source page",
+          "licenseUrl": "https://commons.wikimedia.org"
         }
       ]
     },
@@ -2836,34 +2836,34 @@ window.TESLA_DATA = {
       "category": "Charging",
       "tagline": "Independent enquiry listing",
       "detail": "Indicative catalogue entry only. This is not confirmation of Tesla-manufactured stock, seller ownership, compatibility, installation, or availability. Request a written quote and verify all specifications before purchase.",
-      "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Tesla%20Supercharger%20station.jpg",
-      "imageAlt": "Fleet charging layout consultation — illustrative category photo",
+      "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Tesla-type-2-supercharger-outlet-1008.jpg",
+      "imageAlt": "Fleet charging layout consultation — illustrative category photograph",
       "priceLabel": "Request quote",
       "supplierType": "Independent enquiry / service listing",
       "gallery": [
         {
-          "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Tesla%20Supercharger%20station.jpg",
-          "label": "Charging station",
-          "credit": "Illustrative category photograph; see source page for reuse terms",
-          "licenseUrl": "https://commons.wikimedia.org/wiki/Category:Charging"
+          "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Tesla-type-2-supercharger-outlet-1008.jpg",
+          "label": "Tesla charging connector",
+          "credit": "Real illustrative photograph; attribution and reuse terms on source page",
+          "licenseUrl": "https://commons.wikimedia.org"
         },
         {
-          "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Tesla%20Supercharger%20in%20use.jpg",
-          "label": "Vehicle charging",
-          "credit": "Illustrative category photograph; see source page for reuse terms",
-          "licenseUrl": "https://commons.wikimedia.org/wiki/Category:Charging"
+          "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Tesla%20Wall%20Connector.jpg",
+          "label": "Home wall connector",
+          "credit": "Real illustrative photograph; attribution and reuse terms on source page",
+          "licenseUrl": "https://commons.wikimedia.org"
         },
         {
-          "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Tesla%20charging%20connector.jpg",
-          "label": "Charging connector",
-          "credit": "Illustrative category photograph; see source page for reuse terms",
-          "licenseUrl": "https://commons.wikimedia.org/wiki/Category:Charging"
+          "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Tesla-type-2-supercharger-outlet-1004.jpg",
+          "label": "Charging plug detail",
+          "credit": "Real illustrative photograph; attribution and reuse terms on source page",
+          "licenseUrl": "https://commons.wikimedia.org"
         },
         {
-          "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Tesla%20Supercharger%20cable.jpg",
-          "label": "Charging cable",
-          "credit": "Illustrative category photograph; see source page for reuse terms",
-          "licenseUrl": "https://commons.wikimedia.org/wiki/Category:Charging"
+          "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Tesla%20Wall%20Connector%20charge%20point%20at%20Wagga%20Wagga%20Airport.jpg",
+          "label": "Installed wall connector",
+          "credit": "Real illustrative photograph; attribution and reuse terms on source page",
+          "licenseUrl": "https://commons.wikimedia.org"
         }
       ]
     },
@@ -2873,34 +2873,34 @@ window.TESLA_DATA = {
       "category": "Charging",
       "tagline": "Independent enquiry listing",
       "detail": "Indicative catalogue entry only. This is not confirmation of Tesla-manufactured stock, seller ownership, compatibility, installation, or availability. Request a written quote and verify all specifications before purchase.",
-      "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Tesla%20Supercharger%20station.jpg",
-      "imageAlt": "Commercial charging station quote — illustrative category photo",
+      "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Tesla-type-2-supercharger-outlet-1008.jpg",
+      "imageAlt": "Commercial charging station quote — illustrative category photograph",
       "priceLabel": "Request quote",
       "supplierType": "Independent enquiry / service listing",
       "gallery": [
         {
-          "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Tesla%20Supercharger%20station.jpg",
-          "label": "Charging station",
-          "credit": "Illustrative category photograph; see source page for reuse terms",
-          "licenseUrl": "https://commons.wikimedia.org/wiki/Category:Charging"
+          "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Tesla-type-2-supercharger-outlet-1008.jpg",
+          "label": "Tesla charging connector",
+          "credit": "Real illustrative photograph; attribution and reuse terms on source page",
+          "licenseUrl": "https://commons.wikimedia.org"
         },
         {
-          "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Tesla%20Supercharger%20in%20use.jpg",
-          "label": "Vehicle charging",
-          "credit": "Illustrative category photograph; see source page for reuse terms",
-          "licenseUrl": "https://commons.wikimedia.org/wiki/Category:Charging"
+          "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Tesla%20Wall%20Connector.jpg",
+          "label": "Home wall connector",
+          "credit": "Real illustrative photograph; attribution and reuse terms on source page",
+          "licenseUrl": "https://commons.wikimedia.org"
         },
         {
-          "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Tesla%20charging%20connector.jpg",
-          "label": "Charging connector",
-          "credit": "Illustrative category photograph; see source page for reuse terms",
-          "licenseUrl": "https://commons.wikimedia.org/wiki/Category:Charging"
+          "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Tesla-type-2-supercharger-outlet-1004.jpg",
+          "label": "Charging plug detail",
+          "credit": "Real illustrative photograph; attribution and reuse terms on source page",
+          "licenseUrl": "https://commons.wikimedia.org"
         },
         {
-          "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Tesla%20Supercharger%20cable.jpg",
-          "label": "Charging cable",
-          "credit": "Illustrative category photograph; see source page for reuse terms",
-          "licenseUrl": "https://commons.wikimedia.org/wiki/Category:Charging"
+          "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Tesla%20Wall%20Connector%20charge%20point%20at%20Wagga%20Wagga%20Airport.jpg",
+          "label": "Installed wall connector",
+          "credit": "Real illustrative photograph; attribution and reuse terms on source page",
+          "licenseUrl": "https://commons.wikimedia.org"
         }
       ]
     },
@@ -2910,34 +2910,34 @@ window.TESLA_DATA = {
       "category": "Charging",
       "tagline": "Independent enquiry listing",
       "detail": "Indicative catalogue entry only. This is not confirmation of Tesla-manufactured stock, seller ownership, compatibility, installation, or availability. Request a written quote and verify all specifications before purchase.",
-      "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Tesla%20Supercharger%20station.jpg",
-      "imageAlt": "Charging station signage kit — illustrative category photo",
+      "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Tesla-type-2-supercharger-outlet-1008.jpg",
+      "imageAlt": "Charging station signage kit — illustrative category photograph",
       "priceLabel": "Request quote",
       "supplierType": "Independent enquiry / service listing",
       "gallery": [
         {
-          "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Tesla%20Supercharger%20station.jpg",
-          "label": "Charging station",
-          "credit": "Illustrative category photograph; see source page for reuse terms",
-          "licenseUrl": "https://commons.wikimedia.org/wiki/Category:Charging"
+          "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Tesla-type-2-supercharger-outlet-1008.jpg",
+          "label": "Tesla charging connector",
+          "credit": "Real illustrative photograph; attribution and reuse terms on source page",
+          "licenseUrl": "https://commons.wikimedia.org"
         },
         {
-          "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Tesla%20Supercharger%20in%20use.jpg",
-          "label": "Vehicle charging",
-          "credit": "Illustrative category photograph; see source page for reuse terms",
-          "licenseUrl": "https://commons.wikimedia.org/wiki/Category:Charging"
+          "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Tesla%20Wall%20Connector.jpg",
+          "label": "Home wall connector",
+          "credit": "Real illustrative photograph; attribution and reuse terms on source page",
+          "licenseUrl": "https://commons.wikimedia.org"
         },
         {
-          "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Tesla%20charging%20connector.jpg",
-          "label": "Charging connector",
-          "credit": "Illustrative category photograph; see source page for reuse terms",
-          "licenseUrl": "https://commons.wikimedia.org/wiki/Category:Charging"
+          "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Tesla-type-2-supercharger-outlet-1004.jpg",
+          "label": "Charging plug detail",
+          "credit": "Real illustrative photograph; attribution and reuse terms on source page",
+          "licenseUrl": "https://commons.wikimedia.org"
         },
         {
-          "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Tesla%20Supercharger%20cable.jpg",
-          "label": "Charging cable",
-          "credit": "Illustrative category photograph; see source page for reuse terms",
-          "licenseUrl": "https://commons.wikimedia.org/wiki/Category:Charging"
+          "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Tesla%20Wall%20Connector%20charge%20point%20at%20Wagga%20Wagga%20Airport.jpg",
+          "label": "Installed wall connector",
+          "credit": "Real illustrative photograph; attribution and reuse terms on source page",
+          "licenseUrl": "https://commons.wikimedia.org"
         }
       ]
     },
@@ -2947,34 +2947,34 @@ window.TESLA_DATA = {
       "category": "Charging",
       "tagline": "Independent enquiry listing",
       "detail": "Indicative catalogue entry only. This is not confirmation of Tesla-manufactured stock, seller ownership, compatibility, installation, or availability. Request a written quote and verify all specifications before purchase.",
-      "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Tesla%20Supercharger%20station.jpg",
-      "imageAlt": "Charging station cable hanger — illustrative category photo",
+      "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Tesla-type-2-supercharger-outlet-1008.jpg",
+      "imageAlt": "Charging station cable hanger — illustrative category photograph",
       "priceLabel": "Request quote",
       "supplierType": "Independent enquiry / service listing",
       "gallery": [
         {
-          "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Tesla%20Supercharger%20station.jpg",
-          "label": "Charging station",
-          "credit": "Illustrative category photograph; see source page for reuse terms",
-          "licenseUrl": "https://commons.wikimedia.org/wiki/Category:Charging"
+          "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Tesla-type-2-supercharger-outlet-1008.jpg",
+          "label": "Tesla charging connector",
+          "credit": "Real illustrative photograph; attribution and reuse terms on source page",
+          "licenseUrl": "https://commons.wikimedia.org"
         },
         {
-          "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Tesla%20Supercharger%20in%20use.jpg",
-          "label": "Vehicle charging",
-          "credit": "Illustrative category photograph; see source page for reuse terms",
-          "licenseUrl": "https://commons.wikimedia.org/wiki/Category:Charging"
+          "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Tesla%20Wall%20Connector.jpg",
+          "label": "Home wall connector",
+          "credit": "Real illustrative photograph; attribution and reuse terms on source page",
+          "licenseUrl": "https://commons.wikimedia.org"
         },
         {
-          "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Tesla%20charging%20connector.jpg",
-          "label": "Charging connector",
-          "credit": "Illustrative category photograph; see source page for reuse terms",
-          "licenseUrl": "https://commons.wikimedia.org/wiki/Category:Charging"
+          "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Tesla-type-2-supercharger-outlet-1004.jpg",
+          "label": "Charging plug detail",
+          "credit": "Real illustrative photograph; attribution and reuse terms on source page",
+          "licenseUrl": "https://commons.wikimedia.org"
         },
         {
-          "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Tesla%20Supercharger%20cable.jpg",
-          "label": "Charging cable",
-          "credit": "Illustrative category photograph; see source page for reuse terms",
-          "licenseUrl": "https://commons.wikimedia.org/wiki/Category:Charging"
+          "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Tesla%20Wall%20Connector%20charge%20point%20at%20Wagga%20Wagga%20Airport.jpg",
+          "label": "Installed wall connector",
+          "credit": "Real illustrative photograph; attribution and reuse terms on source page",
+          "licenseUrl": "https://commons.wikimedia.org"
         }
       ]
     },
@@ -2984,34 +2984,34 @@ window.TESLA_DATA = {
       "category": "Charging",
       "tagline": "Independent enquiry listing",
       "detail": "Indicative catalogue entry only. This is not confirmation of Tesla-manufactured stock, seller ownership, compatibility, installation, or availability. Request a written quote and verify all specifications before purchase.",
-      "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Tesla%20Supercharger%20station.jpg",
-      "imageAlt": "Charging station floor stand — illustrative category photo",
+      "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Tesla-type-2-supercharger-outlet-1008.jpg",
+      "imageAlt": "Charging station floor stand — illustrative category photograph",
       "priceLabel": "Request quote",
       "supplierType": "Independent enquiry / service listing",
       "gallery": [
         {
-          "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Tesla%20Supercharger%20station.jpg",
-          "label": "Charging station",
-          "credit": "Illustrative category photograph; see source page for reuse terms",
-          "licenseUrl": "https://commons.wikimedia.org/wiki/Category:Charging"
+          "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Tesla-type-2-supercharger-outlet-1008.jpg",
+          "label": "Tesla charging connector",
+          "credit": "Real illustrative photograph; attribution and reuse terms on source page",
+          "licenseUrl": "https://commons.wikimedia.org"
         },
         {
-          "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Tesla%20Supercharger%20in%20use.jpg",
-          "label": "Vehicle charging",
-          "credit": "Illustrative category photograph; see source page for reuse terms",
-          "licenseUrl": "https://commons.wikimedia.org/wiki/Category:Charging"
+          "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Tesla%20Wall%20Connector.jpg",
+          "label": "Home wall connector",
+          "credit": "Real illustrative photograph; attribution and reuse terms on source page",
+          "licenseUrl": "https://commons.wikimedia.org"
         },
         {
-          "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Tesla%20charging%20connector.jpg",
-          "label": "Charging connector",
-          "credit": "Illustrative category photograph; see source page for reuse terms",
-          "licenseUrl": "https://commons.wikimedia.org/wiki/Category:Charging"
+          "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Tesla-type-2-supercharger-outlet-1004.jpg",
+          "label": "Charging plug detail",
+          "credit": "Real illustrative photograph; attribution and reuse terms on source page",
+          "licenseUrl": "https://commons.wikimedia.org"
         },
         {
-          "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Tesla%20Supercharger%20cable.jpg",
-          "label": "Charging cable",
-          "credit": "Illustrative category photograph; see source page for reuse terms",
-          "licenseUrl": "https://commons.wikimedia.org/wiki/Category:Charging"
+          "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Tesla%20Wall%20Connector%20charge%20point%20at%20Wagga%20Wagga%20Airport.jpg",
+          "label": "Installed wall connector",
+          "credit": "Real illustrative photograph; attribution and reuse terms on source page",
+          "licenseUrl": "https://commons.wikimedia.org"
         }
       ]
     },
@@ -3021,34 +3021,34 @@ window.TESLA_DATA = {
       "category": "Charging",
       "tagline": "Independent enquiry listing",
       "detail": "Indicative catalogue entry only. This is not confirmation of Tesla-manufactured stock, seller ownership, compatibility, installation, or availability. Request a written quote and verify all specifications before purchase.",
-      "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Tesla%20Supercharger%20station.jpg",
-      "imageAlt": "EV charging RFID access reader — illustrative category photo",
+      "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Tesla-type-2-supercharger-outlet-1008.jpg",
+      "imageAlt": "EV charging RFID access reader — illustrative category photograph",
       "priceLabel": "Request quote",
       "supplierType": "Independent enquiry / service listing",
       "gallery": [
         {
-          "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Tesla%20Supercharger%20station.jpg",
-          "label": "Charging station",
-          "credit": "Illustrative category photograph; see source page for reuse terms",
-          "licenseUrl": "https://commons.wikimedia.org/wiki/Category:Charging"
+          "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Tesla-type-2-supercharger-outlet-1008.jpg",
+          "label": "Tesla charging connector",
+          "credit": "Real illustrative photograph; attribution and reuse terms on source page",
+          "licenseUrl": "https://commons.wikimedia.org"
         },
         {
-          "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Tesla%20Supercharger%20in%20use.jpg",
-          "label": "Vehicle charging",
-          "credit": "Illustrative category photograph; see source page for reuse terms",
-          "licenseUrl": "https://commons.wikimedia.org/wiki/Category:Charging"
+          "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Tesla%20Wall%20Connector.jpg",
+          "label": "Home wall connector",
+          "credit": "Real illustrative photograph; attribution and reuse terms on source page",
+          "licenseUrl": "https://commons.wikimedia.org"
         },
         {
-          "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Tesla%20charging%20connector.jpg",
-          "label": "Charging connector",
-          "credit": "Illustrative category photograph; see source page for reuse terms",
-          "licenseUrl": "https://commons.wikimedia.org/wiki/Category:Charging"
+          "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Tesla-type-2-supercharger-outlet-1004.jpg",
+          "label": "Charging plug detail",
+          "credit": "Real illustrative photograph; attribution and reuse terms on source page",
+          "licenseUrl": "https://commons.wikimedia.org"
         },
         {
-          "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Tesla%20Supercharger%20cable.jpg",
-          "label": "Charging cable",
-          "credit": "Illustrative category photograph; see source page for reuse terms",
-          "licenseUrl": "https://commons.wikimedia.org/wiki/Category:Charging"
+          "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Tesla%20Wall%20Connector%20charge%20point%20at%20Wagga%20Wagga%20Airport.jpg",
+          "label": "Installed wall connector",
+          "credit": "Real illustrative photograph; attribution and reuse terms on source page",
+          "licenseUrl": "https://commons.wikimedia.org"
         }
       ]
     },
@@ -3058,34 +3058,34 @@ window.TESLA_DATA = {
       "category": "Charging",
       "tagline": "Independent enquiry listing",
       "detail": "Indicative catalogue entry only. This is not confirmation of Tesla-manufactured stock, seller ownership, compatibility, installation, or availability. Request a written quote and verify all specifications before purchase.",
-      "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Tesla%20Supercharger%20station.jpg",
-      "imageAlt": "Charging station network setup — illustrative category photo",
+      "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Tesla-type-2-supercharger-outlet-1008.jpg",
+      "imageAlt": "Charging station network setup — illustrative category photograph",
       "priceLabel": "Request quote",
       "supplierType": "Independent enquiry / service listing",
       "gallery": [
         {
-          "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Tesla%20Supercharger%20station.jpg",
-          "label": "Charging station",
-          "credit": "Illustrative category photograph; see source page for reuse terms",
-          "licenseUrl": "https://commons.wikimedia.org/wiki/Category:Charging"
+          "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Tesla-type-2-supercharger-outlet-1008.jpg",
+          "label": "Tesla charging connector",
+          "credit": "Real illustrative photograph; attribution and reuse terms on source page",
+          "licenseUrl": "https://commons.wikimedia.org"
         },
         {
-          "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Tesla%20Supercharger%20in%20use.jpg",
-          "label": "Vehicle charging",
-          "credit": "Illustrative category photograph; see source page for reuse terms",
-          "licenseUrl": "https://commons.wikimedia.org/wiki/Category:Charging"
+          "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Tesla%20Wall%20Connector.jpg",
+          "label": "Home wall connector",
+          "credit": "Real illustrative photograph; attribution and reuse terms on source page",
+          "licenseUrl": "https://commons.wikimedia.org"
         },
         {
-          "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Tesla%20charging%20connector.jpg",
-          "label": "Charging connector",
-          "credit": "Illustrative category photograph; see source page for reuse terms",
-          "licenseUrl": "https://commons.wikimedia.org/wiki/Category:Charging"
+          "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Tesla-type-2-supercharger-outlet-1004.jpg",
+          "label": "Charging plug detail",
+          "credit": "Real illustrative photograph; attribution and reuse terms on source page",
+          "licenseUrl": "https://commons.wikimedia.org"
         },
         {
-          "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Tesla%20Supercharger%20cable.jpg",
-          "label": "Charging cable",
-          "credit": "Illustrative category photograph; see source page for reuse terms",
-          "licenseUrl": "https://commons.wikimedia.org/wiki/Category:Charging"
+          "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Tesla%20Wall%20Connector%20charge%20point%20at%20Wagga%20Wagga%20Airport.jpg",
+          "label": "Installed wall connector",
+          "credit": "Real illustrative photograph; attribution and reuse terms on source page",
+          "licenseUrl": "https://commons.wikimedia.org"
         }
       ]
     },
@@ -3095,34 +3095,34 @@ window.TESLA_DATA = {
       "category": "Charging",
       "tagline": "Independent enquiry listing",
       "detail": "Indicative catalogue entry only. This is not confirmation of Tesla-manufactured stock, seller ownership, compatibility, installation, or availability. Request a written quote and verify all specifications before purchase.",
-      "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Tesla%20Supercharger%20station.jpg",
-      "imageAlt": "Charging station maintenance visit — illustrative category photo",
+      "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Tesla-type-2-supercharger-outlet-1008.jpg",
+      "imageAlt": "Charging station maintenance visit — illustrative category photograph",
       "priceLabel": "Request quote",
       "supplierType": "Independent enquiry / service listing",
       "gallery": [
         {
-          "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Tesla%20Supercharger%20station.jpg",
-          "label": "Charging station",
-          "credit": "Illustrative category photograph; see source page for reuse terms",
-          "licenseUrl": "https://commons.wikimedia.org/wiki/Category:Charging"
+          "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Tesla-type-2-supercharger-outlet-1008.jpg",
+          "label": "Tesla charging connector",
+          "credit": "Real illustrative photograph; attribution and reuse terms on source page",
+          "licenseUrl": "https://commons.wikimedia.org"
         },
         {
-          "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Tesla%20Supercharger%20in%20use.jpg",
-          "label": "Vehicle charging",
-          "credit": "Illustrative category photograph; see source page for reuse terms",
-          "licenseUrl": "https://commons.wikimedia.org/wiki/Category:Charging"
+          "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Tesla%20Wall%20Connector.jpg",
+          "label": "Home wall connector",
+          "credit": "Real illustrative photograph; attribution and reuse terms on source page",
+          "licenseUrl": "https://commons.wikimedia.org"
         },
         {
-          "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Tesla%20charging%20connector.jpg",
-          "label": "Charging connector",
-          "credit": "Illustrative category photograph; see source page for reuse terms",
-          "licenseUrl": "https://commons.wikimedia.org/wiki/Category:Charging"
+          "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Tesla-type-2-supercharger-outlet-1004.jpg",
+          "label": "Charging plug detail",
+          "credit": "Real illustrative photograph; attribution and reuse terms on source page",
+          "licenseUrl": "https://commons.wikimedia.org"
         },
         {
-          "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Tesla%20Supercharger%20cable.jpg",
-          "label": "Charging cable",
-          "credit": "Illustrative category photograph; see source page for reuse terms",
-          "licenseUrl": "https://commons.wikimedia.org/wiki/Category:Charging"
+          "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Tesla%20Wall%20Connector%20charge%20point%20at%20Wagga%20Wagga%20Airport.jpg",
+          "label": "Installed wall connector",
+          "credit": "Real illustrative photograph; attribution and reuse terms on source page",
+          "licenseUrl": "https://commons.wikimedia.org"
         }
       ]
     },
@@ -3132,34 +3132,34 @@ window.TESLA_DATA = {
       "category": "Charging",
       "tagline": "Independent enquiry listing",
       "detail": "Indicative catalogue entry only. This is not confirmation of Tesla-manufactured stock, seller ownership, compatibility, installation, or availability. Request a written quote and verify all specifications before purchase.",
-      "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Tesla%20Supercharger%20station.jpg",
-      "imageAlt": "Charging connector inspection — illustrative category photo",
+      "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Tesla-type-2-supercharger-outlet-1008.jpg",
+      "imageAlt": "Charging connector inspection — illustrative category photograph",
       "priceLabel": "Request quote",
       "supplierType": "Independent enquiry / service listing",
       "gallery": [
         {
-          "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Tesla%20Supercharger%20station.jpg",
-          "label": "Charging station",
-          "credit": "Illustrative category photograph; see source page for reuse terms",
-          "licenseUrl": "https://commons.wikimedia.org/wiki/Category:Charging"
+          "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Tesla-type-2-supercharger-outlet-1008.jpg",
+          "label": "Tesla charging connector",
+          "credit": "Real illustrative photograph; attribution and reuse terms on source page",
+          "licenseUrl": "https://commons.wikimedia.org"
         },
         {
-          "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Tesla%20Supercharger%20in%20use.jpg",
-          "label": "Vehicle charging",
-          "credit": "Illustrative category photograph; see source page for reuse terms",
-          "licenseUrl": "https://commons.wikimedia.org/wiki/Category:Charging"
+          "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Tesla%20Wall%20Connector.jpg",
+          "label": "Home wall connector",
+          "credit": "Real illustrative photograph; attribution and reuse terms on source page",
+          "licenseUrl": "https://commons.wikimedia.org"
         },
         {
-          "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Tesla%20charging%20connector.jpg",
-          "label": "Charging connector",
-          "credit": "Illustrative category photograph; see source page for reuse terms",
-          "licenseUrl": "https://commons.wikimedia.org/wiki/Category:Charging"
+          "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Tesla-type-2-supercharger-outlet-1004.jpg",
+          "label": "Charging plug detail",
+          "credit": "Real illustrative photograph; attribution and reuse terms on source page",
+          "licenseUrl": "https://commons.wikimedia.org"
         },
         {
-          "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Tesla%20Supercharger%20cable.jpg",
-          "label": "Charging cable",
-          "credit": "Illustrative category photograph; see source page for reuse terms",
-          "licenseUrl": "https://commons.wikimedia.org/wiki/Category:Charging"
+          "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Tesla%20Wall%20Connector%20charge%20point%20at%20Wagga%20Wagga%20Airport.jpg",
+          "label": "Installed wall connector",
+          "credit": "Real illustrative photograph; attribution and reuse terms on source page",
+          "licenseUrl": "https://commons.wikimedia.org"
         }
       ]
     },
@@ -3169,34 +3169,34 @@ window.TESLA_DATA = {
       "category": "Charging",
       "tagline": "Independent enquiry listing",
       "detail": "Indicative catalogue entry only. This is not confirmation of Tesla-manufactured stock, seller ownership, compatibility, installation, or availability. Request a written quote and verify all specifications before purchase.",
-      "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Tesla%20Supercharger%20station.jpg",
-      "imageAlt": "Charging cable safety inspection — illustrative category photo",
+      "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Tesla-type-2-supercharger-outlet-1008.jpg",
+      "imageAlt": "Charging cable safety inspection — illustrative category photograph",
       "priceLabel": "Request quote",
       "supplierType": "Independent enquiry / service listing",
       "gallery": [
         {
-          "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Tesla%20Supercharger%20station.jpg",
-          "label": "Charging station",
-          "credit": "Illustrative category photograph; see source page for reuse terms",
-          "licenseUrl": "https://commons.wikimedia.org/wiki/Category:Charging"
+          "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Tesla-type-2-supercharger-outlet-1008.jpg",
+          "label": "Tesla charging connector",
+          "credit": "Real illustrative photograph; attribution and reuse terms on source page",
+          "licenseUrl": "https://commons.wikimedia.org"
         },
         {
-          "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Tesla%20Supercharger%20in%20use.jpg",
-          "label": "Vehicle charging",
-          "credit": "Illustrative category photograph; see source page for reuse terms",
-          "licenseUrl": "https://commons.wikimedia.org/wiki/Category:Charging"
+          "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Tesla%20Wall%20Connector.jpg",
+          "label": "Home wall connector",
+          "credit": "Real illustrative photograph; attribution and reuse terms on source page",
+          "licenseUrl": "https://commons.wikimedia.org"
         },
         {
-          "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Tesla%20charging%20connector.jpg",
-          "label": "Charging connector",
-          "credit": "Illustrative category photograph; see source page for reuse terms",
-          "licenseUrl": "https://commons.wikimedia.org/wiki/Category:Charging"
+          "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Tesla-type-2-supercharger-outlet-1004.jpg",
+          "label": "Charging plug detail",
+          "credit": "Real illustrative photograph; attribution and reuse terms on source page",
+          "licenseUrl": "https://commons.wikimedia.org"
         },
         {
-          "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Tesla%20Supercharger%20cable.jpg",
-          "label": "Charging cable",
-          "credit": "Illustrative category photograph; see source page for reuse terms",
-          "licenseUrl": "https://commons.wikimedia.org/wiki/Category:Charging"
+          "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Tesla%20Wall%20Connector%20charge%20point%20at%20Wagga%20Wagga%20Airport.jpg",
+          "label": "Installed wall connector",
+          "credit": "Real illustrative photograph; attribution and reuse terms on source page",
+          "licenseUrl": "https://commons.wikimedia.org"
         }
       ]
     },
@@ -3206,34 +3206,34 @@ window.TESLA_DATA = {
       "category": "Charging",
       "tagline": "Independent enquiry listing",
       "detail": "Indicative catalogue entry only. This is not confirmation of Tesla-manufactured stock, seller ownership, compatibility, installation, or availability. Request a written quote and verify all specifications before purchase.",
-      "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Tesla%20Supercharger%20station.jpg",
-      "imageAlt": "Home charging usage assessment — illustrative category photo",
+      "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Tesla-type-2-supercharger-outlet-1008.jpg",
+      "imageAlt": "Home charging usage assessment — illustrative category photograph",
       "priceLabel": "Request quote",
       "supplierType": "Independent enquiry / service listing",
       "gallery": [
         {
-          "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Tesla%20Supercharger%20station.jpg",
-          "label": "Charging station",
-          "credit": "Illustrative category photograph; see source page for reuse terms",
-          "licenseUrl": "https://commons.wikimedia.org/wiki/Category:Charging"
+          "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Tesla-type-2-supercharger-outlet-1008.jpg",
+          "label": "Tesla charging connector",
+          "credit": "Real illustrative photograph; attribution and reuse terms on source page",
+          "licenseUrl": "https://commons.wikimedia.org"
         },
         {
-          "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Tesla%20Supercharger%20in%20use.jpg",
-          "label": "Vehicle charging",
-          "credit": "Illustrative category photograph; see source page for reuse terms",
-          "licenseUrl": "https://commons.wikimedia.org/wiki/Category:Charging"
+          "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Tesla%20Wall%20Connector.jpg",
+          "label": "Home wall connector",
+          "credit": "Real illustrative photograph; attribution and reuse terms on source page",
+          "licenseUrl": "https://commons.wikimedia.org"
         },
         {
-          "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Tesla%20charging%20connector.jpg",
-          "label": "Charging connector",
-          "credit": "Illustrative category photograph; see source page for reuse terms",
-          "licenseUrl": "https://commons.wikimedia.org/wiki/Category:Charging"
+          "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Tesla-type-2-supercharger-outlet-1004.jpg",
+          "label": "Charging plug detail",
+          "credit": "Real illustrative photograph; attribution and reuse terms on source page",
+          "licenseUrl": "https://commons.wikimedia.org"
         },
         {
-          "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Tesla%20Supercharger%20cable.jpg",
-          "label": "Charging cable",
-          "credit": "Illustrative category photograph; see source page for reuse terms",
-          "licenseUrl": "https://commons.wikimedia.org/wiki/Category:Charging"
+          "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Tesla%20Wall%20Connector%20charge%20point%20at%20Wagga%20Wagga%20Airport.jpg",
+          "label": "Installed wall connector",
+          "credit": "Real illustrative photograph; attribution and reuse terms on source page",
+          "licenseUrl": "https://commons.wikimedia.org"
         }
       ]
     },
@@ -3243,34 +3243,34 @@ window.TESLA_DATA = {
       "category": "Charging",
       "tagline": "Independent enquiry listing",
       "detail": "Indicative catalogue entry only. This is not confirmation of Tesla-manufactured stock, seller ownership, compatibility, installation, or availability. Request a written quote and verify all specifications before purchase.",
-      "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Tesla%20Supercharger%20station.jpg",
-      "imageAlt": "Solar-linked EV charging consultation — illustrative category photo",
+      "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Tesla-type-2-supercharger-outlet-1008.jpg",
+      "imageAlt": "Solar-linked EV charging consultation — illustrative category photograph",
       "priceLabel": "Request quote",
       "supplierType": "Independent enquiry / service listing",
       "gallery": [
         {
-          "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Tesla%20Supercharger%20station.jpg",
-          "label": "Charging station",
-          "credit": "Illustrative category photograph; see source page for reuse terms",
-          "licenseUrl": "https://commons.wikimedia.org/wiki/Category:Charging"
+          "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Tesla-type-2-supercharger-outlet-1008.jpg",
+          "label": "Tesla charging connector",
+          "credit": "Real illustrative photograph; attribution and reuse terms on source page",
+          "licenseUrl": "https://commons.wikimedia.org"
         },
         {
-          "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Tesla%20Supercharger%20in%20use.jpg",
-          "label": "Vehicle charging",
-          "credit": "Illustrative category photograph; see source page for reuse terms",
-          "licenseUrl": "https://commons.wikimedia.org/wiki/Category:Charging"
+          "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Tesla%20Wall%20Connector.jpg",
+          "label": "Home wall connector",
+          "credit": "Real illustrative photograph; attribution and reuse terms on source page",
+          "licenseUrl": "https://commons.wikimedia.org"
         },
         {
-          "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Tesla%20charging%20connector.jpg",
-          "label": "Charging connector",
-          "credit": "Illustrative category photograph; see source page for reuse terms",
-          "licenseUrl": "https://commons.wikimedia.org/wiki/Category:Charging"
+          "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Tesla-type-2-supercharger-outlet-1004.jpg",
+          "label": "Charging plug detail",
+          "credit": "Real illustrative photograph; attribution and reuse terms on source page",
+          "licenseUrl": "https://commons.wikimedia.org"
         },
         {
-          "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Tesla%20Supercharger%20cable.jpg",
-          "label": "Charging cable",
-          "credit": "Illustrative category photograph; see source page for reuse terms",
-          "licenseUrl": "https://commons.wikimedia.org/wiki/Category:Charging"
+          "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Tesla%20Wall%20Connector%20charge%20point%20at%20Wagga%20Wagga%20Airport.jpg",
+          "label": "Installed wall connector",
+          "credit": "Real illustrative photograph; attribution and reuse terms on source page",
+          "licenseUrl": "https://commons.wikimedia.org"
         }
       ]
     },
@@ -3280,34 +3280,34 @@ window.TESLA_DATA = {
       "category": "Charging",
       "tagline": "Independent enquiry listing",
       "detail": "Indicative catalogue entry only. This is not confirmation of Tesla-manufactured stock, seller ownership, compatibility, installation, or availability. Request a written quote and verify all specifications before purchase.",
-      "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Tesla%20Supercharger%20station.jpg",
-      "imageAlt": "Off-peak charging setup — illustrative category photo",
+      "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Tesla-type-2-supercharger-outlet-1008.jpg",
+      "imageAlt": "Off-peak charging setup — illustrative category photograph",
       "priceLabel": "Request quote",
       "supplierType": "Independent enquiry / service listing",
       "gallery": [
         {
-          "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Tesla%20Supercharger%20station.jpg",
-          "label": "Charging station",
-          "credit": "Illustrative category photograph; see source page for reuse terms",
-          "licenseUrl": "https://commons.wikimedia.org/wiki/Category:Charging"
+          "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Tesla-type-2-supercharger-outlet-1008.jpg",
+          "label": "Tesla charging connector",
+          "credit": "Real illustrative photograph; attribution and reuse terms on source page",
+          "licenseUrl": "https://commons.wikimedia.org"
         },
         {
-          "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Tesla%20Supercharger%20in%20use.jpg",
-          "label": "Vehicle charging",
-          "credit": "Illustrative category photograph; see source page for reuse terms",
-          "licenseUrl": "https://commons.wikimedia.org/wiki/Category:Charging"
+          "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Tesla%20Wall%20Connector.jpg",
+          "label": "Home wall connector",
+          "credit": "Real illustrative photograph; attribution and reuse terms on source page",
+          "licenseUrl": "https://commons.wikimedia.org"
         },
         {
-          "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Tesla%20charging%20connector.jpg",
-          "label": "Charging connector",
-          "credit": "Illustrative category photograph; see source page for reuse terms",
-          "licenseUrl": "https://commons.wikimedia.org/wiki/Category:Charging"
+          "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Tesla-type-2-supercharger-outlet-1004.jpg",
+          "label": "Charging plug detail",
+          "credit": "Real illustrative photograph; attribution and reuse terms on source page",
+          "licenseUrl": "https://commons.wikimedia.org"
         },
         {
-          "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Tesla%20Supercharger%20cable.jpg",
-          "label": "Charging cable",
-          "credit": "Illustrative category photograph; see source page for reuse terms",
-          "licenseUrl": "https://commons.wikimedia.org/wiki/Category:Charging"
+          "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Tesla%20Wall%20Connector%20charge%20point%20at%20Wagga%20Wagga%20Airport.jpg",
+          "label": "Installed wall connector",
+          "credit": "Real illustrative photograph; attribution and reuse terms on source page",
+          "licenseUrl": "https://commons.wikimedia.org"
         }
       ]
     },
@@ -3317,34 +3317,34 @@ window.TESLA_DATA = {
       "category": "Charging",
       "tagline": "Independent enquiry listing",
       "detail": "Indicative catalogue entry only. This is not confirmation of Tesla-manufactured stock, seller ownership, compatibility, installation, or availability. Request a written quote and verify all specifications before purchase.",
-      "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Tesla%20Supercharger%20station.jpg",
-      "imageAlt": "Backup power charging consultation — illustrative category photo",
+      "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Tesla-type-2-supercharger-outlet-1008.jpg",
+      "imageAlt": "Backup power charging consultation — illustrative category photograph",
       "priceLabel": "Request quote",
       "supplierType": "Independent enquiry / service listing",
       "gallery": [
         {
-          "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Tesla%20Supercharger%20station.jpg",
-          "label": "Charging station",
-          "credit": "Illustrative category photograph; see source page for reuse terms",
-          "licenseUrl": "https://commons.wikimedia.org/wiki/Category:Charging"
+          "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Tesla-type-2-supercharger-outlet-1008.jpg",
+          "label": "Tesla charging connector",
+          "credit": "Real illustrative photograph; attribution and reuse terms on source page",
+          "licenseUrl": "https://commons.wikimedia.org"
         },
         {
-          "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Tesla%20Supercharger%20in%20use.jpg",
-          "label": "Vehicle charging",
-          "credit": "Illustrative category photograph; see source page for reuse terms",
-          "licenseUrl": "https://commons.wikimedia.org/wiki/Category:Charging"
+          "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Tesla%20Wall%20Connector.jpg",
+          "label": "Home wall connector",
+          "credit": "Real illustrative photograph; attribution and reuse terms on source page",
+          "licenseUrl": "https://commons.wikimedia.org"
         },
         {
-          "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Tesla%20charging%20connector.jpg",
-          "label": "Charging connector",
-          "credit": "Illustrative category photograph; see source page for reuse terms",
-          "licenseUrl": "https://commons.wikimedia.org/wiki/Category:Charging"
+          "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Tesla-type-2-supercharger-outlet-1004.jpg",
+          "label": "Charging plug detail",
+          "credit": "Real illustrative photograph; attribution and reuse terms on source page",
+          "licenseUrl": "https://commons.wikimedia.org"
         },
         {
-          "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Tesla%20Supercharger%20cable.jpg",
-          "label": "Charging cable",
-          "credit": "Illustrative category photograph; see source page for reuse terms",
-          "licenseUrl": "https://commons.wikimedia.org/wiki/Category:Charging"
+          "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Tesla%20Wall%20Connector%20charge%20point%20at%20Wagga%20Wagga%20Airport.jpg",
+          "label": "Installed wall connector",
+          "credit": "Real illustrative photograph; attribution and reuse terms on source page",
+          "licenseUrl": "https://commons.wikimedia.org"
         }
       ]
     },
@@ -3354,34 +3354,34 @@ window.TESLA_DATA = {
       "category": "Charging",
       "tagline": "Independent enquiry listing",
       "detail": "Indicative catalogue entry only. This is not confirmation of Tesla-manufactured stock, seller ownership, compatibility, installation, or availability. Request a written quote and verify all specifications before purchase.",
-      "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Tesla%20Supercharger%20station.jpg",
-      "imageAlt": "EV charger commissioning service — illustrative category photo",
+      "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Tesla-type-2-supercharger-outlet-1008.jpg",
+      "imageAlt": "EV charger commissioning service — illustrative category photograph",
       "priceLabel": "Request quote",
       "supplierType": "Independent enquiry / service listing",
       "gallery": [
         {
-          "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Tesla%20Supercharger%20station.jpg",
-          "label": "Charging station",
-          "credit": "Illustrative category photograph; see source page for reuse terms",
-          "licenseUrl": "https://commons.wikimedia.org/wiki/Category:Charging"
+          "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Tesla-type-2-supercharger-outlet-1008.jpg",
+          "label": "Tesla charging connector",
+          "credit": "Real illustrative photograph; attribution and reuse terms on source page",
+          "licenseUrl": "https://commons.wikimedia.org"
         },
         {
-          "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Tesla%20Supercharger%20in%20use.jpg",
-          "label": "Vehicle charging",
-          "credit": "Illustrative category photograph; see source page for reuse terms",
-          "licenseUrl": "https://commons.wikimedia.org/wiki/Category:Charging"
+          "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Tesla%20Wall%20Connector.jpg",
+          "label": "Home wall connector",
+          "credit": "Real illustrative photograph; attribution and reuse terms on source page",
+          "licenseUrl": "https://commons.wikimedia.org"
         },
         {
-          "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Tesla%20charging%20connector.jpg",
-          "label": "Charging connector",
-          "credit": "Illustrative category photograph; see source page for reuse terms",
-          "licenseUrl": "https://commons.wikimedia.org/wiki/Category:Charging"
+          "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Tesla-type-2-supercharger-outlet-1004.jpg",
+          "label": "Charging plug detail",
+          "credit": "Real illustrative photograph; attribution and reuse terms on source page",
+          "licenseUrl": "https://commons.wikimedia.org"
         },
         {
-          "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Tesla%20Supercharger%20cable.jpg",
-          "label": "Charging cable",
-          "credit": "Illustrative category photograph; see source page for reuse terms",
-          "licenseUrl": "https://commons.wikimedia.org/wiki/Category:Charging"
+          "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Tesla%20Wall%20Connector%20charge%20point%20at%20Wagga%20Wagga%20Airport.jpg",
+          "label": "Installed wall connector",
+          "credit": "Real illustrative photograph; attribution and reuse terms on source page",
+          "licenseUrl": "https://commons.wikimedia.org"
         }
       ]
     },
@@ -3392,33 +3392,33 @@ window.TESLA_DATA = {
       "tagline": "Independent enquiry listing",
       "detail": "Indicative catalogue entry only. This is not confirmation of Tesla-manufactured stock, seller ownership, compatibility, installation, or availability. Request a written quote and verify all specifications before purchase.",
       "image": "https://images.unsplash.com/photo-1509391366360-2e959784a276?auto=format&fit=crop&w=1200&q=85",
-      "imageAlt": "Residential solar panel array assessment — illustrative category photo",
+      "imageAlt": "Residential solar panel array assessment — illustrative category photograph",
       "priceLabel": "Request quote",
       "supplierType": "Independent enquiry / service listing",
       "gallery": [
         {
           "src": "https://images.unsplash.com/photo-1509391366360-2e959784a276?auto=format&fit=crop&w=1200&q=85",
           "label": "Solar panels",
-          "credit": "Illustrative category photograph; see source page for reuse terms",
+          "credit": "Real illustrative photograph; attribution and reuse terms on source page",
           "licenseUrl": "https://unsplash.com/license"
         },
         {
           "src": "https://images.unsplash.com/photo-1497440001374-f26997328c1b?auto=format&fit=crop&w=1200&q=85",
           "label": "Solar roof",
-          "credit": "Illustrative category photograph; see source page for reuse terms",
+          "credit": "Real illustrative photograph; attribution and reuse terms on source page",
           "licenseUrl": "https://unsplash.com/license"
         },
         {
-          "src": "https://images.unsplash.com/photo-1508514177221-188b1cf16e9d?auto=format&fit=crop&w=1200&q=85",
-          "label": "Solar installation",
-          "credit": "Illustrative category photograph; see source page for reuse terms",
-          "licenseUrl": "https://unsplash.com/license"
+          "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Household%20solar%20energy%20storage%20system.jpg",
+          "label": "Home energy storage",
+          "credit": "Real illustrative photograph; attribution and reuse terms on source page",
+          "licenseUrl": "https://commons.wikimedia.org"
         },
         {
-          "src": "https://images.unsplash.com/photo-1473341304170-971c3d3e6e3e?auto=format&fit=crop&w=1200&q=85",
-          "label": "Energy equipment",
-          "credit": "Illustrative category photograph; see source page for reuse terms",
-          "licenseUrl": "https://unsplash.com/license"
+          "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Tesla%20Powerwall%20in%20Kenya.jpg",
+          "label": "Tesla Powerwall installation",
+          "credit": "Real illustrative photograph; attribution and reuse terms on source page",
+          "licenseUrl": "https://commons.wikimedia.org"
         }
       ]
     },
@@ -3429,33 +3429,33 @@ window.TESLA_DATA = {
       "tagline": "Independent enquiry listing",
       "detail": "Indicative catalogue entry only. This is not confirmation of Tesla-manufactured stock, seller ownership, compatibility, installation, or availability. Request a written quote and verify all specifications before purchase.",
       "image": "https://images.unsplash.com/photo-1509391366360-2e959784a276?auto=format&fit=crop&w=1200&q=85",
-      "imageAlt": "High-efficiency rooftop solar module — illustrative category photo",
+      "imageAlt": "High-efficiency rooftop solar module — illustrative category photograph",
       "priceLabel": "Request quote",
       "supplierType": "Independent enquiry / service listing",
       "gallery": [
         {
           "src": "https://images.unsplash.com/photo-1509391366360-2e959784a276?auto=format&fit=crop&w=1200&q=85",
           "label": "Solar panels",
-          "credit": "Illustrative category photograph; see source page for reuse terms",
+          "credit": "Real illustrative photograph; attribution and reuse terms on source page",
           "licenseUrl": "https://unsplash.com/license"
         },
         {
           "src": "https://images.unsplash.com/photo-1497440001374-f26997328c1b?auto=format&fit=crop&w=1200&q=85",
           "label": "Solar roof",
-          "credit": "Illustrative category photograph; see source page for reuse terms",
+          "credit": "Real illustrative photograph; attribution and reuse terms on source page",
           "licenseUrl": "https://unsplash.com/license"
         },
         {
-          "src": "https://images.unsplash.com/photo-1508514177221-188b1cf16e9d?auto=format&fit=crop&w=1200&q=85",
-          "label": "Solar installation",
-          "credit": "Illustrative category photograph; see source page for reuse terms",
-          "licenseUrl": "https://unsplash.com/license"
+          "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Household%20solar%20energy%20storage%20system.jpg",
+          "label": "Home energy storage",
+          "credit": "Real illustrative photograph; attribution and reuse terms on source page",
+          "licenseUrl": "https://commons.wikimedia.org"
         },
         {
-          "src": "https://images.unsplash.com/photo-1473341304170-971c3d3e6e3e?auto=format&fit=crop&w=1200&q=85",
-          "label": "Energy equipment",
-          "credit": "Illustrative category photograph; see source page for reuse terms",
-          "licenseUrl": "https://unsplash.com/license"
+          "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Tesla%20Powerwall%20in%20Kenya.jpg",
+          "label": "Tesla Powerwall installation",
+          "credit": "Real illustrative photograph; attribution and reuse terms on source page",
+          "licenseUrl": "https://commons.wikimedia.org"
         }
       ]
     },
@@ -3466,33 +3466,33 @@ window.TESLA_DATA = {
       "tagline": "Independent enquiry listing",
       "detail": "Indicative catalogue entry only. This is not confirmation of Tesla-manufactured stock, seller ownership, compatibility, installation, or availability. Request a written quote and verify all specifications before purchase.",
       "image": "https://images.unsplash.com/photo-1509391366360-2e959784a276?auto=format&fit=crop&w=1200&q=85",
-      "imageAlt": "Black-frame solar module — illustrative category photo",
+      "imageAlt": "Black-frame solar module — illustrative category photograph",
       "priceLabel": "Request quote",
       "supplierType": "Independent enquiry / service listing",
       "gallery": [
         {
           "src": "https://images.unsplash.com/photo-1509391366360-2e959784a276?auto=format&fit=crop&w=1200&q=85",
           "label": "Solar panels",
-          "credit": "Illustrative category photograph; see source page for reuse terms",
+          "credit": "Real illustrative photograph; attribution and reuse terms on source page",
           "licenseUrl": "https://unsplash.com/license"
         },
         {
           "src": "https://images.unsplash.com/photo-1497440001374-f26997328c1b?auto=format&fit=crop&w=1200&q=85",
           "label": "Solar roof",
-          "credit": "Illustrative category photograph; see source page for reuse terms",
+          "credit": "Real illustrative photograph; attribution and reuse terms on source page",
           "licenseUrl": "https://unsplash.com/license"
         },
         {
-          "src": "https://images.unsplash.com/photo-1508514177221-188b1cf16e9d?auto=format&fit=crop&w=1200&q=85",
-          "label": "Solar installation",
-          "credit": "Illustrative category photograph; see source page for reuse terms",
-          "licenseUrl": "https://unsplash.com/license"
+          "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Household%20solar%20energy%20storage%20system.jpg",
+          "label": "Home energy storage",
+          "credit": "Real illustrative photograph; attribution and reuse terms on source page",
+          "licenseUrl": "https://commons.wikimedia.org"
         },
         {
-          "src": "https://images.unsplash.com/photo-1473341304170-971c3d3e6e3e?auto=format&fit=crop&w=1200&q=85",
-          "label": "Energy equipment",
-          "credit": "Illustrative category photograph; see source page for reuse terms",
-          "licenseUrl": "https://unsplash.com/license"
+          "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Tesla%20Powerwall%20in%20Kenya.jpg",
+          "label": "Tesla Powerwall installation",
+          "credit": "Real illustrative photograph; attribution and reuse terms on source page",
+          "licenseUrl": "https://commons.wikimedia.org"
         }
       ]
     },
@@ -3503,33 +3503,33 @@ window.TESLA_DATA = {
       "tagline": "Independent enquiry listing",
       "detail": "Indicative catalogue entry only. This is not confirmation of Tesla-manufactured stock, seller ownership, compatibility, installation, or availability. Request a written quote and verify all specifications before purchase.",
       "image": "https://images.unsplash.com/photo-1509391366360-2e959784a276?auto=format&fit=crop&w=1200&q=85",
-      "imageAlt": "Solar inverter consultation — illustrative category photo",
+      "imageAlt": "Solar inverter consultation — illustrative category photograph",
       "priceLabel": "Request quote",
       "supplierType": "Independent enquiry / service listing",
       "gallery": [
         {
           "src": "https://images.unsplash.com/photo-1509391366360-2e959784a276?auto=format&fit=crop&w=1200&q=85",
           "label": "Solar panels",
-          "credit": "Illustrative category photograph; see source page for reuse terms",
+          "credit": "Real illustrative photograph; attribution and reuse terms on source page",
           "licenseUrl": "https://unsplash.com/license"
         },
         {
           "src": "https://images.unsplash.com/photo-1497440001374-f26997328c1b?auto=format&fit=crop&w=1200&q=85",
           "label": "Solar roof",
-          "credit": "Illustrative category photograph; see source page for reuse terms",
+          "credit": "Real illustrative photograph; attribution and reuse terms on source page",
           "licenseUrl": "https://unsplash.com/license"
         },
         {
-          "src": "https://images.unsplash.com/photo-1508514177221-188b1cf16e9d?auto=format&fit=crop&w=1200&q=85",
-          "label": "Solar installation",
-          "credit": "Illustrative category photograph; see source page for reuse terms",
-          "licenseUrl": "https://unsplash.com/license"
+          "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Household%20solar%20energy%20storage%20system.jpg",
+          "label": "Home energy storage",
+          "credit": "Real illustrative photograph; attribution and reuse terms on source page",
+          "licenseUrl": "https://commons.wikimedia.org"
         },
         {
-          "src": "https://images.unsplash.com/photo-1473341304170-971c3d3e6e3e?auto=format&fit=crop&w=1200&q=85",
-          "label": "Energy equipment",
-          "credit": "Illustrative category photograph; see source page for reuse terms",
-          "licenseUrl": "https://unsplash.com/license"
+          "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Tesla%20Powerwall%20in%20Kenya.jpg",
+          "label": "Tesla Powerwall installation",
+          "credit": "Real illustrative photograph; attribution and reuse terms on source page",
+          "licenseUrl": "https://commons.wikimedia.org"
         }
       ]
     },
@@ -3540,33 +3540,33 @@ window.TESLA_DATA = {
       "tagline": "Independent enquiry listing",
       "detail": "Indicative catalogue entry only. This is not confirmation of Tesla-manufactured stock, seller ownership, compatibility, installation, or availability. Request a written quote and verify all specifications before purchase.",
       "image": "https://images.unsplash.com/photo-1509391366360-2e959784a276?auto=format&fit=crop&w=1200&q=85",
-      "imageAlt": "Microinverter system assessment — illustrative category photo",
+      "imageAlt": "Microinverter system assessment — illustrative category photograph",
       "priceLabel": "Request quote",
       "supplierType": "Independent enquiry / service listing",
       "gallery": [
         {
           "src": "https://images.unsplash.com/photo-1509391366360-2e959784a276?auto=format&fit=crop&w=1200&q=85",
           "label": "Solar panels",
-          "credit": "Illustrative category photograph; see source page for reuse terms",
+          "credit": "Real illustrative photograph; attribution and reuse terms on source page",
           "licenseUrl": "https://unsplash.com/license"
         },
         {
           "src": "https://images.unsplash.com/photo-1497440001374-f26997328c1b?auto=format&fit=crop&w=1200&q=85",
           "label": "Solar roof",
-          "credit": "Illustrative category photograph; see source page for reuse terms",
+          "credit": "Real illustrative photograph; attribution and reuse terms on source page",
           "licenseUrl": "https://unsplash.com/license"
         },
         {
-          "src": "https://images.unsplash.com/photo-1508514177221-188b1cf16e9d?auto=format&fit=crop&w=1200&q=85",
-          "label": "Solar installation",
-          "credit": "Illustrative category photograph; see source page for reuse terms",
-          "licenseUrl": "https://unsplash.com/license"
+          "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Household%20solar%20energy%20storage%20system.jpg",
+          "label": "Home energy storage",
+          "credit": "Real illustrative photograph; attribution and reuse terms on source page",
+          "licenseUrl": "https://commons.wikimedia.org"
         },
         {
-          "src": "https://images.unsplash.com/photo-1473341304170-971c3d3e6e3e?auto=format&fit=crop&w=1200&q=85",
-          "label": "Energy equipment",
-          "credit": "Illustrative category photograph; see source page for reuse terms",
-          "licenseUrl": "https://unsplash.com/license"
+          "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Tesla%20Powerwall%20in%20Kenya.jpg",
+          "label": "Tesla Powerwall installation",
+          "credit": "Real illustrative photograph; attribution and reuse terms on source page",
+          "licenseUrl": "https://commons.wikimedia.org"
         }
       ]
     },
@@ -3577,33 +3577,33 @@ window.TESLA_DATA = {
       "tagline": "Independent enquiry listing",
       "detail": "Indicative catalogue entry only. This is not confirmation of Tesla-manufactured stock, seller ownership, compatibility, installation, or availability. Request a written quote and verify all specifications before purchase.",
       "image": "https://images.unsplash.com/photo-1509391366360-2e959784a276?auto=format&fit=crop&w=1200&q=85",
-      "imageAlt": "Solar mounting rail kit — illustrative category photo",
+      "imageAlt": "Solar mounting rail kit — illustrative category photograph",
       "priceLabel": "Request quote",
       "supplierType": "Independent enquiry / service listing",
       "gallery": [
         {
           "src": "https://images.unsplash.com/photo-1509391366360-2e959784a276?auto=format&fit=crop&w=1200&q=85",
           "label": "Solar panels",
-          "credit": "Illustrative category photograph; see source page for reuse terms",
+          "credit": "Real illustrative photograph; attribution and reuse terms on source page",
           "licenseUrl": "https://unsplash.com/license"
         },
         {
           "src": "https://images.unsplash.com/photo-1497440001374-f26997328c1b?auto=format&fit=crop&w=1200&q=85",
           "label": "Solar roof",
-          "credit": "Illustrative category photograph; see source page for reuse terms",
+          "credit": "Real illustrative photograph; attribution and reuse terms on source page",
           "licenseUrl": "https://unsplash.com/license"
         },
         {
-          "src": "https://images.unsplash.com/photo-1508514177221-188b1cf16e9d?auto=format&fit=crop&w=1200&q=85",
-          "label": "Solar installation",
-          "credit": "Illustrative category photograph; see source page for reuse terms",
-          "licenseUrl": "https://unsplash.com/license"
+          "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Household%20solar%20energy%20storage%20system.jpg",
+          "label": "Home energy storage",
+          "credit": "Real illustrative photograph; attribution and reuse terms on source page",
+          "licenseUrl": "https://commons.wikimedia.org"
         },
         {
-          "src": "https://images.unsplash.com/photo-1473341304170-971c3d3e6e3e?auto=format&fit=crop&w=1200&q=85",
-          "label": "Energy equipment",
-          "credit": "Illustrative category photograph; see source page for reuse terms",
-          "licenseUrl": "https://unsplash.com/license"
+          "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Tesla%20Powerwall%20in%20Kenya.jpg",
+          "label": "Tesla Powerwall installation",
+          "credit": "Real illustrative photograph; attribution and reuse terms on source page",
+          "licenseUrl": "https://commons.wikimedia.org"
         }
       ]
     },
@@ -3614,33 +3614,33 @@ window.TESLA_DATA = {
       "tagline": "Independent enquiry listing",
       "detail": "Indicative catalogue entry only. This is not confirmation of Tesla-manufactured stock, seller ownership, compatibility, installation, or availability. Request a written quote and verify all specifications before purchase.",
       "image": "https://images.unsplash.com/photo-1509391366360-2e959784a276?auto=format&fit=crop&w=1200&q=85",
-      "imageAlt": "Roof attachment and flashing kit — illustrative category photo",
+      "imageAlt": "Roof attachment and flashing kit — illustrative category photograph",
       "priceLabel": "Request quote",
       "supplierType": "Independent enquiry / service listing",
       "gallery": [
         {
           "src": "https://images.unsplash.com/photo-1509391366360-2e959784a276?auto=format&fit=crop&w=1200&q=85",
           "label": "Solar panels",
-          "credit": "Illustrative category photograph; see source page for reuse terms",
+          "credit": "Real illustrative photograph; attribution and reuse terms on source page",
           "licenseUrl": "https://unsplash.com/license"
         },
         {
           "src": "https://images.unsplash.com/photo-1497440001374-f26997328c1b?auto=format&fit=crop&w=1200&q=85",
           "label": "Solar roof",
-          "credit": "Illustrative category photograph; see source page for reuse terms",
+          "credit": "Real illustrative photograph; attribution and reuse terms on source page",
           "licenseUrl": "https://unsplash.com/license"
         },
         {
-          "src": "https://images.unsplash.com/photo-1508514177221-188b1cf16e9d?auto=format&fit=crop&w=1200&q=85",
-          "label": "Solar installation",
-          "credit": "Illustrative category photograph; see source page for reuse terms",
-          "licenseUrl": "https://unsplash.com/license"
+          "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Household%20solar%20energy%20storage%20system.jpg",
+          "label": "Home energy storage",
+          "credit": "Real illustrative photograph; attribution and reuse terms on source page",
+          "licenseUrl": "https://commons.wikimedia.org"
         },
         {
-          "src": "https://images.unsplash.com/photo-1473341304170-971c3d3e6e3e?auto=format&fit=crop&w=1200&q=85",
-          "label": "Energy equipment",
-          "credit": "Illustrative category photograph; see source page for reuse terms",
-          "licenseUrl": "https://unsplash.com/license"
+          "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Tesla%20Powerwall%20in%20Kenya.jpg",
+          "label": "Tesla Powerwall installation",
+          "credit": "Real illustrative photograph; attribution and reuse terms on source page",
+          "licenseUrl": "https://commons.wikimedia.org"
         }
       ]
     },
@@ -3651,33 +3651,33 @@ window.TESLA_DATA = {
       "tagline": "Independent enquiry listing",
       "detail": "Indicative catalogue entry only. This is not confirmation of Tesla-manufactured stock, seller ownership, compatibility, installation, or availability. Request a written quote and verify all specifications before purchase.",
       "image": "https://images.unsplash.com/photo-1509391366360-2e959784a276?auto=format&fit=crop&w=1200&q=85",
-      "imageAlt": "Solar cable and connector kit — illustrative category photo",
+      "imageAlt": "Solar cable and connector kit — illustrative category photograph",
       "priceLabel": "Request quote",
       "supplierType": "Independent enquiry / service listing",
       "gallery": [
         {
           "src": "https://images.unsplash.com/photo-1509391366360-2e959784a276?auto=format&fit=crop&w=1200&q=85",
           "label": "Solar panels",
-          "credit": "Illustrative category photograph; see source page for reuse terms",
+          "credit": "Real illustrative photograph; attribution and reuse terms on source page",
           "licenseUrl": "https://unsplash.com/license"
         },
         {
           "src": "https://images.unsplash.com/photo-1497440001374-f26997328c1b?auto=format&fit=crop&w=1200&q=85",
           "label": "Solar roof",
-          "credit": "Illustrative category photograph; see source page for reuse terms",
+          "credit": "Real illustrative photograph; attribution and reuse terms on source page",
           "licenseUrl": "https://unsplash.com/license"
         },
         {
-          "src": "https://images.unsplash.com/photo-1508514177221-188b1cf16e9d?auto=format&fit=crop&w=1200&q=85",
-          "label": "Solar installation",
-          "credit": "Illustrative category photograph; see source page for reuse terms",
-          "licenseUrl": "https://unsplash.com/license"
+          "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Household%20solar%20energy%20storage%20system.jpg",
+          "label": "Home energy storage",
+          "credit": "Real illustrative photograph; attribution and reuse terms on source page",
+          "licenseUrl": "https://commons.wikimedia.org"
         },
         {
-          "src": "https://images.unsplash.com/photo-1473341304170-971c3d3e6e3e?auto=format&fit=crop&w=1200&q=85",
-          "label": "Energy equipment",
-          "credit": "Illustrative category photograph; see source page for reuse terms",
-          "licenseUrl": "https://unsplash.com/license"
+          "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Tesla%20Powerwall%20in%20Kenya.jpg",
+          "label": "Tesla Powerwall installation",
+          "credit": "Real illustrative photograph; attribution and reuse terms on source page",
+          "licenseUrl": "https://commons.wikimedia.org"
         }
       ]
     },
@@ -3688,33 +3688,33 @@ window.TESLA_DATA = {
       "tagline": "Independent enquiry listing",
       "detail": "Indicative catalogue entry only. This is not confirmation of Tesla-manufactured stock, seller ownership, compatibility, installation, or availability. Request a written quote and verify all specifications before purchase.",
       "image": "https://images.unsplash.com/photo-1509391366360-2e959784a276?auto=format&fit=crop&w=1200&q=85",
-      "imageAlt": "Solar combiner box — illustrative category photo",
+      "imageAlt": "Solar combiner box — illustrative category photograph",
       "priceLabel": "Request quote",
       "supplierType": "Independent enquiry / service listing",
       "gallery": [
         {
           "src": "https://images.unsplash.com/photo-1509391366360-2e959784a276?auto=format&fit=crop&w=1200&q=85",
           "label": "Solar panels",
-          "credit": "Illustrative category photograph; see source page for reuse terms",
+          "credit": "Real illustrative photograph; attribution and reuse terms on source page",
           "licenseUrl": "https://unsplash.com/license"
         },
         {
           "src": "https://images.unsplash.com/photo-1497440001374-f26997328c1b?auto=format&fit=crop&w=1200&q=85",
           "label": "Solar roof",
-          "credit": "Illustrative category photograph; see source page for reuse terms",
+          "credit": "Real illustrative photograph; attribution and reuse terms on source page",
           "licenseUrl": "https://unsplash.com/license"
         },
         {
-          "src": "https://images.unsplash.com/photo-1508514177221-188b1cf16e9d?auto=format&fit=crop&w=1200&q=85",
-          "label": "Solar installation",
-          "credit": "Illustrative category photograph; see source page for reuse terms",
-          "licenseUrl": "https://unsplash.com/license"
+          "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Household%20solar%20energy%20storage%20system.jpg",
+          "label": "Home energy storage",
+          "credit": "Real illustrative photograph; attribution and reuse terms on source page",
+          "licenseUrl": "https://commons.wikimedia.org"
         },
         {
-          "src": "https://images.unsplash.com/photo-1473341304170-971c3d3e6e3e?auto=format&fit=crop&w=1200&q=85",
-          "label": "Energy equipment",
-          "credit": "Illustrative category photograph; see source page for reuse terms",
-          "licenseUrl": "https://unsplash.com/license"
+          "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Tesla%20Powerwall%20in%20Kenya.jpg",
+          "label": "Tesla Powerwall installation",
+          "credit": "Real illustrative photograph; attribution and reuse terms on source page",
+          "licenseUrl": "https://commons.wikimedia.org"
         }
       ]
     },
@@ -3725,33 +3725,33 @@ window.TESLA_DATA = {
       "tagline": "Independent enquiry listing",
       "detail": "Indicative catalogue entry only. This is not confirmation of Tesla-manufactured stock, seller ownership, compatibility, installation, or availability. Request a written quote and verify all specifications before purchase.",
       "image": "https://images.unsplash.com/photo-1509391366360-2e959784a276?auto=format&fit=crop&w=1200&q=85",
-      "imageAlt": "Solar DC isolator — illustrative category photo",
+      "imageAlt": "Solar DC isolator — illustrative category photograph",
       "priceLabel": "Request quote",
       "supplierType": "Independent enquiry / service listing",
       "gallery": [
         {
           "src": "https://images.unsplash.com/photo-1509391366360-2e959784a276?auto=format&fit=crop&w=1200&q=85",
           "label": "Solar panels",
-          "credit": "Illustrative category photograph; see source page for reuse terms",
+          "credit": "Real illustrative photograph; attribution and reuse terms on source page",
           "licenseUrl": "https://unsplash.com/license"
         },
         {
           "src": "https://images.unsplash.com/photo-1497440001374-f26997328c1b?auto=format&fit=crop&w=1200&q=85",
           "label": "Solar roof",
-          "credit": "Illustrative category photograph; see source page for reuse terms",
+          "credit": "Real illustrative photograph; attribution and reuse terms on source page",
           "licenseUrl": "https://unsplash.com/license"
         },
         {
-          "src": "https://images.unsplash.com/photo-1508514177221-188b1cf16e9d?auto=format&fit=crop&w=1200&q=85",
-          "label": "Solar installation",
-          "credit": "Illustrative category photograph; see source page for reuse terms",
-          "licenseUrl": "https://unsplash.com/license"
+          "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Household%20solar%20energy%20storage%20system.jpg",
+          "label": "Home energy storage",
+          "credit": "Real illustrative photograph; attribution and reuse terms on source page",
+          "licenseUrl": "https://commons.wikimedia.org"
         },
         {
-          "src": "https://images.unsplash.com/photo-1473341304170-971c3d3e6e3e?auto=format&fit=crop&w=1200&q=85",
-          "label": "Energy equipment",
-          "credit": "Illustrative category photograph; see source page for reuse terms",
-          "licenseUrl": "https://unsplash.com/license"
+          "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Tesla%20Powerwall%20in%20Kenya.jpg",
+          "label": "Tesla Powerwall installation",
+          "credit": "Real illustrative photograph; attribution and reuse terms on source page",
+          "licenseUrl": "https://commons.wikimedia.org"
         }
       ]
     },
@@ -3762,33 +3762,33 @@ window.TESLA_DATA = {
       "tagline": "Independent enquiry listing",
       "detail": "Indicative catalogue entry only. This is not confirmation of Tesla-manufactured stock, seller ownership, compatibility, installation, or availability. Request a written quote and verify all specifications before purchase.",
       "image": "https://images.unsplash.com/photo-1509391366360-2e959784a276?auto=format&fit=crop&w=1200&q=85",
-      "imageAlt": "Solar AC isolator — illustrative category photo",
+      "imageAlt": "Solar AC isolator — illustrative category photograph",
       "priceLabel": "Request quote",
       "supplierType": "Independent enquiry / service listing",
       "gallery": [
         {
           "src": "https://images.unsplash.com/photo-1509391366360-2e959784a276?auto=format&fit=crop&w=1200&q=85",
           "label": "Solar panels",
-          "credit": "Illustrative category photograph; see source page for reuse terms",
+          "credit": "Real illustrative photograph; attribution and reuse terms on source page",
           "licenseUrl": "https://unsplash.com/license"
         },
         {
           "src": "https://images.unsplash.com/photo-1497440001374-f26997328c1b?auto=format&fit=crop&w=1200&q=85",
           "label": "Solar roof",
-          "credit": "Illustrative category photograph; see source page for reuse terms",
+          "credit": "Real illustrative photograph; attribution and reuse terms on source page",
           "licenseUrl": "https://unsplash.com/license"
         },
         {
-          "src": "https://images.unsplash.com/photo-1508514177221-188b1cf16e9d?auto=format&fit=crop&w=1200&q=85",
-          "label": "Solar installation",
-          "credit": "Illustrative category photograph; see source page for reuse terms",
-          "licenseUrl": "https://unsplash.com/license"
+          "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Household%20solar%20energy%20storage%20system.jpg",
+          "label": "Home energy storage",
+          "credit": "Real illustrative photograph; attribution and reuse terms on source page",
+          "licenseUrl": "https://commons.wikimedia.org"
         },
         {
-          "src": "https://images.unsplash.com/photo-1473341304170-971c3d3e6e3e?auto=format&fit=crop&w=1200&q=85",
-          "label": "Energy equipment",
-          "credit": "Illustrative category photograph; see source page for reuse terms",
-          "licenseUrl": "https://unsplash.com/license"
+          "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Tesla%20Powerwall%20in%20Kenya.jpg",
+          "label": "Tesla Powerwall installation",
+          "credit": "Real illustrative photograph; attribution and reuse terms on source page",
+          "licenseUrl": "https://commons.wikimedia.org"
         }
       ]
     },
@@ -3799,33 +3799,33 @@ window.TESLA_DATA = {
       "tagline": "Independent enquiry listing",
       "detail": "Indicative catalogue entry only. This is not confirmation of Tesla-manufactured stock, seller ownership, compatibility, installation, or availability. Request a written quote and verify all specifications before purchase.",
       "image": "https://images.unsplash.com/photo-1509391366360-2e959784a276?auto=format&fit=crop&w=1200&q=85",
-      "imageAlt": "Solar surge protection kit — illustrative category photo",
+      "imageAlt": "Solar surge protection kit — illustrative category photograph",
       "priceLabel": "Request quote",
       "supplierType": "Independent enquiry / service listing",
       "gallery": [
         {
           "src": "https://images.unsplash.com/photo-1509391366360-2e959784a276?auto=format&fit=crop&w=1200&q=85",
           "label": "Solar panels",
-          "credit": "Illustrative category photograph; see source page for reuse terms",
+          "credit": "Real illustrative photograph; attribution and reuse terms on source page",
           "licenseUrl": "https://unsplash.com/license"
         },
         {
           "src": "https://images.unsplash.com/photo-1497440001374-f26997328c1b?auto=format&fit=crop&w=1200&q=85",
           "label": "Solar roof",
-          "credit": "Illustrative category photograph; see source page for reuse terms",
+          "credit": "Real illustrative photograph; attribution and reuse terms on source page",
           "licenseUrl": "https://unsplash.com/license"
         },
         {
-          "src": "https://images.unsplash.com/photo-1508514177221-188b1cf16e9d?auto=format&fit=crop&w=1200&q=85",
-          "label": "Solar installation",
-          "credit": "Illustrative category photograph; see source page for reuse terms",
-          "licenseUrl": "https://unsplash.com/license"
+          "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Household%20solar%20energy%20storage%20system.jpg",
+          "label": "Home energy storage",
+          "credit": "Real illustrative photograph; attribution and reuse terms on source page",
+          "licenseUrl": "https://commons.wikimedia.org"
         },
         {
-          "src": "https://images.unsplash.com/photo-1473341304170-971c3d3e6e3e?auto=format&fit=crop&w=1200&q=85",
-          "label": "Energy equipment",
-          "credit": "Illustrative category photograph; see source page for reuse terms",
-          "licenseUrl": "https://unsplash.com/license"
+          "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Tesla%20Powerwall%20in%20Kenya.jpg",
+          "label": "Tesla Powerwall installation",
+          "credit": "Real illustrative photograph; attribution and reuse terms on source page",
+          "licenseUrl": "https://commons.wikimedia.org"
         }
       ]
     },
@@ -3836,33 +3836,33 @@ window.TESLA_DATA = {
       "tagline": "Independent enquiry listing",
       "detail": "Indicative catalogue entry only. This is not confirmation of Tesla-manufactured stock, seller ownership, compatibility, installation, or availability. Request a written quote and verify all specifications before purchase.",
       "image": "https://images.unsplash.com/photo-1509391366360-2e959784a276?auto=format&fit=crop&w=1200&q=85",
-      "imageAlt": "Solar monitoring gateway — illustrative category photo",
+      "imageAlt": "Solar monitoring gateway — illustrative category photograph",
       "priceLabel": "Request quote",
       "supplierType": "Independent enquiry / service listing",
       "gallery": [
         {
           "src": "https://images.unsplash.com/photo-1509391366360-2e959784a276?auto=format&fit=crop&w=1200&q=85",
           "label": "Solar panels",
-          "credit": "Illustrative category photograph; see source page for reuse terms",
+          "credit": "Real illustrative photograph; attribution and reuse terms on source page",
           "licenseUrl": "https://unsplash.com/license"
         },
         {
           "src": "https://images.unsplash.com/photo-1497440001374-f26997328c1b?auto=format&fit=crop&w=1200&q=85",
           "label": "Solar roof",
-          "credit": "Illustrative category photograph; see source page for reuse terms",
+          "credit": "Real illustrative photograph; attribution and reuse terms on source page",
           "licenseUrl": "https://unsplash.com/license"
         },
         {
-          "src": "https://images.unsplash.com/photo-1508514177221-188b1cf16e9d?auto=format&fit=crop&w=1200&q=85",
-          "label": "Solar installation",
-          "credit": "Illustrative category photograph; see source page for reuse terms",
-          "licenseUrl": "https://unsplash.com/license"
+          "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Household%20solar%20energy%20storage%20system.jpg",
+          "label": "Home energy storage",
+          "credit": "Real illustrative photograph; attribution and reuse terms on source page",
+          "licenseUrl": "https://commons.wikimedia.org"
         },
         {
-          "src": "https://images.unsplash.com/photo-1473341304170-971c3d3e6e3e?auto=format&fit=crop&w=1200&q=85",
-          "label": "Energy equipment",
-          "credit": "Illustrative category photograph; see source page for reuse terms",
-          "licenseUrl": "https://unsplash.com/license"
+          "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Tesla%20Powerwall%20in%20Kenya.jpg",
+          "label": "Tesla Powerwall installation",
+          "credit": "Real illustrative photograph; attribution and reuse terms on source page",
+          "licenseUrl": "https://commons.wikimedia.org"
         }
       ]
     },
@@ -3873,33 +3873,33 @@ window.TESLA_DATA = {
       "tagline": "Independent enquiry listing",
       "detail": "Indicative catalogue entry only. This is not confirmation of Tesla-manufactured stock, seller ownership, compatibility, installation, or availability. Request a written quote and verify all specifications before purchase.",
       "image": "https://images.unsplash.com/photo-1509391366360-2e959784a276?auto=format&fit=crop&w=1200&q=85",
-      "imageAlt": "Solar production monitoring setup — illustrative category photo",
+      "imageAlt": "Solar production monitoring setup — illustrative category photograph",
       "priceLabel": "Request quote",
       "supplierType": "Independent enquiry / service listing",
       "gallery": [
         {
           "src": "https://images.unsplash.com/photo-1509391366360-2e959784a276?auto=format&fit=crop&w=1200&q=85",
           "label": "Solar panels",
-          "credit": "Illustrative category photograph; see source page for reuse terms",
+          "credit": "Real illustrative photograph; attribution and reuse terms on source page",
           "licenseUrl": "https://unsplash.com/license"
         },
         {
           "src": "https://images.unsplash.com/photo-1497440001374-f26997328c1b?auto=format&fit=crop&w=1200&q=85",
           "label": "Solar roof",
-          "credit": "Illustrative category photograph; see source page for reuse terms",
+          "credit": "Real illustrative photograph; attribution and reuse terms on source page",
           "licenseUrl": "https://unsplash.com/license"
         },
         {
-          "src": "https://images.unsplash.com/photo-1508514177221-188b1cf16e9d?auto=format&fit=crop&w=1200&q=85",
-          "label": "Solar installation",
-          "credit": "Illustrative category photograph; see source page for reuse terms",
-          "licenseUrl": "https://unsplash.com/license"
+          "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Household%20solar%20energy%20storage%20system.jpg",
+          "label": "Home energy storage",
+          "credit": "Real illustrative photograph; attribution and reuse terms on source page",
+          "licenseUrl": "https://commons.wikimedia.org"
         },
         {
-          "src": "https://images.unsplash.com/photo-1473341304170-971c3d3e6e3e?auto=format&fit=crop&w=1200&q=85",
-          "label": "Energy equipment",
-          "credit": "Illustrative category photograph; see source page for reuse terms",
-          "licenseUrl": "https://unsplash.com/license"
+          "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Tesla%20Powerwall%20in%20Kenya.jpg",
+          "label": "Tesla Powerwall installation",
+          "credit": "Real illustrative photograph; attribution and reuse terms on source page",
+          "licenseUrl": "https://commons.wikimedia.org"
         }
       ]
     },
@@ -3910,33 +3910,33 @@ window.TESLA_DATA = {
       "tagline": "Independent enquiry listing",
       "detail": "Indicative catalogue entry only. This is not confirmation of Tesla-manufactured stock, seller ownership, compatibility, installation, or availability. Request a written quote and verify all specifications before purchase.",
       "image": "https://images.unsplash.com/photo-1509391366360-2e959784a276?auto=format&fit=crop&w=1200&q=85",
-      "imageAlt": "Solar panel cleaning kit — illustrative category photo",
+      "imageAlt": "Solar panel cleaning kit — illustrative category photograph",
       "priceLabel": "Request quote",
       "supplierType": "Independent enquiry / service listing",
       "gallery": [
         {
           "src": "https://images.unsplash.com/photo-1509391366360-2e959784a276?auto=format&fit=crop&w=1200&q=85",
           "label": "Solar panels",
-          "credit": "Illustrative category photograph; see source page for reuse terms",
+          "credit": "Real illustrative photograph; attribution and reuse terms on source page",
           "licenseUrl": "https://unsplash.com/license"
         },
         {
           "src": "https://images.unsplash.com/photo-1497440001374-f26997328c1b?auto=format&fit=crop&w=1200&q=85",
           "label": "Solar roof",
-          "credit": "Illustrative category photograph; see source page for reuse terms",
+          "credit": "Real illustrative photograph; attribution and reuse terms on source page",
           "licenseUrl": "https://unsplash.com/license"
         },
         {
-          "src": "https://images.unsplash.com/photo-1508514177221-188b1cf16e9d?auto=format&fit=crop&w=1200&q=85",
-          "label": "Solar installation",
-          "credit": "Illustrative category photograph; see source page for reuse terms",
-          "licenseUrl": "https://unsplash.com/license"
+          "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Household%20solar%20energy%20storage%20system.jpg",
+          "label": "Home energy storage",
+          "credit": "Real illustrative photograph; attribution and reuse terms on source page",
+          "licenseUrl": "https://commons.wikimedia.org"
         },
         {
-          "src": "https://images.unsplash.com/photo-1473341304170-971c3d3e6e3e?auto=format&fit=crop&w=1200&q=85",
-          "label": "Energy equipment",
-          "credit": "Illustrative category photograph; see source page for reuse terms",
-          "licenseUrl": "https://unsplash.com/license"
+          "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Tesla%20Powerwall%20in%20Kenya.jpg",
+          "label": "Tesla Powerwall installation",
+          "credit": "Real illustrative photograph; attribution and reuse terms on source page",
+          "licenseUrl": "https://commons.wikimedia.org"
         }
       ]
     },
@@ -3947,33 +3947,33 @@ window.TESLA_DATA = {
       "tagline": "Independent enquiry listing",
       "detail": "Indicative catalogue entry only. This is not confirmation of Tesla-manufactured stock, seller ownership, compatibility, installation, or availability. Request a written quote and verify all specifications before purchase.",
       "image": "https://images.unsplash.com/photo-1509391366360-2e959784a276?auto=format&fit=crop&w=1200&q=85",
-      "imageAlt": "Solar panel bird guard — illustrative category photo",
+      "imageAlt": "Solar panel bird guard — illustrative category photograph",
       "priceLabel": "Request quote",
       "supplierType": "Independent enquiry / service listing",
       "gallery": [
         {
           "src": "https://images.unsplash.com/photo-1509391366360-2e959784a276?auto=format&fit=crop&w=1200&q=85",
           "label": "Solar panels",
-          "credit": "Illustrative category photograph; see source page for reuse terms",
+          "credit": "Real illustrative photograph; attribution and reuse terms on source page",
           "licenseUrl": "https://unsplash.com/license"
         },
         {
           "src": "https://images.unsplash.com/photo-1497440001374-f26997328c1b?auto=format&fit=crop&w=1200&q=85",
           "label": "Solar roof",
-          "credit": "Illustrative category photograph; see source page for reuse terms",
+          "credit": "Real illustrative photograph; attribution and reuse terms on source page",
           "licenseUrl": "https://unsplash.com/license"
         },
         {
-          "src": "https://images.unsplash.com/photo-1508514177221-188b1cf16e9d?auto=format&fit=crop&w=1200&q=85",
-          "label": "Solar installation",
-          "credit": "Illustrative category photograph; see source page for reuse terms",
-          "licenseUrl": "https://unsplash.com/license"
+          "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Household%20solar%20energy%20storage%20system.jpg",
+          "label": "Home energy storage",
+          "credit": "Real illustrative photograph; attribution and reuse terms on source page",
+          "licenseUrl": "https://commons.wikimedia.org"
         },
         {
-          "src": "https://images.unsplash.com/photo-1473341304170-971c3d3e6e3e?auto=format&fit=crop&w=1200&q=85",
-          "label": "Energy equipment",
-          "credit": "Illustrative category photograph; see source page for reuse terms",
-          "licenseUrl": "https://unsplash.com/license"
+          "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Tesla%20Powerwall%20in%20Kenya.jpg",
+          "label": "Tesla Powerwall installation",
+          "credit": "Real illustrative photograph; attribution and reuse terms on source page",
+          "licenseUrl": "https://commons.wikimedia.org"
         }
       ]
     },
@@ -3984,33 +3984,33 @@ window.TESLA_DATA = {
       "tagline": "Independent enquiry listing",
       "detail": "Indicative catalogue entry only. This is not confirmation of Tesla-manufactured stock, seller ownership, compatibility, installation, or availability. Request a written quote and verify all specifications before purchase.",
       "image": "https://images.unsplash.com/photo-1509391366360-2e959784a276?auto=format&fit=crop&w=1200&q=85",
-      "imageAlt": "Solar panel snow and debris guard — illustrative category photo",
+      "imageAlt": "Solar panel snow and debris guard — illustrative category photograph",
       "priceLabel": "Request quote",
       "supplierType": "Independent enquiry / service listing",
       "gallery": [
         {
           "src": "https://images.unsplash.com/photo-1509391366360-2e959784a276?auto=format&fit=crop&w=1200&q=85",
           "label": "Solar panels",
-          "credit": "Illustrative category photograph; see source page for reuse terms",
+          "credit": "Real illustrative photograph; attribution and reuse terms on source page",
           "licenseUrl": "https://unsplash.com/license"
         },
         {
           "src": "https://images.unsplash.com/photo-1497440001374-f26997328c1b?auto=format&fit=crop&w=1200&q=85",
           "label": "Solar roof",
-          "credit": "Illustrative category photograph; see source page for reuse terms",
+          "credit": "Real illustrative photograph; attribution and reuse terms on source page",
           "licenseUrl": "https://unsplash.com/license"
         },
         {
-          "src": "https://images.unsplash.com/photo-1508514177221-188b1cf16e9d?auto=format&fit=crop&w=1200&q=85",
-          "label": "Solar installation",
-          "credit": "Illustrative category photograph; see source page for reuse terms",
-          "licenseUrl": "https://unsplash.com/license"
+          "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Household%20solar%20energy%20storage%20system.jpg",
+          "label": "Home energy storage",
+          "credit": "Real illustrative photograph; attribution and reuse terms on source page",
+          "licenseUrl": "https://commons.wikimedia.org"
         },
         {
-          "src": "https://images.unsplash.com/photo-1473341304170-971c3d3e6e3e?auto=format&fit=crop&w=1200&q=85",
-          "label": "Energy equipment",
-          "credit": "Illustrative category photograph; see source page for reuse terms",
-          "licenseUrl": "https://unsplash.com/license"
+          "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Tesla%20Powerwall%20in%20Kenya.jpg",
+          "label": "Tesla Powerwall installation",
+          "credit": "Real illustrative photograph; attribution and reuse terms on source page",
+          "licenseUrl": "https://commons.wikimedia.org"
         }
       ]
     },
@@ -4021,33 +4021,33 @@ window.TESLA_DATA = {
       "tagline": "Independent enquiry listing",
       "detail": "Indicative catalogue entry only. This is not confirmation of Tesla-manufactured stock, seller ownership, compatibility, installation, or availability. Request a written quote and verify all specifications before purchase.",
       "image": "https://images.unsplash.com/photo-1509391366360-2e959784a276?auto=format&fit=crop&w=1200&q=85",
-      "imageAlt": "Solar roof inspection — illustrative category photo",
+      "imageAlt": "Solar roof inspection — illustrative category photograph",
       "priceLabel": "Request quote",
       "supplierType": "Independent enquiry / service listing",
       "gallery": [
         {
           "src": "https://images.unsplash.com/photo-1509391366360-2e959784a276?auto=format&fit=crop&w=1200&q=85",
           "label": "Solar panels",
-          "credit": "Illustrative category photograph; see source page for reuse terms",
+          "credit": "Real illustrative photograph; attribution and reuse terms on source page",
           "licenseUrl": "https://unsplash.com/license"
         },
         {
           "src": "https://images.unsplash.com/photo-1497440001374-f26997328c1b?auto=format&fit=crop&w=1200&q=85",
           "label": "Solar roof",
-          "credit": "Illustrative category photograph; see source page for reuse terms",
+          "credit": "Real illustrative photograph; attribution and reuse terms on source page",
           "licenseUrl": "https://unsplash.com/license"
         },
         {
-          "src": "https://images.unsplash.com/photo-1508514177221-188b1cf16e9d?auto=format&fit=crop&w=1200&q=85",
-          "label": "Solar installation",
-          "credit": "Illustrative category photograph; see source page for reuse terms",
-          "licenseUrl": "https://unsplash.com/license"
+          "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Household%20solar%20energy%20storage%20system.jpg",
+          "label": "Home energy storage",
+          "credit": "Real illustrative photograph; attribution and reuse terms on source page",
+          "licenseUrl": "https://commons.wikimedia.org"
         },
         {
-          "src": "https://images.unsplash.com/photo-1473341304170-971c3d3e6e3e?auto=format&fit=crop&w=1200&q=85",
-          "label": "Energy equipment",
-          "credit": "Illustrative category photograph; see source page for reuse terms",
-          "licenseUrl": "https://unsplash.com/license"
+          "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Tesla%20Powerwall%20in%20Kenya.jpg",
+          "label": "Tesla Powerwall installation",
+          "credit": "Real illustrative photograph; attribution and reuse terms on source page",
+          "licenseUrl": "https://commons.wikimedia.org"
         }
       ]
     },
@@ -4058,33 +4058,33 @@ window.TESLA_DATA = {
       "tagline": "Independent enquiry listing",
       "detail": "Indicative catalogue entry only. This is not confirmation of Tesla-manufactured stock, seller ownership, compatibility, installation, or availability. Request a written quote and verify all specifications before purchase.",
       "image": "https://images.unsplash.com/photo-1509391366360-2e959784a276?auto=format&fit=crop&w=1200&q=85",
-      "imageAlt": "Solar roof feasibility assessment — illustrative category photo",
+      "imageAlt": "Solar roof feasibility assessment — illustrative category photograph",
       "priceLabel": "Request quote",
       "supplierType": "Independent enquiry / service listing",
       "gallery": [
         {
           "src": "https://images.unsplash.com/photo-1509391366360-2e959784a276?auto=format&fit=crop&w=1200&q=85",
           "label": "Solar panels",
-          "credit": "Illustrative category photograph; see source page for reuse terms",
+          "credit": "Real illustrative photograph; attribution and reuse terms on source page",
           "licenseUrl": "https://unsplash.com/license"
         },
         {
           "src": "https://images.unsplash.com/photo-1497440001374-f26997328c1b?auto=format&fit=crop&w=1200&q=85",
           "label": "Solar roof",
-          "credit": "Illustrative category photograph; see source page for reuse terms",
+          "credit": "Real illustrative photograph; attribution and reuse terms on source page",
           "licenseUrl": "https://unsplash.com/license"
         },
         {
-          "src": "https://images.unsplash.com/photo-1508514177221-188b1cf16e9d?auto=format&fit=crop&w=1200&q=85",
-          "label": "Solar installation",
-          "credit": "Illustrative category photograph; see source page for reuse terms",
-          "licenseUrl": "https://unsplash.com/license"
+          "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Household%20solar%20energy%20storage%20system.jpg",
+          "label": "Home energy storage",
+          "credit": "Real illustrative photograph; attribution and reuse terms on source page",
+          "licenseUrl": "https://commons.wikimedia.org"
         },
         {
-          "src": "https://images.unsplash.com/photo-1473341304170-971c3d3e6e3e?auto=format&fit=crop&w=1200&q=85",
-          "label": "Energy equipment",
-          "credit": "Illustrative category photograph; see source page for reuse terms",
-          "licenseUrl": "https://unsplash.com/license"
+          "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Tesla%20Powerwall%20in%20Kenya.jpg",
+          "label": "Tesla Powerwall installation",
+          "credit": "Real illustrative photograph; attribution and reuse terms on source page",
+          "licenseUrl": "https://commons.wikimedia.org"
         }
       ]
     },
@@ -4095,33 +4095,33 @@ window.TESLA_DATA = {
       "tagline": "Independent enquiry listing",
       "detail": "Indicative catalogue entry only. This is not confirmation of Tesla-manufactured stock, seller ownership, compatibility, installation, or availability. Request a written quote and verify all specifications before purchase.",
       "image": "https://images.unsplash.com/photo-1509391366360-2e959784a276?auto=format&fit=crop&w=1200&q=85",
-      "imageAlt": "Solar battery compatibility review — illustrative category photo",
+      "imageAlt": "Solar battery compatibility review — illustrative category photograph",
       "priceLabel": "Request quote",
       "supplierType": "Independent enquiry / service listing",
       "gallery": [
         {
           "src": "https://images.unsplash.com/photo-1509391366360-2e959784a276?auto=format&fit=crop&w=1200&q=85",
           "label": "Solar panels",
-          "credit": "Illustrative category photograph; see source page for reuse terms",
+          "credit": "Real illustrative photograph; attribution and reuse terms on source page",
           "licenseUrl": "https://unsplash.com/license"
         },
         {
           "src": "https://images.unsplash.com/photo-1497440001374-f26997328c1b?auto=format&fit=crop&w=1200&q=85",
           "label": "Solar roof",
-          "credit": "Illustrative category photograph; see source page for reuse terms",
+          "credit": "Real illustrative photograph; attribution and reuse terms on source page",
           "licenseUrl": "https://unsplash.com/license"
         },
         {
-          "src": "https://images.unsplash.com/photo-1508514177221-188b1cf16e9d?auto=format&fit=crop&w=1200&q=85",
-          "label": "Solar installation",
-          "credit": "Illustrative category photograph; see source page for reuse terms",
-          "licenseUrl": "https://unsplash.com/license"
+          "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Household%20solar%20energy%20storage%20system.jpg",
+          "label": "Home energy storage",
+          "credit": "Real illustrative photograph; attribution and reuse terms on source page",
+          "licenseUrl": "https://commons.wikimedia.org"
         },
         {
-          "src": "https://images.unsplash.com/photo-1473341304170-971c3d3e6e3e?auto=format&fit=crop&w=1200&q=85",
-          "label": "Energy equipment",
-          "credit": "Illustrative category photograph; see source page for reuse terms",
-          "licenseUrl": "https://unsplash.com/license"
+          "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Tesla%20Powerwall%20in%20Kenya.jpg",
+          "label": "Tesla Powerwall installation",
+          "credit": "Real illustrative photograph; attribution and reuse terms on source page",
+          "licenseUrl": "https://commons.wikimedia.org"
         }
       ]
     },
@@ -4132,33 +4132,33 @@ window.TESLA_DATA = {
       "tagline": "Independent enquiry listing",
       "detail": "Indicative catalogue entry only. This is not confirmation of Tesla-manufactured stock, seller ownership, compatibility, installation, or availability. Request a written quote and verify all specifications before purchase.",
       "image": "https://images.unsplash.com/photo-1509391366360-2e959784a276?auto=format&fit=crop&w=1200&q=85",
-      "imageAlt": "Home battery storage consultation — illustrative category photo",
+      "imageAlt": "Home battery storage consultation — illustrative category photograph",
       "priceLabel": "Request quote",
       "supplierType": "Independent enquiry / service listing",
       "gallery": [
         {
           "src": "https://images.unsplash.com/photo-1509391366360-2e959784a276?auto=format&fit=crop&w=1200&q=85",
           "label": "Solar panels",
-          "credit": "Illustrative category photograph; see source page for reuse terms",
+          "credit": "Real illustrative photograph; attribution and reuse terms on source page",
           "licenseUrl": "https://unsplash.com/license"
         },
         {
           "src": "https://images.unsplash.com/photo-1497440001374-f26997328c1b?auto=format&fit=crop&w=1200&q=85",
           "label": "Solar roof",
-          "credit": "Illustrative category photograph; see source page for reuse terms",
+          "credit": "Real illustrative photograph; attribution and reuse terms on source page",
           "licenseUrl": "https://unsplash.com/license"
         },
         {
-          "src": "https://images.unsplash.com/photo-1508514177221-188b1cf16e9d?auto=format&fit=crop&w=1200&q=85",
-          "label": "Solar installation",
-          "credit": "Illustrative category photograph; see source page for reuse terms",
-          "licenseUrl": "https://unsplash.com/license"
+          "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Household%20solar%20energy%20storage%20system.jpg",
+          "label": "Home energy storage",
+          "credit": "Real illustrative photograph; attribution and reuse terms on source page",
+          "licenseUrl": "https://commons.wikimedia.org"
         },
         {
-          "src": "https://images.unsplash.com/photo-1473341304170-971c3d3e6e3e?auto=format&fit=crop&w=1200&q=85",
-          "label": "Energy equipment",
-          "credit": "Illustrative category photograph; see source page for reuse terms",
-          "licenseUrl": "https://unsplash.com/license"
+          "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Tesla%20Powerwall%20in%20Kenya.jpg",
+          "label": "Tesla Powerwall installation",
+          "credit": "Real illustrative photograph; attribution and reuse terms on source page",
+          "licenseUrl": "https://commons.wikimedia.org"
         }
       ]
     },
@@ -4169,33 +4169,33 @@ window.TESLA_DATA = {
       "tagline": "Independent enquiry listing",
       "detail": "Indicative catalogue entry only. This is not confirmation of Tesla-manufactured stock, seller ownership, compatibility, installation, or availability. Request a written quote and verify all specifications before purchase.",
       "image": "https://images.unsplash.com/photo-1509391366360-2e959784a276?auto=format&fit=crop&w=1200&q=85",
-      "imageAlt": "Home battery expansion assessment — illustrative category photo",
+      "imageAlt": "Home battery expansion assessment — illustrative category photograph",
       "priceLabel": "Request quote",
       "supplierType": "Independent enquiry / service listing",
       "gallery": [
         {
           "src": "https://images.unsplash.com/photo-1509391366360-2e959784a276?auto=format&fit=crop&w=1200&q=85",
           "label": "Solar panels",
-          "credit": "Illustrative category photograph; see source page for reuse terms",
+          "credit": "Real illustrative photograph; attribution and reuse terms on source page",
           "licenseUrl": "https://unsplash.com/license"
         },
         {
           "src": "https://images.unsplash.com/photo-1497440001374-f26997328c1b?auto=format&fit=crop&w=1200&q=85",
           "label": "Solar roof",
-          "credit": "Illustrative category photograph; see source page for reuse terms",
+          "credit": "Real illustrative photograph; attribution and reuse terms on source page",
           "licenseUrl": "https://unsplash.com/license"
         },
         {
-          "src": "https://images.unsplash.com/photo-1508514177221-188b1cf16e9d?auto=format&fit=crop&w=1200&q=85",
-          "label": "Solar installation",
-          "credit": "Illustrative category photograph; see source page for reuse terms",
-          "licenseUrl": "https://unsplash.com/license"
+          "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Household%20solar%20energy%20storage%20system.jpg",
+          "label": "Home energy storage",
+          "credit": "Real illustrative photograph; attribution and reuse terms on source page",
+          "licenseUrl": "https://commons.wikimedia.org"
         },
         {
-          "src": "https://images.unsplash.com/photo-1473341304170-971c3d3e6e3e?auto=format&fit=crop&w=1200&q=85",
-          "label": "Energy equipment",
-          "credit": "Illustrative category photograph; see source page for reuse terms",
-          "licenseUrl": "https://unsplash.com/license"
+          "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Tesla%20Powerwall%20in%20Kenya.jpg",
+          "label": "Tesla Powerwall installation",
+          "credit": "Real illustrative photograph; attribution and reuse terms on source page",
+          "licenseUrl": "https://commons.wikimedia.org"
         }
       ]
     },
@@ -4206,33 +4206,33 @@ window.TESLA_DATA = {
       "tagline": "Independent enquiry listing",
       "detail": "Indicative catalogue entry only. This is not confirmation of Tesla-manufactured stock, seller ownership, compatibility, installation, or availability. Request a written quote and verify all specifications before purchase.",
       "image": "https://images.unsplash.com/photo-1509391366360-2e959784a276?auto=format&fit=crop&w=1200&q=85",
-      "imageAlt": "Battery backup gateway assessment — illustrative category photo",
+      "imageAlt": "Battery backup gateway assessment — illustrative category photograph",
       "priceLabel": "Request quote",
       "supplierType": "Independent enquiry / service listing",
       "gallery": [
         {
           "src": "https://images.unsplash.com/photo-1509391366360-2e959784a276?auto=format&fit=crop&w=1200&q=85",
           "label": "Solar panels",
-          "credit": "Illustrative category photograph; see source page for reuse terms",
+          "credit": "Real illustrative photograph; attribution and reuse terms on source page",
           "licenseUrl": "https://unsplash.com/license"
         },
         {
           "src": "https://images.unsplash.com/photo-1497440001374-f26997328c1b?auto=format&fit=crop&w=1200&q=85",
           "label": "Solar roof",
-          "credit": "Illustrative category photograph; see source page for reuse terms",
+          "credit": "Real illustrative photograph; attribution and reuse terms on source page",
           "licenseUrl": "https://unsplash.com/license"
         },
         {
-          "src": "https://images.unsplash.com/photo-1508514177221-188b1cf16e9d?auto=format&fit=crop&w=1200&q=85",
-          "label": "Solar installation",
-          "credit": "Illustrative category photograph; see source page for reuse terms",
-          "licenseUrl": "https://unsplash.com/license"
+          "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Household%20solar%20energy%20storage%20system.jpg",
+          "label": "Home energy storage",
+          "credit": "Real illustrative photograph; attribution and reuse terms on source page",
+          "licenseUrl": "https://commons.wikimedia.org"
         },
         {
-          "src": "https://images.unsplash.com/photo-1473341304170-971c3d3e6e3e?auto=format&fit=crop&w=1200&q=85",
-          "label": "Energy equipment",
-          "credit": "Illustrative category photograph; see source page for reuse terms",
-          "licenseUrl": "https://unsplash.com/license"
+          "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Tesla%20Powerwall%20in%20Kenya.jpg",
+          "label": "Tesla Powerwall installation",
+          "credit": "Real illustrative photograph; attribution and reuse terms on source page",
+          "licenseUrl": "https://commons.wikimedia.org"
         }
       ]
     },
@@ -4243,33 +4243,33 @@ window.TESLA_DATA = {
       "tagline": "Independent enquiry listing",
       "detail": "Indicative catalogue entry only. This is not confirmation of Tesla-manufactured stock, seller ownership, compatibility, installation, or availability. Request a written quote and verify all specifications before purchase.",
       "image": "https://images.unsplash.com/photo-1509391366360-2e959784a276?auto=format&fit=crop&w=1200&q=85",
-      "imageAlt": "Backup circuits installation quote — illustrative category photo",
+      "imageAlt": "Backup circuits installation quote — illustrative category photograph",
       "priceLabel": "Request quote",
       "supplierType": "Independent enquiry / service listing",
       "gallery": [
         {
           "src": "https://images.unsplash.com/photo-1509391366360-2e959784a276?auto=format&fit=crop&w=1200&q=85",
           "label": "Solar panels",
-          "credit": "Illustrative category photograph; see source page for reuse terms",
+          "credit": "Real illustrative photograph; attribution and reuse terms on source page",
           "licenseUrl": "https://unsplash.com/license"
         },
         {
           "src": "https://images.unsplash.com/photo-1497440001374-f26997328c1b?auto=format&fit=crop&w=1200&q=85",
           "label": "Solar roof",
-          "credit": "Illustrative category photograph; see source page for reuse terms",
+          "credit": "Real illustrative photograph; attribution and reuse terms on source page",
           "licenseUrl": "https://unsplash.com/license"
         },
         {
-          "src": "https://images.unsplash.com/photo-1508514177221-188b1cf16e9d?auto=format&fit=crop&w=1200&q=85",
-          "label": "Solar installation",
-          "credit": "Illustrative category photograph; see source page for reuse terms",
-          "licenseUrl": "https://unsplash.com/license"
+          "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Household%20solar%20energy%20storage%20system.jpg",
+          "label": "Home energy storage",
+          "credit": "Real illustrative photograph; attribution and reuse terms on source page",
+          "licenseUrl": "https://commons.wikimedia.org"
         },
         {
-          "src": "https://images.unsplash.com/photo-1473341304170-971c3d3e6e3e?auto=format&fit=crop&w=1200&q=85",
-          "label": "Energy equipment",
-          "credit": "Illustrative category photograph; see source page for reuse terms",
-          "licenseUrl": "https://unsplash.com/license"
+          "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Tesla%20Powerwall%20in%20Kenya.jpg",
+          "label": "Tesla Powerwall installation",
+          "credit": "Real illustrative photograph; attribution and reuse terms on source page",
+          "licenseUrl": "https://commons.wikimedia.org"
         }
       ]
     },
@@ -4280,33 +4280,33 @@ window.TESLA_DATA = {
       "tagline": "Independent enquiry listing",
       "detail": "Indicative catalogue entry only. This is not confirmation of Tesla-manufactured stock, seller ownership, compatibility, installation, or availability. Request a written quote and verify all specifications before purchase.",
       "image": "https://images.unsplash.com/photo-1509391366360-2e959784a276?auto=format&fit=crop&w=1200&q=85",
-      "imageAlt": "Battery enclosure weather cover — illustrative category photo",
+      "imageAlt": "Battery enclosure weather cover — illustrative category photograph",
       "priceLabel": "Request quote",
       "supplierType": "Independent enquiry / service listing",
       "gallery": [
         {
           "src": "https://images.unsplash.com/photo-1509391366360-2e959784a276?auto=format&fit=crop&w=1200&q=85",
           "label": "Solar panels",
-          "credit": "Illustrative category photograph; see source page for reuse terms",
+          "credit": "Real illustrative photograph; attribution and reuse terms on source page",
           "licenseUrl": "https://unsplash.com/license"
         },
         {
           "src": "https://images.unsplash.com/photo-1497440001374-f26997328c1b?auto=format&fit=crop&w=1200&q=85",
           "label": "Solar roof",
-          "credit": "Illustrative category photograph; see source page for reuse terms",
+          "credit": "Real illustrative photograph; attribution and reuse terms on source page",
           "licenseUrl": "https://unsplash.com/license"
         },
         {
-          "src": "https://images.unsplash.com/photo-1508514177221-188b1cf16e9d?auto=format&fit=crop&w=1200&q=85",
-          "label": "Solar installation",
-          "credit": "Illustrative category photograph; see source page for reuse terms",
-          "licenseUrl": "https://unsplash.com/license"
+          "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Household%20solar%20energy%20storage%20system.jpg",
+          "label": "Home energy storage",
+          "credit": "Real illustrative photograph; attribution and reuse terms on source page",
+          "licenseUrl": "https://commons.wikimedia.org"
         },
         {
-          "src": "https://images.unsplash.com/photo-1473341304170-971c3d3e6e3e?auto=format&fit=crop&w=1200&q=85",
-          "label": "Energy equipment",
-          "credit": "Illustrative category photograph; see source page for reuse terms",
-          "licenseUrl": "https://unsplash.com/license"
+          "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Tesla%20Powerwall%20in%20Kenya.jpg",
+          "label": "Tesla Powerwall installation",
+          "credit": "Real illustrative photograph; attribution and reuse terms on source page",
+          "licenseUrl": "https://commons.wikimedia.org"
         }
       ]
     },
@@ -4317,33 +4317,33 @@ window.TESLA_DATA = {
       "tagline": "Independent enquiry listing",
       "detail": "Indicative catalogue entry only. This is not confirmation of Tesla-manufactured stock, seller ownership, compatibility, installation, or availability. Request a written quote and verify all specifications before purchase.",
       "image": "https://images.unsplash.com/photo-1509391366360-2e959784a276?auto=format&fit=crop&w=1200&q=85",
-      "imageAlt": "Battery monitoring setup — illustrative category photo",
+      "imageAlt": "Battery monitoring setup — illustrative category photograph",
       "priceLabel": "Request quote",
       "supplierType": "Independent enquiry / service listing",
       "gallery": [
         {
           "src": "https://images.unsplash.com/photo-1509391366360-2e959784a276?auto=format&fit=crop&w=1200&q=85",
           "label": "Solar panels",
-          "credit": "Illustrative category photograph; see source page for reuse terms",
+          "credit": "Real illustrative photograph; attribution and reuse terms on source page",
           "licenseUrl": "https://unsplash.com/license"
         },
         {
           "src": "https://images.unsplash.com/photo-1497440001374-f26997328c1b?auto=format&fit=crop&w=1200&q=85",
           "label": "Solar roof",
-          "credit": "Illustrative category photograph; see source page for reuse terms",
+          "credit": "Real illustrative photograph; attribution and reuse terms on source page",
           "licenseUrl": "https://unsplash.com/license"
         },
         {
-          "src": "https://images.unsplash.com/photo-1508514177221-188b1cf16e9d?auto=format&fit=crop&w=1200&q=85",
-          "label": "Solar installation",
-          "credit": "Illustrative category photograph; see source page for reuse terms",
-          "licenseUrl": "https://unsplash.com/license"
+          "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Household%20solar%20energy%20storage%20system.jpg",
+          "label": "Home energy storage",
+          "credit": "Real illustrative photograph; attribution and reuse terms on source page",
+          "licenseUrl": "https://commons.wikimedia.org"
         },
         {
-          "src": "https://images.unsplash.com/photo-1473341304170-971c3d3e6e3e?auto=format&fit=crop&w=1200&q=85",
-          "label": "Energy equipment",
-          "credit": "Illustrative category photograph; see source page for reuse terms",
-          "licenseUrl": "https://unsplash.com/license"
+          "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Tesla%20Powerwall%20in%20Kenya.jpg",
+          "label": "Tesla Powerwall installation",
+          "credit": "Real illustrative photograph; attribution and reuse terms on source page",
+          "licenseUrl": "https://commons.wikimedia.org"
         }
       ]
     },
@@ -4354,33 +4354,33 @@ window.TESLA_DATA = {
       "tagline": "Independent enquiry listing",
       "detail": "Indicative catalogue entry only. This is not confirmation of Tesla-manufactured stock, seller ownership, compatibility, installation, or availability. Request a written quote and verify all specifications before purchase.",
       "image": "https://images.unsplash.com/photo-1509391366360-2e959784a276?auto=format&fit=crop&w=1200&q=85",
-      "imageAlt": "Battery safety inspection — illustrative category photo",
+      "imageAlt": "Battery safety inspection — illustrative category photograph",
       "priceLabel": "Request quote",
       "supplierType": "Independent enquiry / service listing",
       "gallery": [
         {
           "src": "https://images.unsplash.com/photo-1509391366360-2e959784a276?auto=format&fit=crop&w=1200&q=85",
           "label": "Solar panels",
-          "credit": "Illustrative category photograph; see source page for reuse terms",
+          "credit": "Real illustrative photograph; attribution and reuse terms on source page",
           "licenseUrl": "https://unsplash.com/license"
         },
         {
           "src": "https://images.unsplash.com/photo-1497440001374-f26997328c1b?auto=format&fit=crop&w=1200&q=85",
           "label": "Solar roof",
-          "credit": "Illustrative category photograph; see source page for reuse terms",
+          "credit": "Real illustrative photograph; attribution and reuse terms on source page",
           "licenseUrl": "https://unsplash.com/license"
         },
         {
-          "src": "https://images.unsplash.com/photo-1508514177221-188b1cf16e9d?auto=format&fit=crop&w=1200&q=85",
-          "label": "Solar installation",
-          "credit": "Illustrative category photograph; see source page for reuse terms",
-          "licenseUrl": "https://unsplash.com/license"
+          "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Household%20solar%20energy%20storage%20system.jpg",
+          "label": "Home energy storage",
+          "credit": "Real illustrative photograph; attribution and reuse terms on source page",
+          "licenseUrl": "https://commons.wikimedia.org"
         },
         {
-          "src": "https://images.unsplash.com/photo-1473341304170-971c3d3e6e3e?auto=format&fit=crop&w=1200&q=85",
-          "label": "Energy equipment",
-          "credit": "Illustrative category photograph; see source page for reuse terms",
-          "licenseUrl": "https://unsplash.com/license"
+          "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Tesla%20Powerwall%20in%20Kenya.jpg",
+          "label": "Tesla Powerwall installation",
+          "credit": "Real illustrative photograph; attribution and reuse terms on source page",
+          "licenseUrl": "https://commons.wikimedia.org"
         }
       ]
     },
@@ -4391,33 +4391,33 @@ window.TESLA_DATA = {
       "tagline": "Independent enquiry listing",
       "detail": "Indicative catalogue entry only. This is not confirmation of Tesla-manufactured stock, seller ownership, compatibility, installation, or availability. Request a written quote and verify all specifications before purchase.",
       "image": "https://images.unsplash.com/photo-1509391366360-2e959784a276?auto=format&fit=crop&w=1200&q=85",
-      "imageAlt": "Battery commissioning service — illustrative category photo",
+      "imageAlt": "Battery commissioning service — illustrative category photograph",
       "priceLabel": "Request quote",
       "supplierType": "Independent enquiry / service listing",
       "gallery": [
         {
           "src": "https://images.unsplash.com/photo-1509391366360-2e959784a276?auto=format&fit=crop&w=1200&q=85",
           "label": "Solar panels",
-          "credit": "Illustrative category photograph; see source page for reuse terms",
+          "credit": "Real illustrative photograph; attribution and reuse terms on source page",
           "licenseUrl": "https://unsplash.com/license"
         },
         {
           "src": "https://images.unsplash.com/photo-1497440001374-f26997328c1b?auto=format&fit=crop&w=1200&q=85",
           "label": "Solar roof",
-          "credit": "Illustrative category photograph; see source page for reuse terms",
+          "credit": "Real illustrative photograph; attribution and reuse terms on source page",
           "licenseUrl": "https://unsplash.com/license"
         },
         {
-          "src": "https://images.unsplash.com/photo-1508514177221-188b1cf16e9d?auto=format&fit=crop&w=1200&q=85",
-          "label": "Solar installation",
-          "credit": "Illustrative category photograph; see source page for reuse terms",
-          "licenseUrl": "https://unsplash.com/license"
+          "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Household%20solar%20energy%20storage%20system.jpg",
+          "label": "Home energy storage",
+          "credit": "Real illustrative photograph; attribution and reuse terms on source page",
+          "licenseUrl": "https://commons.wikimedia.org"
         },
         {
-          "src": "https://images.unsplash.com/photo-1473341304170-971c3d3e6e3e?auto=format&fit=crop&w=1200&q=85",
-          "label": "Energy equipment",
-          "credit": "Illustrative category photograph; see source page for reuse terms",
-          "licenseUrl": "https://unsplash.com/license"
+          "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Tesla%20Powerwall%20in%20Kenya.jpg",
+          "label": "Tesla Powerwall installation",
+          "credit": "Real illustrative photograph; attribution and reuse terms on source page",
+          "licenseUrl": "https://commons.wikimedia.org"
         }
       ]
     },
@@ -4428,33 +4428,33 @@ window.TESLA_DATA = {
       "tagline": "Independent enquiry listing",
       "detail": "Indicative catalogue entry only. This is not confirmation of Tesla-manufactured stock, seller ownership, compatibility, installation, or availability. Request a written quote and verify all specifications before purchase.",
       "image": "https://images.unsplash.com/photo-1509391366360-2e959784a276?auto=format&fit=crop&w=1200&q=85",
-      "imageAlt": "Solar battery maintenance visit — illustrative category photo",
+      "imageAlt": "Solar battery maintenance visit — illustrative category photograph",
       "priceLabel": "Request quote",
       "supplierType": "Independent enquiry / service listing",
       "gallery": [
         {
           "src": "https://images.unsplash.com/photo-1509391366360-2e959784a276?auto=format&fit=crop&w=1200&q=85",
           "label": "Solar panels",
-          "credit": "Illustrative category photograph; see source page for reuse terms",
+          "credit": "Real illustrative photograph; attribution and reuse terms on source page",
           "licenseUrl": "https://unsplash.com/license"
         },
         {
           "src": "https://images.unsplash.com/photo-1497440001374-f26997328c1b?auto=format&fit=crop&w=1200&q=85",
           "label": "Solar roof",
-          "credit": "Illustrative category photograph; see source page for reuse terms",
+          "credit": "Real illustrative photograph; attribution and reuse terms on source page",
           "licenseUrl": "https://unsplash.com/license"
         },
         {
-          "src": "https://images.unsplash.com/photo-1508514177221-188b1cf16e9d?auto=format&fit=crop&w=1200&q=85",
-          "label": "Solar installation",
-          "credit": "Illustrative category photograph; see source page for reuse terms",
-          "licenseUrl": "https://unsplash.com/license"
+          "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Household%20solar%20energy%20storage%20system.jpg",
+          "label": "Home energy storage",
+          "credit": "Real illustrative photograph; attribution and reuse terms on source page",
+          "licenseUrl": "https://commons.wikimedia.org"
         },
         {
-          "src": "https://images.unsplash.com/photo-1473341304170-971c3d3e6e3e?auto=format&fit=crop&w=1200&q=85",
-          "label": "Energy equipment",
-          "credit": "Illustrative category photograph; see source page for reuse terms",
-          "licenseUrl": "https://unsplash.com/license"
+          "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Tesla%20Powerwall%20in%20Kenya.jpg",
+          "label": "Tesla Powerwall installation",
+          "credit": "Real illustrative photograph; attribution and reuse terms on source page",
+          "licenseUrl": "https://commons.wikimedia.org"
         }
       ]
     },
@@ -4465,33 +4465,33 @@ window.TESLA_DATA = {
       "tagline": "Independent enquiry listing",
       "detail": "Indicative catalogue entry only. This is not confirmation of Tesla-manufactured stock, seller ownership, compatibility, installation, or availability. Request a written quote and verify all specifications before purchase.",
       "image": "https://images.unsplash.com/photo-1509391366360-2e959784a276?auto=format&fit=crop&w=1200&q=85",
-      "imageAlt": "Solar system performance audit — illustrative category photo",
+      "imageAlt": "Solar system performance audit — illustrative category photograph",
       "priceLabel": "Request quote",
       "supplierType": "Independent enquiry / service listing",
       "gallery": [
         {
           "src": "https://images.unsplash.com/photo-1509391366360-2e959784a276?auto=format&fit=crop&w=1200&q=85",
           "label": "Solar panels",
-          "credit": "Illustrative category photograph; see source page for reuse terms",
+          "credit": "Real illustrative photograph; attribution and reuse terms on source page",
           "licenseUrl": "https://unsplash.com/license"
         },
         {
           "src": "https://images.unsplash.com/photo-1497440001374-f26997328c1b?auto=format&fit=crop&w=1200&q=85",
           "label": "Solar roof",
-          "credit": "Illustrative category photograph; see source page for reuse terms",
+          "credit": "Real illustrative photograph; attribution and reuse terms on source page",
           "licenseUrl": "https://unsplash.com/license"
         },
         {
-          "src": "https://images.unsplash.com/photo-1508514177221-188b1cf16e9d?auto=format&fit=crop&w=1200&q=85",
-          "label": "Solar installation",
-          "credit": "Illustrative category photograph; see source page for reuse terms",
-          "licenseUrl": "https://unsplash.com/license"
+          "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Household%20solar%20energy%20storage%20system.jpg",
+          "label": "Home energy storage",
+          "credit": "Real illustrative photograph; attribution and reuse terms on source page",
+          "licenseUrl": "https://commons.wikimedia.org"
         },
         {
-          "src": "https://images.unsplash.com/photo-1473341304170-971c3d3e6e3e?auto=format&fit=crop&w=1200&q=85",
-          "label": "Energy equipment",
-          "credit": "Illustrative category photograph; see source page for reuse terms",
-          "licenseUrl": "https://unsplash.com/license"
+          "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Tesla%20Powerwall%20in%20Kenya.jpg",
+          "label": "Tesla Powerwall installation",
+          "credit": "Real illustrative photograph; attribution and reuse terms on source page",
+          "licenseUrl": "https://commons.wikimedia.org"
         }
       ]
     },
@@ -4502,33 +4502,33 @@ window.TESLA_DATA = {
       "tagline": "Independent enquiry listing",
       "detail": "Indicative catalogue entry only. This is not confirmation of Tesla-manufactured stock, seller ownership, compatibility, installation, or availability. Request a written quote and verify all specifications before purchase.",
       "image": "https://images.unsplash.com/photo-1509391366360-2e959784a276?auto=format&fit=crop&w=1200&q=85",
-      "imageAlt": "Off-grid solar design consultation — illustrative category photo",
+      "imageAlt": "Off-grid solar design consultation — illustrative category photograph",
       "priceLabel": "Request quote",
       "supplierType": "Independent enquiry / service listing",
       "gallery": [
         {
           "src": "https://images.unsplash.com/photo-1509391366360-2e959784a276?auto=format&fit=crop&w=1200&q=85",
           "label": "Solar panels",
-          "credit": "Illustrative category photograph; see source page for reuse terms",
+          "credit": "Real illustrative photograph; attribution and reuse terms on source page",
           "licenseUrl": "https://unsplash.com/license"
         },
         {
           "src": "https://images.unsplash.com/photo-1497440001374-f26997328c1b?auto=format&fit=crop&w=1200&q=85",
           "label": "Solar roof",
-          "credit": "Illustrative category photograph; see source page for reuse terms",
+          "credit": "Real illustrative photograph; attribution and reuse terms on source page",
           "licenseUrl": "https://unsplash.com/license"
         },
         {
-          "src": "https://images.unsplash.com/photo-1508514177221-188b1cf16e9d?auto=format&fit=crop&w=1200&q=85",
-          "label": "Solar installation",
-          "credit": "Illustrative category photograph; see source page for reuse terms",
-          "licenseUrl": "https://unsplash.com/license"
+          "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Household%20solar%20energy%20storage%20system.jpg",
+          "label": "Home energy storage",
+          "credit": "Real illustrative photograph; attribution and reuse terms on source page",
+          "licenseUrl": "https://commons.wikimedia.org"
         },
         {
-          "src": "https://images.unsplash.com/photo-1473341304170-971c3d3e6e3e?auto=format&fit=crop&w=1200&q=85",
-          "label": "Energy equipment",
-          "credit": "Illustrative category photograph; see source page for reuse terms",
-          "licenseUrl": "https://unsplash.com/license"
+          "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Tesla%20Powerwall%20in%20Kenya.jpg",
+          "label": "Tesla Powerwall installation",
+          "credit": "Real illustrative photograph; attribution and reuse terms on source page",
+          "licenseUrl": "https://commons.wikimedia.org"
         }
       ]
     },
@@ -4539,33 +4539,33 @@ window.TESLA_DATA = {
       "tagline": "Independent enquiry listing",
       "detail": "Indicative catalogue entry only. This is not confirmation of Tesla-manufactured stock, seller ownership, compatibility, installation, or availability. Request a written quote and verify all specifications before purchase.",
       "image": "https://images.unsplash.com/photo-1509391366360-2e959784a276?auto=format&fit=crop&w=1200&q=85",
-      "imageAlt": "Hybrid inverter assessment — illustrative category photo",
+      "imageAlt": "Hybrid inverter assessment — illustrative category photograph",
       "priceLabel": "Request quote",
       "supplierType": "Independent enquiry / service listing",
       "gallery": [
         {
           "src": "https://images.unsplash.com/photo-1509391366360-2e959784a276?auto=format&fit=crop&w=1200&q=85",
           "label": "Solar panels",
-          "credit": "Illustrative category photograph; see source page for reuse terms",
+          "credit": "Real illustrative photograph; attribution and reuse terms on source page",
           "licenseUrl": "https://unsplash.com/license"
         },
         {
           "src": "https://images.unsplash.com/photo-1497440001374-f26997328c1b?auto=format&fit=crop&w=1200&q=85",
           "label": "Solar roof",
-          "credit": "Illustrative category photograph; see source page for reuse terms",
+          "credit": "Real illustrative photograph; attribution and reuse terms on source page",
           "licenseUrl": "https://unsplash.com/license"
         },
         {
-          "src": "https://images.unsplash.com/photo-1508514177221-188b1cf16e9d?auto=format&fit=crop&w=1200&q=85",
-          "label": "Solar installation",
-          "credit": "Illustrative category photograph; see source page for reuse terms",
-          "licenseUrl": "https://unsplash.com/license"
+          "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Household%20solar%20energy%20storage%20system.jpg",
+          "label": "Home energy storage",
+          "credit": "Real illustrative photograph; attribution and reuse terms on source page",
+          "licenseUrl": "https://commons.wikimedia.org"
         },
         {
-          "src": "https://images.unsplash.com/photo-1473341304170-971c3d3e6e3e?auto=format&fit=crop&w=1200&q=85",
-          "label": "Energy equipment",
-          "credit": "Illustrative category photograph; see source page for reuse terms",
-          "licenseUrl": "https://unsplash.com/license"
+          "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Tesla%20Powerwall%20in%20Kenya.jpg",
+          "label": "Tesla Powerwall installation",
+          "credit": "Real illustrative photograph; attribution and reuse terms on source page",
+          "licenseUrl": "https://commons.wikimedia.org"
         }
       ]
     },
@@ -4576,33 +4576,33 @@ window.TESLA_DATA = {
       "tagline": "Independent enquiry listing",
       "detail": "Indicative catalogue entry only. This is not confirmation of Tesla-manufactured stock, seller ownership, compatibility, installation, or availability. Request a written quote and verify all specifications before purchase.",
       "image": "https://images.unsplash.com/photo-1509391366360-2e959784a276?auto=format&fit=crop&w=1200&q=85",
-      "imageAlt": "Solar carport feasibility study — illustrative category photo",
+      "imageAlt": "Solar carport feasibility study — illustrative category photograph",
       "priceLabel": "Request quote",
       "supplierType": "Independent enquiry / service listing",
       "gallery": [
         {
           "src": "https://images.unsplash.com/photo-1509391366360-2e959784a276?auto=format&fit=crop&w=1200&q=85",
           "label": "Solar panels",
-          "credit": "Illustrative category photograph; see source page for reuse terms",
+          "credit": "Real illustrative photograph; attribution and reuse terms on source page",
           "licenseUrl": "https://unsplash.com/license"
         },
         {
           "src": "https://images.unsplash.com/photo-1497440001374-f26997328c1b?auto=format&fit=crop&w=1200&q=85",
           "label": "Solar roof",
-          "credit": "Illustrative category photograph; see source page for reuse terms",
+          "credit": "Real illustrative photograph; attribution and reuse terms on source page",
           "licenseUrl": "https://unsplash.com/license"
         },
         {
-          "src": "https://images.unsplash.com/photo-1508514177221-188b1cf16e9d?auto=format&fit=crop&w=1200&q=85",
-          "label": "Solar installation",
-          "credit": "Illustrative category photograph; see source page for reuse terms",
-          "licenseUrl": "https://unsplash.com/license"
+          "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Household%20solar%20energy%20storage%20system.jpg",
+          "label": "Home energy storage",
+          "credit": "Real illustrative photograph; attribution and reuse terms on source page",
+          "licenseUrl": "https://commons.wikimedia.org"
         },
         {
-          "src": "https://images.unsplash.com/photo-1473341304170-971c3d3e6e3e?auto=format&fit=crop&w=1200&q=85",
-          "label": "Energy equipment",
-          "credit": "Illustrative category photograph; see source page for reuse terms",
-          "licenseUrl": "https://unsplash.com/license"
+          "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Tesla%20Powerwall%20in%20Kenya.jpg",
+          "label": "Tesla Powerwall installation",
+          "credit": "Real illustrative photograph; attribution and reuse terms on source page",
+          "licenseUrl": "https://commons.wikimedia.org"
         }
       ]
     },
@@ -4613,33 +4613,33 @@ window.TESLA_DATA = {
       "tagline": "Independent enquiry listing",
       "detail": "Indicative catalogue entry only. This is not confirmation of Tesla-manufactured stock, seller ownership, compatibility, installation, or availability. Request a written quote and verify all specifications before purchase.",
       "image": "https://images.unsplash.com/photo-1509391366360-2e959784a276?auto=format&fit=crop&w=1200&q=85",
-      "imageAlt": "Ground-mount solar feasibility study — illustrative category photo",
+      "imageAlt": "Ground-mount solar feasibility study — illustrative category photograph",
       "priceLabel": "Request quote",
       "supplierType": "Independent enquiry / service listing",
       "gallery": [
         {
           "src": "https://images.unsplash.com/photo-1509391366360-2e959784a276?auto=format&fit=crop&w=1200&q=85",
           "label": "Solar panels",
-          "credit": "Illustrative category photograph; see source page for reuse terms",
+          "credit": "Real illustrative photograph; attribution and reuse terms on source page",
           "licenseUrl": "https://unsplash.com/license"
         },
         {
           "src": "https://images.unsplash.com/photo-1497440001374-f26997328c1b?auto=format&fit=crop&w=1200&q=85",
           "label": "Solar roof",
-          "credit": "Illustrative category photograph; see source page for reuse terms",
+          "credit": "Real illustrative photograph; attribution and reuse terms on source page",
           "licenseUrl": "https://unsplash.com/license"
         },
         {
-          "src": "https://images.unsplash.com/photo-1508514177221-188b1cf16e9d?auto=format&fit=crop&w=1200&q=85",
-          "label": "Solar installation",
-          "credit": "Illustrative category photograph; see source page for reuse terms",
-          "licenseUrl": "https://unsplash.com/license"
+          "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Household%20solar%20energy%20storage%20system.jpg",
+          "label": "Home energy storage",
+          "credit": "Real illustrative photograph; attribution and reuse terms on source page",
+          "licenseUrl": "https://commons.wikimedia.org"
         },
         {
-          "src": "https://images.unsplash.com/photo-1473341304170-971c3d3e6e3e?auto=format&fit=crop&w=1200&q=85",
-          "label": "Energy equipment",
-          "credit": "Illustrative category photograph; see source page for reuse terms",
-          "licenseUrl": "https://unsplash.com/license"
+          "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Tesla%20Powerwall%20in%20Kenya.jpg",
+          "label": "Tesla Powerwall installation",
+          "credit": "Real illustrative photograph; attribution and reuse terms on source page",
+          "licenseUrl": "https://commons.wikimedia.org"
         }
       ]
     },
@@ -4650,33 +4650,33 @@ window.TESLA_DATA = {
       "tagline": "Independent enquiry listing",
       "detail": "Indicative catalogue entry only. This is not confirmation of Tesla-manufactured stock, seller ownership, compatibility, installation, or availability. Request a written quote and verify all specifications before purchase.",
       "image": "https://images.unsplash.com/photo-1509391366360-2e959784a276?auto=format&fit=crop&w=1200&q=85",
-      "imageAlt": "Solar panel replacement quote — illustrative category photo",
+      "imageAlt": "Solar panel replacement quote — illustrative category photograph",
       "priceLabel": "Request quote",
       "supplierType": "Independent enquiry / service listing",
       "gallery": [
         {
           "src": "https://images.unsplash.com/photo-1509391366360-2e959784a276?auto=format&fit=crop&w=1200&q=85",
           "label": "Solar panels",
-          "credit": "Illustrative category photograph; see source page for reuse terms",
+          "credit": "Real illustrative photograph; attribution and reuse terms on source page",
           "licenseUrl": "https://unsplash.com/license"
         },
         {
           "src": "https://images.unsplash.com/photo-1497440001374-f26997328c1b?auto=format&fit=crop&w=1200&q=85",
           "label": "Solar roof",
-          "credit": "Illustrative category photograph; see source page for reuse terms",
+          "credit": "Real illustrative photograph; attribution and reuse terms on source page",
           "licenseUrl": "https://unsplash.com/license"
         },
         {
-          "src": "https://images.unsplash.com/photo-1508514177221-188b1cf16e9d?auto=format&fit=crop&w=1200&q=85",
-          "label": "Solar installation",
-          "credit": "Illustrative category photograph; see source page for reuse terms",
-          "licenseUrl": "https://unsplash.com/license"
+          "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Household%20solar%20energy%20storage%20system.jpg",
+          "label": "Home energy storage",
+          "credit": "Real illustrative photograph; attribution and reuse terms on source page",
+          "licenseUrl": "https://commons.wikimedia.org"
         },
         {
-          "src": "https://images.unsplash.com/photo-1473341304170-971c3d3e6e3e?auto=format&fit=crop&w=1200&q=85",
-          "label": "Energy equipment",
-          "credit": "Illustrative category photograph; see source page for reuse terms",
-          "licenseUrl": "https://unsplash.com/license"
+          "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Tesla%20Powerwall%20in%20Kenya.jpg",
+          "label": "Tesla Powerwall installation",
+          "credit": "Real illustrative photograph; attribution and reuse terms on source page",
+          "licenseUrl": "https://commons.wikimedia.org"
         }
       ]
     },
@@ -4687,33 +4687,33 @@ window.TESLA_DATA = {
       "tagline": "Independent enquiry listing",
       "detail": "Indicative catalogue entry only. This is not confirmation of Tesla-manufactured stock, seller ownership, compatibility, installation, or availability. Request a written quote and verify all specifications before purchase.",
       "image": "https://images.unsplash.com/photo-1509391366360-2e959784a276?auto=format&fit=crop&w=1200&q=85",
-      "imageAlt": "Solar panel repair assessment — illustrative category photo",
+      "imageAlt": "Solar panel repair assessment — illustrative category photograph",
       "priceLabel": "Request quote",
       "supplierType": "Independent enquiry / service listing",
       "gallery": [
         {
           "src": "https://images.unsplash.com/photo-1509391366360-2e959784a276?auto=format&fit=crop&w=1200&q=85",
           "label": "Solar panels",
-          "credit": "Illustrative category photograph; see source page for reuse terms",
+          "credit": "Real illustrative photograph; attribution and reuse terms on source page",
           "licenseUrl": "https://unsplash.com/license"
         },
         {
           "src": "https://images.unsplash.com/photo-1497440001374-f26997328c1b?auto=format&fit=crop&w=1200&q=85",
           "label": "Solar roof",
-          "credit": "Illustrative category photograph; see source page for reuse terms",
+          "credit": "Real illustrative photograph; attribution and reuse terms on source page",
           "licenseUrl": "https://unsplash.com/license"
         },
         {
-          "src": "https://images.unsplash.com/photo-1508514177221-188b1cf16e9d?auto=format&fit=crop&w=1200&q=85",
-          "label": "Solar installation",
-          "credit": "Illustrative category photograph; see source page for reuse terms",
-          "licenseUrl": "https://unsplash.com/license"
+          "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Household%20solar%20energy%20storage%20system.jpg",
+          "label": "Home energy storage",
+          "credit": "Real illustrative photograph; attribution and reuse terms on source page",
+          "licenseUrl": "https://commons.wikimedia.org"
         },
         {
-          "src": "https://images.unsplash.com/photo-1473341304170-971c3d3e6e3e?auto=format&fit=crop&w=1200&q=85",
-          "label": "Energy equipment",
-          "credit": "Illustrative category photograph; see source page for reuse terms",
-          "licenseUrl": "https://unsplash.com/license"
+          "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Tesla%20Powerwall%20in%20Kenya.jpg",
+          "label": "Tesla Powerwall installation",
+          "credit": "Real illustrative photograph; attribution and reuse terms on source page",
+          "licenseUrl": "https://commons.wikimedia.org"
         }
       ]
     },
@@ -4724,33 +4724,33 @@ window.TESLA_DATA = {
       "tagline": "Independent enquiry listing",
       "detail": "Indicative catalogue entry only. This is not confirmation of Tesla-manufactured stock, seller ownership, compatibility, installation, or availability. Request a written quote and verify all specifications before purchase.",
       "image": "https://images.unsplash.com/photo-1509391366360-2e959784a276?auto=format&fit=crop&w=1200&q=85",
-      "imageAlt": "Solar system removal and reinstall quote — illustrative category photo",
+      "imageAlt": "Solar system removal and reinstall quote — illustrative category photograph",
       "priceLabel": "Request quote",
       "supplierType": "Independent enquiry / service listing",
       "gallery": [
         {
           "src": "https://images.unsplash.com/photo-1509391366360-2e959784a276?auto=format&fit=crop&w=1200&q=85",
           "label": "Solar panels",
-          "credit": "Illustrative category photograph; see source page for reuse terms",
+          "credit": "Real illustrative photograph; attribution and reuse terms on source page",
           "licenseUrl": "https://unsplash.com/license"
         },
         {
           "src": "https://images.unsplash.com/photo-1497440001374-f26997328c1b?auto=format&fit=crop&w=1200&q=85",
           "label": "Solar roof",
-          "credit": "Illustrative category photograph; see source page for reuse terms",
+          "credit": "Real illustrative photograph; attribution and reuse terms on source page",
           "licenseUrl": "https://unsplash.com/license"
         },
         {
-          "src": "https://images.unsplash.com/photo-1508514177221-188b1cf16e9d?auto=format&fit=crop&w=1200&q=85",
-          "label": "Solar installation",
-          "credit": "Illustrative category photograph; see source page for reuse terms",
-          "licenseUrl": "https://unsplash.com/license"
+          "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Household%20solar%20energy%20storage%20system.jpg",
+          "label": "Home energy storage",
+          "credit": "Real illustrative photograph; attribution and reuse terms on source page",
+          "licenseUrl": "https://commons.wikimedia.org"
         },
         {
-          "src": "https://images.unsplash.com/photo-1473341304170-971c3d3e6e3e?auto=format&fit=crop&w=1200&q=85",
-          "label": "Energy equipment",
-          "credit": "Illustrative category photograph; see source page for reuse terms",
-          "licenseUrl": "https://unsplash.com/license"
+          "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Tesla%20Powerwall%20in%20Kenya.jpg",
+          "label": "Tesla Powerwall installation",
+          "credit": "Real illustrative photograph; attribution and reuse terms on source page",
+          "licenseUrl": "https://commons.wikimedia.org"
         }
       ]
     },
@@ -4761,33 +4761,33 @@ window.TESLA_DATA = {
       "tagline": "Independent enquiry listing",
       "detail": "Indicative catalogue entry only. This is not confirmation of Tesla-manufactured stock, seller ownership, compatibility, installation, or availability. Request a written quote and verify all specifications before purchase.",
       "image": "https://images.unsplash.com/photo-1509391366360-2e959784a276?auto=format&fit=crop&w=1200&q=85",
-      "imageAlt": "Solar system permitting assistance — illustrative category photo",
+      "imageAlt": "Solar system permitting assistance — illustrative category photograph",
       "priceLabel": "Request quote",
       "supplierType": "Independent enquiry / service listing",
       "gallery": [
         {
           "src": "https://images.unsplash.com/photo-1509391366360-2e959784a276?auto=format&fit=crop&w=1200&q=85",
           "label": "Solar panels",
-          "credit": "Illustrative category photograph; see source page for reuse terms",
+          "credit": "Real illustrative photograph; attribution and reuse terms on source page",
           "licenseUrl": "https://unsplash.com/license"
         },
         {
           "src": "https://images.unsplash.com/photo-1497440001374-f26997328c1b?auto=format&fit=crop&w=1200&q=85",
           "label": "Solar roof",
-          "credit": "Illustrative category photograph; see source page for reuse terms",
+          "credit": "Real illustrative photograph; attribution and reuse terms on source page",
           "licenseUrl": "https://unsplash.com/license"
         },
         {
-          "src": "https://images.unsplash.com/photo-1508514177221-188b1cf16e9d?auto=format&fit=crop&w=1200&q=85",
-          "label": "Solar installation",
-          "credit": "Illustrative category photograph; see source page for reuse terms",
-          "licenseUrl": "https://unsplash.com/license"
+          "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Household%20solar%20energy%20storage%20system.jpg",
+          "label": "Home energy storage",
+          "credit": "Real illustrative photograph; attribution and reuse terms on source page",
+          "licenseUrl": "https://commons.wikimedia.org"
         },
         {
-          "src": "https://images.unsplash.com/photo-1473341304170-971c3d3e6e3e?auto=format&fit=crop&w=1200&q=85",
-          "label": "Energy equipment",
-          "credit": "Illustrative category photograph; see source page for reuse terms",
-          "licenseUrl": "https://unsplash.com/license"
+          "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Tesla%20Powerwall%20in%20Kenya.jpg",
+          "label": "Tesla Powerwall installation",
+          "credit": "Real illustrative photograph; attribution and reuse terms on source page",
+          "licenseUrl": "https://commons.wikimedia.org"
         }
       ]
     },
@@ -4798,33 +4798,33 @@ window.TESLA_DATA = {
       "tagline": "Independent enquiry listing",
       "detail": "Indicative catalogue entry only. This is not confirmation of Tesla-manufactured stock, seller ownership, compatibility, installation, or availability. Request a written quote and verify all specifications before purchase.",
       "image": "https://images.unsplash.com/photo-1509391366360-2e959784a276?auto=format&fit=crop&w=1200&q=85",
-      "imageAlt": "Solar utility interconnection support — illustrative category photo",
+      "imageAlt": "Solar utility interconnection support — illustrative category photograph",
       "priceLabel": "Request quote",
       "supplierType": "Independent enquiry / service listing",
       "gallery": [
         {
           "src": "https://images.unsplash.com/photo-1509391366360-2e959784a276?auto=format&fit=crop&w=1200&q=85",
           "label": "Solar panels",
-          "credit": "Illustrative category photograph; see source page for reuse terms",
+          "credit": "Real illustrative photograph; attribution and reuse terms on source page",
           "licenseUrl": "https://unsplash.com/license"
         },
         {
           "src": "https://images.unsplash.com/photo-1497440001374-f26997328c1b?auto=format&fit=crop&w=1200&q=85",
           "label": "Solar roof",
-          "credit": "Illustrative category photograph; see source page for reuse terms",
+          "credit": "Real illustrative photograph; attribution and reuse terms on source page",
           "licenseUrl": "https://unsplash.com/license"
         },
         {
-          "src": "https://images.unsplash.com/photo-1508514177221-188b1cf16e9d?auto=format&fit=crop&w=1200&q=85",
-          "label": "Solar installation",
-          "credit": "Illustrative category photograph; see source page for reuse terms",
-          "licenseUrl": "https://unsplash.com/license"
+          "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Household%20solar%20energy%20storage%20system.jpg",
+          "label": "Home energy storage",
+          "credit": "Real illustrative photograph; attribution and reuse terms on source page",
+          "licenseUrl": "https://commons.wikimedia.org"
         },
         {
-          "src": "https://images.unsplash.com/photo-1473341304170-971c3d3e6e3e?auto=format&fit=crop&w=1200&q=85",
-          "label": "Energy equipment",
-          "credit": "Illustrative category photograph; see source page for reuse terms",
-          "licenseUrl": "https://unsplash.com/license"
+          "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Tesla%20Powerwall%20in%20Kenya.jpg",
+          "label": "Tesla Powerwall installation",
+          "credit": "Real illustrative photograph; attribution and reuse terms on source page",
+          "licenseUrl": "https://commons.wikimedia.org"
         }
       ]
     },
@@ -4835,33 +4835,33 @@ window.TESLA_DATA = {
       "tagline": "Independent enquiry listing",
       "detail": "Indicative catalogue entry only. This is not confirmation of Tesla-manufactured stock, seller ownership, compatibility, installation, or availability. Request a written quote and verify all specifications before purchase.",
       "image": "https://images.unsplash.com/photo-1509391366360-2e959784a276?auto=format&fit=crop&w=1200&q=85",
-      "imageAlt": "Solar energy savings assessment — illustrative category photo",
+      "imageAlt": "Solar energy savings assessment — illustrative category photograph",
       "priceLabel": "Request quote",
       "supplierType": "Independent enquiry / service listing",
       "gallery": [
         {
           "src": "https://images.unsplash.com/photo-1509391366360-2e959784a276?auto=format&fit=crop&w=1200&q=85",
           "label": "Solar panels",
-          "credit": "Illustrative category photograph; see source page for reuse terms",
+          "credit": "Real illustrative photograph; attribution and reuse terms on source page",
           "licenseUrl": "https://unsplash.com/license"
         },
         {
           "src": "https://images.unsplash.com/photo-1497440001374-f26997328c1b?auto=format&fit=crop&w=1200&q=85",
           "label": "Solar roof",
-          "credit": "Illustrative category photograph; see source page for reuse terms",
+          "credit": "Real illustrative photograph; attribution and reuse terms on source page",
           "licenseUrl": "https://unsplash.com/license"
         },
         {
-          "src": "https://images.unsplash.com/photo-1508514177221-188b1cf16e9d?auto=format&fit=crop&w=1200&q=85",
-          "label": "Solar installation",
-          "credit": "Illustrative category photograph; see source page for reuse terms",
-          "licenseUrl": "https://unsplash.com/license"
+          "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Household%20solar%20energy%20storage%20system.jpg",
+          "label": "Home energy storage",
+          "credit": "Real illustrative photograph; attribution and reuse terms on source page",
+          "licenseUrl": "https://commons.wikimedia.org"
         },
         {
-          "src": "https://images.unsplash.com/photo-1473341304170-971c3d3e6e3e?auto=format&fit=crop&w=1200&q=85",
-          "label": "Energy equipment",
-          "credit": "Illustrative category photograph; see source page for reuse terms",
-          "licenseUrl": "https://unsplash.com/license"
+          "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Tesla%20Powerwall%20in%20Kenya.jpg",
+          "label": "Tesla Powerwall installation",
+          "credit": "Real illustrative photograph; attribution and reuse terms on source page",
+          "licenseUrl": "https://commons.wikimedia.org"
         }
       ]
     },
@@ -4872,33 +4872,33 @@ window.TESLA_DATA = {
       "tagline": "Independent enquiry listing",
       "detail": "Indicative catalogue entry only. This is not confirmation of Tesla-manufactured stock, seller ownership, compatibility, installation, or availability. Request a written quote and verify all specifications before purchase.",
       "image": "https://images.unsplash.com/photo-1497366754035-f200968a6e72?auto=format&fit=crop&w=1200&q=85",
-      "imageAlt": "Smart home energy consultation — illustrative category photo",
+      "imageAlt": "Smart home energy consultation — illustrative category photograph",
       "priceLabel": "Request quote",
       "supplierType": "Independent enquiry / service listing",
       "gallery": [
         {
           "src": "https://images.unsplash.com/photo-1497366754035-f200968a6e72?auto=format&fit=crop&w=1200&q=85",
           "label": "Smart home controls",
-          "credit": "Illustrative category photograph; see source page for reuse terms",
+          "credit": "Real illustrative photograph; attribution and reuse terms on source page",
           "licenseUrl": "https://unsplash.com/license"
         },
         {
           "src": "https://images.unsplash.com/photo-1558008258-3256797b43f3?auto=format&fit=crop&w=1200&q=85",
           "label": "Home automation",
-          "credit": "Illustrative category photograph; see source page for reuse terms",
+          "credit": "Real illustrative photograph; attribution and reuse terms on source page",
           "licenseUrl": "https://unsplash.com/license"
         },
         {
           "src": "https://images.unsplash.com/photo-1558618666-fcd25c85cd64?auto=format&fit=crop&w=1200&q=85",
           "label": "Home technology",
-          "credit": "Illustrative category photograph; see source page for reuse terms",
+          "credit": "Real illustrative photograph; attribution and reuse terms on source page",
           "licenseUrl": "https://unsplash.com/license"
         },
         {
-          "src": "https://images.unsplash.com/photo-1509391366360-2e959784a276?auto=format&fit=crop&w=1200&q=85",
-          "label": "Solar energy",
-          "credit": "Illustrative category photograph; see source page for reuse terms",
-          "licenseUrl": "https://unsplash.com/license"
+          "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Household%20solar%20energy%20storage%20system.jpg",
+          "label": "Home energy storage",
+          "credit": "Real illustrative photograph; attribution and reuse terms on source page",
+          "licenseUrl": "https://commons.wikimedia.org"
         }
       ]
     },
@@ -4909,33 +4909,33 @@ window.TESLA_DATA = {
       "tagline": "Independent enquiry listing",
       "detail": "Indicative catalogue entry only. This is not confirmation of Tesla-manufactured stock, seller ownership, compatibility, installation, or availability. Request a written quote and verify all specifications before purchase.",
       "image": "https://images.unsplash.com/photo-1497366754035-f200968a6e72?auto=format&fit=crop&w=1200&q=85",
-      "imageAlt": "Whole-home backup design — illustrative category photo",
+      "imageAlt": "Whole-home backup design — illustrative category photograph",
       "priceLabel": "Request quote",
       "supplierType": "Independent enquiry / service listing",
       "gallery": [
         {
           "src": "https://images.unsplash.com/photo-1497366754035-f200968a6e72?auto=format&fit=crop&w=1200&q=85",
           "label": "Smart home controls",
-          "credit": "Illustrative category photograph; see source page for reuse terms",
+          "credit": "Real illustrative photograph; attribution and reuse terms on source page",
           "licenseUrl": "https://unsplash.com/license"
         },
         {
           "src": "https://images.unsplash.com/photo-1558008258-3256797b43f3?auto=format&fit=crop&w=1200&q=85",
           "label": "Home automation",
-          "credit": "Illustrative category photograph; see source page for reuse terms",
+          "credit": "Real illustrative photograph; attribution and reuse terms on source page",
           "licenseUrl": "https://unsplash.com/license"
         },
         {
           "src": "https://images.unsplash.com/photo-1558618666-fcd25c85cd64?auto=format&fit=crop&w=1200&q=85",
           "label": "Home technology",
-          "credit": "Illustrative category photograph; see source page for reuse terms",
+          "credit": "Real illustrative photograph; attribution and reuse terms on source page",
           "licenseUrl": "https://unsplash.com/license"
         },
         {
-          "src": "https://images.unsplash.com/photo-1509391366360-2e959784a276?auto=format&fit=crop&w=1200&q=85",
-          "label": "Solar energy",
-          "credit": "Illustrative category photograph; see source page for reuse terms",
-          "licenseUrl": "https://unsplash.com/license"
+          "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Household%20solar%20energy%20storage%20system.jpg",
+          "label": "Home energy storage",
+          "credit": "Real illustrative photograph; attribution and reuse terms on source page",
+          "licenseUrl": "https://commons.wikimedia.org"
         }
       ]
     },
@@ -4946,33 +4946,33 @@ window.TESLA_DATA = {
       "tagline": "Independent enquiry listing",
       "detail": "Indicative catalogue entry only. This is not confirmation of Tesla-manufactured stock, seller ownership, compatibility, installation, or availability. Request a written quote and verify all specifications before purchase.",
       "image": "https://images.unsplash.com/photo-1497366754035-f200968a6e72?auto=format&fit=crop&w=1200&q=85",
-      "imageAlt": "Essential-load backup package — illustrative category photo",
+      "imageAlt": "Essential-load backup package — illustrative category photograph",
       "priceLabel": "Request quote",
       "supplierType": "Independent enquiry / service listing",
       "gallery": [
         {
           "src": "https://images.unsplash.com/photo-1497366754035-f200968a6e72?auto=format&fit=crop&w=1200&q=85",
           "label": "Smart home controls",
-          "credit": "Illustrative category photograph; see source page for reuse terms",
+          "credit": "Real illustrative photograph; attribution and reuse terms on source page",
           "licenseUrl": "https://unsplash.com/license"
         },
         {
           "src": "https://images.unsplash.com/photo-1558008258-3256797b43f3?auto=format&fit=crop&w=1200&q=85",
           "label": "Home automation",
-          "credit": "Illustrative category photograph; see source page for reuse terms",
+          "credit": "Real illustrative photograph; attribution and reuse terms on source page",
           "licenseUrl": "https://unsplash.com/license"
         },
         {
           "src": "https://images.unsplash.com/photo-1558618666-fcd25c85cd64?auto=format&fit=crop&w=1200&q=85",
           "label": "Home technology",
-          "credit": "Illustrative category photograph; see source page for reuse terms",
+          "credit": "Real illustrative photograph; attribution and reuse terms on source page",
           "licenseUrl": "https://unsplash.com/license"
         },
         {
-          "src": "https://images.unsplash.com/photo-1509391366360-2e959784a276?auto=format&fit=crop&w=1200&q=85",
-          "label": "Solar energy",
-          "credit": "Illustrative category photograph; see source page for reuse terms",
-          "licenseUrl": "https://unsplash.com/license"
+          "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Household%20solar%20energy%20storage%20system.jpg",
+          "label": "Home energy storage",
+          "credit": "Real illustrative photograph; attribution and reuse terms on source page",
+          "licenseUrl": "https://commons.wikimedia.org"
         }
       ]
     },
@@ -4983,33 +4983,33 @@ window.TESLA_DATA = {
       "tagline": "Independent enquiry listing",
       "detail": "Indicative catalogue entry only. This is not confirmation of Tesla-manufactured stock, seller ownership, compatibility, installation, or availability. Request a written quote and verify all specifications before purchase.",
       "image": "https://images.unsplash.com/photo-1497366754035-f200968a6e72?auto=format&fit=crop&w=1200&q=85",
-      "imageAlt": "Whole-home energy monitoring package — illustrative category photo",
+      "imageAlt": "Whole-home energy monitoring package — illustrative category photograph",
       "priceLabel": "Request quote",
       "supplierType": "Independent enquiry / service listing",
       "gallery": [
         {
           "src": "https://images.unsplash.com/photo-1497366754035-f200968a6e72?auto=format&fit=crop&w=1200&q=85",
           "label": "Smart home controls",
-          "credit": "Illustrative category photograph; see source page for reuse terms",
+          "credit": "Real illustrative photograph; attribution and reuse terms on source page",
           "licenseUrl": "https://unsplash.com/license"
         },
         {
           "src": "https://images.unsplash.com/photo-1558008258-3256797b43f3?auto=format&fit=crop&w=1200&q=85",
           "label": "Home automation",
-          "credit": "Illustrative category photograph; see source page for reuse terms",
+          "credit": "Real illustrative photograph; attribution and reuse terms on source page",
           "licenseUrl": "https://unsplash.com/license"
         },
         {
           "src": "https://images.unsplash.com/photo-1558618666-fcd25c85cd64?auto=format&fit=crop&w=1200&q=85",
           "label": "Home technology",
-          "credit": "Illustrative category photograph; see source page for reuse terms",
+          "credit": "Real illustrative photograph; attribution and reuse terms on source page",
           "licenseUrl": "https://unsplash.com/license"
         },
         {
-          "src": "https://images.unsplash.com/photo-1509391366360-2e959784a276?auto=format&fit=crop&w=1200&q=85",
-          "label": "Solar energy",
-          "credit": "Illustrative category photograph; see source page for reuse terms",
-          "licenseUrl": "https://unsplash.com/license"
+          "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Household%20solar%20energy%20storage%20system.jpg",
+          "label": "Home energy storage",
+          "credit": "Real illustrative photograph; attribution and reuse terms on source page",
+          "licenseUrl": "https://commons.wikimedia.org"
         }
       ]
     },
@@ -5020,33 +5020,33 @@ window.TESLA_DATA = {
       "tagline": "Independent enquiry listing",
       "detail": "Indicative catalogue entry only. This is not confirmation of Tesla-manufactured stock, seller ownership, compatibility, installation, or availability. Request a written quote and verify all specifications before purchase.",
       "image": "https://images.unsplash.com/photo-1497366754035-f200968a6e72?auto=format&fit=crop&w=1200&q=85",
-      "imageAlt": "Smart electrical panel assessment — illustrative category photo",
+      "imageAlt": "Smart electrical panel assessment — illustrative category photograph",
       "priceLabel": "Request quote",
       "supplierType": "Independent enquiry / service listing",
       "gallery": [
         {
           "src": "https://images.unsplash.com/photo-1497366754035-f200968a6e72?auto=format&fit=crop&w=1200&q=85",
           "label": "Smart home controls",
-          "credit": "Illustrative category photograph; see source page for reuse terms",
+          "credit": "Real illustrative photograph; attribution and reuse terms on source page",
           "licenseUrl": "https://unsplash.com/license"
         },
         {
           "src": "https://images.unsplash.com/photo-1558008258-3256797b43f3?auto=format&fit=crop&w=1200&q=85",
           "label": "Home automation",
-          "credit": "Illustrative category photograph; see source page for reuse terms",
+          "credit": "Real illustrative photograph; attribution and reuse terms on source page",
           "licenseUrl": "https://unsplash.com/license"
         },
         {
           "src": "https://images.unsplash.com/photo-1558618666-fcd25c85cd64?auto=format&fit=crop&w=1200&q=85",
           "label": "Home technology",
-          "credit": "Illustrative category photograph; see source page for reuse terms",
+          "credit": "Real illustrative photograph; attribution and reuse terms on source page",
           "licenseUrl": "https://unsplash.com/license"
         },
         {
-          "src": "https://images.unsplash.com/photo-1509391366360-2e959784a276?auto=format&fit=crop&w=1200&q=85",
-          "label": "Solar energy",
-          "credit": "Illustrative category photograph; see source page for reuse terms",
-          "licenseUrl": "https://unsplash.com/license"
+          "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Household%20solar%20energy%20storage%20system.jpg",
+          "label": "Home energy storage",
+          "credit": "Real illustrative photograph; attribution and reuse terms on source page",
+          "licenseUrl": "https://commons.wikimedia.org"
         }
       ]
     },
@@ -5057,33 +5057,33 @@ window.TESLA_DATA = {
       "tagline": "Independent enquiry listing",
       "detail": "Indicative catalogue entry only. This is not confirmation of Tesla-manufactured stock, seller ownership, compatibility, installation, or availability. Request a written quote and verify all specifications before purchase.",
       "image": "https://images.unsplash.com/photo-1497366754035-f200968a6e72?auto=format&fit=crop&w=1200&q=85",
-      "imageAlt": "Home energy dashboard setup — illustrative category photo",
+      "imageAlt": "Home energy dashboard setup — illustrative category photograph",
       "priceLabel": "Request quote",
       "supplierType": "Independent enquiry / service listing",
       "gallery": [
         {
           "src": "https://images.unsplash.com/photo-1497366754035-f200968a6e72?auto=format&fit=crop&w=1200&q=85",
           "label": "Smart home controls",
-          "credit": "Illustrative category photograph; see source page for reuse terms",
+          "credit": "Real illustrative photograph; attribution and reuse terms on source page",
           "licenseUrl": "https://unsplash.com/license"
         },
         {
           "src": "https://images.unsplash.com/photo-1558008258-3256797b43f3?auto=format&fit=crop&w=1200&q=85",
           "label": "Home automation",
-          "credit": "Illustrative category photograph; see source page for reuse terms",
+          "credit": "Real illustrative photograph; attribution and reuse terms on source page",
           "licenseUrl": "https://unsplash.com/license"
         },
         {
           "src": "https://images.unsplash.com/photo-1558618666-fcd25c85cd64?auto=format&fit=crop&w=1200&q=85",
           "label": "Home technology",
-          "credit": "Illustrative category photograph; see source page for reuse terms",
+          "credit": "Real illustrative photograph; attribution and reuse terms on source page",
           "licenseUrl": "https://unsplash.com/license"
         },
         {
-          "src": "https://images.unsplash.com/photo-1509391366360-2e959784a276?auto=format&fit=crop&w=1200&q=85",
-          "label": "Solar energy",
-          "credit": "Illustrative category photograph; see source page for reuse terms",
-          "licenseUrl": "https://unsplash.com/license"
+          "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Household%20solar%20energy%20storage%20system.jpg",
+          "label": "Home energy storage",
+          "credit": "Real illustrative photograph; attribution and reuse terms on source page",
+          "licenseUrl": "https://commons.wikimedia.org"
         }
       ]
     },
@@ -5094,33 +5094,33 @@ window.TESLA_DATA = {
       "tagline": "Independent enquiry listing",
       "detail": "Indicative catalogue entry only. This is not confirmation of Tesla-manufactured stock, seller ownership, compatibility, installation, or availability. Request a written quote and verify all specifications before purchase.",
       "image": "https://images.unsplash.com/photo-1497366754035-f200968a6e72?auto=format&fit=crop&w=1200&q=85",
-      "imageAlt": "Smart thermostat compatibility review — illustrative category photo",
+      "imageAlt": "Smart thermostat compatibility review — illustrative category photograph",
       "priceLabel": "Request quote",
       "supplierType": "Independent enquiry / service listing",
       "gallery": [
         {
           "src": "https://images.unsplash.com/photo-1497366754035-f200968a6e72?auto=format&fit=crop&w=1200&q=85",
           "label": "Smart home controls",
-          "credit": "Illustrative category photograph; see source page for reuse terms",
+          "credit": "Real illustrative photograph; attribution and reuse terms on source page",
           "licenseUrl": "https://unsplash.com/license"
         },
         {
           "src": "https://images.unsplash.com/photo-1558008258-3256797b43f3?auto=format&fit=crop&w=1200&q=85",
           "label": "Home automation",
-          "credit": "Illustrative category photograph; see source page for reuse terms",
+          "credit": "Real illustrative photograph; attribution and reuse terms on source page",
           "licenseUrl": "https://unsplash.com/license"
         },
         {
           "src": "https://images.unsplash.com/photo-1558618666-fcd25c85cd64?auto=format&fit=crop&w=1200&q=85",
           "label": "Home technology",
-          "credit": "Illustrative category photograph; see source page for reuse terms",
+          "credit": "Real illustrative photograph; attribution and reuse terms on source page",
           "licenseUrl": "https://unsplash.com/license"
         },
         {
-          "src": "https://images.unsplash.com/photo-1509391366360-2e959784a276?auto=format&fit=crop&w=1200&q=85",
-          "label": "Solar energy",
-          "credit": "Illustrative category photograph; see source page for reuse terms",
-          "licenseUrl": "https://unsplash.com/license"
+          "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Household%20solar%20energy%20storage%20system.jpg",
+          "label": "Home energy storage",
+          "credit": "Real illustrative photograph; attribution and reuse terms on source page",
+          "licenseUrl": "https://commons.wikimedia.org"
         }
       ]
     },
@@ -5131,33 +5131,33 @@ window.TESLA_DATA = {
       "tagline": "Independent enquiry listing",
       "detail": "Indicative catalogue entry only. This is not confirmation of Tesla-manufactured stock, seller ownership, compatibility, installation, or availability. Request a written quote and verify all specifications before purchase.",
       "image": "https://images.unsplash.com/photo-1497366754035-f200968a6e72?auto=format&fit=crop&w=1200&q=85",
-      "imageAlt": "Smart lighting energy plan — illustrative category photo",
+      "imageAlt": "Smart lighting energy plan — illustrative category photograph",
       "priceLabel": "Request quote",
       "supplierType": "Independent enquiry / service listing",
       "gallery": [
         {
           "src": "https://images.unsplash.com/photo-1497366754035-f200968a6e72?auto=format&fit=crop&w=1200&q=85",
           "label": "Smart home controls",
-          "credit": "Illustrative category photograph; see source page for reuse terms",
+          "credit": "Real illustrative photograph; attribution and reuse terms on source page",
           "licenseUrl": "https://unsplash.com/license"
         },
         {
           "src": "https://images.unsplash.com/photo-1558008258-3256797b43f3?auto=format&fit=crop&w=1200&q=85",
           "label": "Home automation",
-          "credit": "Illustrative category photograph; see source page for reuse terms",
+          "credit": "Real illustrative photograph; attribution and reuse terms on source page",
           "licenseUrl": "https://unsplash.com/license"
         },
         {
           "src": "https://images.unsplash.com/photo-1558618666-fcd25c85cd64?auto=format&fit=crop&w=1200&q=85",
           "label": "Home technology",
-          "credit": "Illustrative category photograph; see source page for reuse terms",
+          "credit": "Real illustrative photograph; attribution and reuse terms on source page",
           "licenseUrl": "https://unsplash.com/license"
         },
         {
-          "src": "https://images.unsplash.com/photo-1509391366360-2e959784a276?auto=format&fit=crop&w=1200&q=85",
-          "label": "Solar energy",
-          "credit": "Illustrative category photograph; see source page for reuse terms",
-          "licenseUrl": "https://unsplash.com/license"
+          "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Household%20solar%20energy%20storage%20system.jpg",
+          "label": "Home energy storage",
+          "credit": "Real illustrative photograph; attribution and reuse terms on source page",
+          "licenseUrl": "https://commons.wikimedia.org"
         }
       ]
     },
@@ -5168,33 +5168,33 @@ window.TESLA_DATA = {
       "tagline": "Independent enquiry listing",
       "detail": "Indicative catalogue entry only. This is not confirmation of Tesla-manufactured stock, seller ownership, compatibility, installation, or availability. Request a written quote and verify all specifications before purchase.",
       "image": "https://images.unsplash.com/photo-1497366754035-f200968a6e72?auto=format&fit=crop&w=1200&q=85",
-      "imageAlt": "Smart appliance load scheduling — illustrative category photo",
+      "imageAlt": "Smart appliance load scheduling — illustrative category photograph",
       "priceLabel": "Request quote",
       "supplierType": "Independent enquiry / service listing",
       "gallery": [
         {
           "src": "https://images.unsplash.com/photo-1497366754035-f200968a6e72?auto=format&fit=crop&w=1200&q=85",
           "label": "Smart home controls",
-          "credit": "Illustrative category photograph; see source page for reuse terms",
+          "credit": "Real illustrative photograph; attribution and reuse terms on source page",
           "licenseUrl": "https://unsplash.com/license"
         },
         {
           "src": "https://images.unsplash.com/photo-1558008258-3256797b43f3?auto=format&fit=crop&w=1200&q=85",
           "label": "Home automation",
-          "credit": "Illustrative category photograph; see source page for reuse terms",
+          "credit": "Real illustrative photograph; attribution and reuse terms on source page",
           "licenseUrl": "https://unsplash.com/license"
         },
         {
           "src": "https://images.unsplash.com/photo-1558618666-fcd25c85cd64?auto=format&fit=crop&w=1200&q=85",
           "label": "Home technology",
-          "credit": "Illustrative category photograph; see source page for reuse terms",
+          "credit": "Real illustrative photograph; attribution and reuse terms on source page",
           "licenseUrl": "https://unsplash.com/license"
         },
         {
-          "src": "https://images.unsplash.com/photo-1509391366360-2e959784a276?auto=format&fit=crop&w=1200&q=85",
-          "label": "Solar energy",
-          "credit": "Illustrative category photograph; see source page for reuse terms",
-          "licenseUrl": "https://unsplash.com/license"
+          "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Household%20solar%20energy%20storage%20system.jpg",
+          "label": "Home energy storage",
+          "credit": "Real illustrative photograph; attribution and reuse terms on source page",
+          "licenseUrl": "https://commons.wikimedia.org"
         }
       ]
     },
@@ -5205,33 +5205,33 @@ window.TESLA_DATA = {
       "tagline": "Independent enquiry listing",
       "detail": "Indicative catalogue entry only. This is not confirmation of Tesla-manufactured stock, seller ownership, compatibility, installation, or availability. Request a written quote and verify all specifications before purchase.",
       "image": "https://images.unsplash.com/photo-1497366754035-f200968a6e72?auto=format&fit=crop&w=1200&q=85",
-      "imageAlt": "Home energy audit — illustrative category photo",
+      "imageAlt": "Home energy audit — illustrative category photograph",
       "priceLabel": "Request quote",
       "supplierType": "Independent enquiry / service listing",
       "gallery": [
         {
           "src": "https://images.unsplash.com/photo-1497366754035-f200968a6e72?auto=format&fit=crop&w=1200&q=85",
           "label": "Smart home controls",
-          "credit": "Illustrative category photograph; see source page for reuse terms",
+          "credit": "Real illustrative photograph; attribution and reuse terms on source page",
           "licenseUrl": "https://unsplash.com/license"
         },
         {
           "src": "https://images.unsplash.com/photo-1558008258-3256797b43f3?auto=format&fit=crop&w=1200&q=85",
           "label": "Home automation",
-          "credit": "Illustrative category photograph; see source page for reuse terms",
+          "credit": "Real illustrative photograph; attribution and reuse terms on source page",
           "licenseUrl": "https://unsplash.com/license"
         },
         {
           "src": "https://images.unsplash.com/photo-1558618666-fcd25c85cd64?auto=format&fit=crop&w=1200&q=85",
           "label": "Home technology",
-          "credit": "Illustrative category photograph; see source page for reuse terms",
+          "credit": "Real illustrative photograph; attribution and reuse terms on source page",
           "licenseUrl": "https://unsplash.com/license"
         },
         {
-          "src": "https://images.unsplash.com/photo-1509391366360-2e959784a276?auto=format&fit=crop&w=1200&q=85",
-          "label": "Solar energy",
-          "credit": "Illustrative category photograph; see source page for reuse terms",
-          "licenseUrl": "https://unsplash.com/license"
+          "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Household%20solar%20energy%20storage%20system.jpg",
+          "label": "Home energy storage",
+          "credit": "Real illustrative photograph; attribution and reuse terms on source page",
+          "licenseUrl": "https://commons.wikimedia.org"
         }
       ]
     },
@@ -5242,33 +5242,33 @@ window.TESLA_DATA = {
       "tagline": "Independent enquiry listing",
       "detail": "Indicative catalogue entry only. This is not confirmation of Tesla-manufactured stock, seller ownership, compatibility, installation, or availability. Request a written quote and verify all specifications before purchase.",
       "image": "https://images.unsplash.com/photo-1497366754035-f200968a6e72?auto=format&fit=crop&w=1200&q=85",
-      "imageAlt": "Energy-efficiency retrofit consultation — illustrative category photo",
+      "imageAlt": "Energy-efficiency retrofit consultation — illustrative category photograph",
       "priceLabel": "Request quote",
       "supplierType": "Independent enquiry / service listing",
       "gallery": [
         {
           "src": "https://images.unsplash.com/photo-1497366754035-f200968a6e72?auto=format&fit=crop&w=1200&q=85",
           "label": "Smart home controls",
-          "credit": "Illustrative category photograph; see source page for reuse terms",
+          "credit": "Real illustrative photograph; attribution and reuse terms on source page",
           "licenseUrl": "https://unsplash.com/license"
         },
         {
           "src": "https://images.unsplash.com/photo-1558008258-3256797b43f3?auto=format&fit=crop&w=1200&q=85",
           "label": "Home automation",
-          "credit": "Illustrative category photograph; see source page for reuse terms",
+          "credit": "Real illustrative photograph; attribution and reuse terms on source page",
           "licenseUrl": "https://unsplash.com/license"
         },
         {
           "src": "https://images.unsplash.com/photo-1558618666-fcd25c85cd64?auto=format&fit=crop&w=1200&q=85",
           "label": "Home technology",
-          "credit": "Illustrative category photograph; see source page for reuse terms",
+          "credit": "Real illustrative photograph; attribution and reuse terms on source page",
           "licenseUrl": "https://unsplash.com/license"
         },
         {
-          "src": "https://images.unsplash.com/photo-1509391366360-2e959784a276?auto=format&fit=crop&w=1200&q=85",
-          "label": "Solar energy",
-          "credit": "Illustrative category photograph; see source page for reuse terms",
-          "licenseUrl": "https://unsplash.com/license"
+          "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Household%20solar%20energy%20storage%20system.jpg",
+          "label": "Home energy storage",
+          "credit": "Real illustrative photograph; attribution and reuse terms on source page",
+          "licenseUrl": "https://commons.wikimedia.org"
         }
       ]
     },
@@ -5279,33 +5279,33 @@ window.TESLA_DATA = {
       "tagline": "Independent enquiry listing",
       "detail": "Indicative catalogue entry only. This is not confirmation of Tesla-manufactured stock, seller ownership, compatibility, installation, or availability. Request a written quote and verify all specifications before purchase.",
       "image": "https://images.unsplash.com/photo-1497366754035-f200968a6e72?auto=format&fit=crop&w=1200&q=85",
-      "imageAlt": "Home insulation energy assessment — illustrative category photo",
+      "imageAlt": "Home insulation energy assessment — illustrative category photograph",
       "priceLabel": "Request quote",
       "supplierType": "Independent enquiry / service listing",
       "gallery": [
         {
           "src": "https://images.unsplash.com/photo-1497366754035-f200968a6e72?auto=format&fit=crop&w=1200&q=85",
           "label": "Smart home controls",
-          "credit": "Illustrative category photograph; see source page for reuse terms",
+          "credit": "Real illustrative photograph; attribution and reuse terms on source page",
           "licenseUrl": "https://unsplash.com/license"
         },
         {
           "src": "https://images.unsplash.com/photo-1558008258-3256797b43f3?auto=format&fit=crop&w=1200&q=85",
           "label": "Home automation",
-          "credit": "Illustrative category photograph; see source page for reuse terms",
+          "credit": "Real illustrative photograph; attribution and reuse terms on source page",
           "licenseUrl": "https://unsplash.com/license"
         },
         {
           "src": "https://images.unsplash.com/photo-1558618666-fcd25c85cd64?auto=format&fit=crop&w=1200&q=85",
           "label": "Home technology",
-          "credit": "Illustrative category photograph; see source page for reuse terms",
+          "credit": "Real illustrative photograph; attribution and reuse terms on source page",
           "licenseUrl": "https://unsplash.com/license"
         },
         {
-          "src": "https://images.unsplash.com/photo-1509391366360-2e959784a276?auto=format&fit=crop&w=1200&q=85",
-          "label": "Solar energy",
-          "credit": "Illustrative category photograph; see source page for reuse terms",
-          "licenseUrl": "https://unsplash.com/license"
+          "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Household%20solar%20energy%20storage%20system.jpg",
+          "label": "Home energy storage",
+          "credit": "Real illustrative photograph; attribution and reuse terms on source page",
+          "licenseUrl": "https://commons.wikimedia.org"
         }
       ]
     },
@@ -5316,33 +5316,33 @@ window.TESLA_DATA = {
       "tagline": "Independent enquiry listing",
       "detail": "Indicative catalogue entry only. This is not confirmation of Tesla-manufactured stock, seller ownership, compatibility, installation, or availability. Request a written quote and verify all specifications before purchase.",
       "image": "https://images.unsplash.com/photo-1497366754035-f200968a6e72?auto=format&fit=crop&w=1200&q=85",
-      "imageAlt": "Heat-pump readiness assessment — illustrative category photo",
+      "imageAlt": "Heat-pump readiness assessment — illustrative category photograph",
       "priceLabel": "Request quote",
       "supplierType": "Independent enquiry / service listing",
       "gallery": [
         {
           "src": "https://images.unsplash.com/photo-1497366754035-f200968a6e72?auto=format&fit=crop&w=1200&q=85",
           "label": "Smart home controls",
-          "credit": "Illustrative category photograph; see source page for reuse terms",
+          "credit": "Real illustrative photograph; attribution and reuse terms on source page",
           "licenseUrl": "https://unsplash.com/license"
         },
         {
           "src": "https://images.unsplash.com/photo-1558008258-3256797b43f3?auto=format&fit=crop&w=1200&q=85",
           "label": "Home automation",
-          "credit": "Illustrative category photograph; see source page for reuse terms",
+          "credit": "Real illustrative photograph; attribution and reuse terms on source page",
           "licenseUrl": "https://unsplash.com/license"
         },
         {
           "src": "https://images.unsplash.com/photo-1558618666-fcd25c85cd64?auto=format&fit=crop&w=1200&q=85",
           "label": "Home technology",
-          "credit": "Illustrative category photograph; see source page for reuse terms",
+          "credit": "Real illustrative photograph; attribution and reuse terms on source page",
           "licenseUrl": "https://unsplash.com/license"
         },
         {
-          "src": "https://images.unsplash.com/photo-1509391366360-2e959784a276?auto=format&fit=crop&w=1200&q=85",
-          "label": "Solar energy",
-          "credit": "Illustrative category photograph; see source page for reuse terms",
-          "licenseUrl": "https://unsplash.com/license"
+          "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Household%20solar%20energy%20storage%20system.jpg",
+          "label": "Home energy storage",
+          "credit": "Real illustrative photograph; attribution and reuse terms on source page",
+          "licenseUrl": "https://commons.wikimedia.org"
         }
       ]
     },
@@ -5353,33 +5353,33 @@ window.TESLA_DATA = {
       "tagline": "Independent enquiry listing",
       "detail": "Indicative catalogue entry only. This is not confirmation of Tesla-manufactured stock, seller ownership, compatibility, installation, or availability. Request a written quote and verify all specifications before purchase.",
       "image": "https://images.unsplash.com/photo-1497366754035-f200968a6e72?auto=format&fit=crop&w=1200&q=85",
-      "imageAlt": "Electric water-heater load review — illustrative category photo",
+      "imageAlt": "Electric water-heater load review — illustrative category photograph",
       "priceLabel": "Request quote",
       "supplierType": "Independent enquiry / service listing",
       "gallery": [
         {
           "src": "https://images.unsplash.com/photo-1497366754035-f200968a6e72?auto=format&fit=crop&w=1200&q=85",
           "label": "Smart home controls",
-          "credit": "Illustrative category photograph; see source page for reuse terms",
+          "credit": "Real illustrative photograph; attribution and reuse terms on source page",
           "licenseUrl": "https://unsplash.com/license"
         },
         {
           "src": "https://images.unsplash.com/photo-1558008258-3256797b43f3?auto=format&fit=crop&w=1200&q=85",
           "label": "Home automation",
-          "credit": "Illustrative category photograph; see source page for reuse terms",
+          "credit": "Real illustrative photograph; attribution and reuse terms on source page",
           "licenseUrl": "https://unsplash.com/license"
         },
         {
           "src": "https://images.unsplash.com/photo-1558618666-fcd25c85cd64?auto=format&fit=crop&w=1200&q=85",
           "label": "Home technology",
-          "credit": "Illustrative category photograph; see source page for reuse terms",
+          "credit": "Real illustrative photograph; attribution and reuse terms on source page",
           "licenseUrl": "https://unsplash.com/license"
         },
         {
-          "src": "https://images.unsplash.com/photo-1509391366360-2e959784a276?auto=format&fit=crop&w=1200&q=85",
-          "label": "Solar energy",
-          "credit": "Illustrative category photograph; see source page for reuse terms",
-          "licenseUrl": "https://unsplash.com/license"
+          "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Household%20solar%20energy%20storage%20system.jpg",
+          "label": "Home energy storage",
+          "credit": "Real illustrative photograph; attribution and reuse terms on source page",
+          "licenseUrl": "https://commons.wikimedia.org"
         }
       ]
     },
@@ -5390,33 +5390,33 @@ window.TESLA_DATA = {
       "tagline": "Independent enquiry listing",
       "detail": "Indicative catalogue entry only. This is not confirmation of Tesla-manufactured stock, seller ownership, compatibility, installation, or availability. Request a written quote and verify all specifications before purchase.",
       "image": "https://images.unsplash.com/photo-1497366754035-f200968a6e72?auto=format&fit=crop&w=1200&q=85",
-      "imageAlt": "Smart EV and home load balancing — illustrative category photo",
+      "imageAlt": "Smart EV and home load balancing — illustrative category photograph",
       "priceLabel": "Request quote",
       "supplierType": "Independent enquiry / service listing",
       "gallery": [
         {
           "src": "https://images.unsplash.com/photo-1497366754035-f200968a6e72?auto=format&fit=crop&w=1200&q=85",
           "label": "Smart home controls",
-          "credit": "Illustrative category photograph; see source page for reuse terms",
+          "credit": "Real illustrative photograph; attribution and reuse terms on source page",
           "licenseUrl": "https://unsplash.com/license"
         },
         {
           "src": "https://images.unsplash.com/photo-1558008258-3256797b43f3?auto=format&fit=crop&w=1200&q=85",
           "label": "Home automation",
-          "credit": "Illustrative category photograph; see source page for reuse terms",
+          "credit": "Real illustrative photograph; attribution and reuse terms on source page",
           "licenseUrl": "https://unsplash.com/license"
         },
         {
           "src": "https://images.unsplash.com/photo-1558618666-fcd25c85cd64?auto=format&fit=crop&w=1200&q=85",
           "label": "Home technology",
-          "credit": "Illustrative category photograph; see source page for reuse terms",
+          "credit": "Real illustrative photograph; attribution and reuse terms on source page",
           "licenseUrl": "https://unsplash.com/license"
         },
         {
-          "src": "https://images.unsplash.com/photo-1509391366360-2e959784a276?auto=format&fit=crop&w=1200&q=85",
-          "label": "Solar energy",
-          "credit": "Illustrative category photograph; see source page for reuse terms",
-          "licenseUrl": "https://unsplash.com/license"
+          "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Household%20solar%20energy%20storage%20system.jpg",
+          "label": "Home energy storage",
+          "credit": "Real illustrative photograph; attribution and reuse terms on source page",
+          "licenseUrl": "https://commons.wikimedia.org"
         }
       ]
     },
@@ -5427,33 +5427,33 @@ window.TESLA_DATA = {
       "tagline": "Independent enquiry listing",
       "detail": "Indicative catalogue entry only. This is not confirmation of Tesla-manufactured stock, seller ownership, compatibility, installation, or availability. Request a written quote and verify all specifications before purchase.",
       "image": "https://images.unsplash.com/photo-1497366754035-f200968a6e72?auto=format&fit=crop&w=1200&q=85",
-      "imageAlt": "Solar plus battery home design — illustrative category photo",
+      "imageAlt": "Solar plus battery home design — illustrative category photograph",
       "priceLabel": "Request quote",
       "supplierType": "Independent enquiry / service listing",
       "gallery": [
         {
           "src": "https://images.unsplash.com/photo-1497366754035-f200968a6e72?auto=format&fit=crop&w=1200&q=85",
           "label": "Smart home controls",
-          "credit": "Illustrative category photograph; see source page for reuse terms",
+          "credit": "Real illustrative photograph; attribution and reuse terms on source page",
           "licenseUrl": "https://unsplash.com/license"
         },
         {
           "src": "https://images.unsplash.com/photo-1558008258-3256797b43f3?auto=format&fit=crop&w=1200&q=85",
           "label": "Home automation",
-          "credit": "Illustrative category photograph; see source page for reuse terms",
+          "credit": "Real illustrative photograph; attribution and reuse terms on source page",
           "licenseUrl": "https://unsplash.com/license"
         },
         {
           "src": "https://images.unsplash.com/photo-1558618666-fcd25c85cd64?auto=format&fit=crop&w=1200&q=85",
           "label": "Home technology",
-          "credit": "Illustrative category photograph; see source page for reuse terms",
+          "credit": "Real illustrative photograph; attribution and reuse terms on source page",
           "licenseUrl": "https://unsplash.com/license"
         },
         {
-          "src": "https://images.unsplash.com/photo-1509391366360-2e959784a276?auto=format&fit=crop&w=1200&q=85",
-          "label": "Solar energy",
-          "credit": "Illustrative category photograph; see source page for reuse terms",
-          "licenseUrl": "https://unsplash.com/license"
+          "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Household%20solar%20energy%20storage%20system.jpg",
+          "label": "Home energy storage",
+          "credit": "Real illustrative photograph; attribution and reuse terms on source page",
+          "licenseUrl": "https://commons.wikimedia.org"
         }
       ]
     },
@@ -5464,33 +5464,33 @@ window.TESLA_DATA = {
       "tagline": "Independent enquiry listing",
       "detail": "Indicative catalogue entry only. This is not confirmation of Tesla-manufactured stock, seller ownership, compatibility, installation, or availability. Request a written quote and verify all specifications before purchase.",
       "image": "https://images.unsplash.com/photo-1497366754035-f200968a6e72?auto=format&fit=crop&w=1200&q=85",
-      "imageAlt": "Solar plus EV charging home design — illustrative category photo",
+      "imageAlt": "Solar plus EV charging home design — illustrative category photograph",
       "priceLabel": "Request quote",
       "supplierType": "Independent enquiry / service listing",
       "gallery": [
         {
           "src": "https://images.unsplash.com/photo-1497366754035-f200968a6e72?auto=format&fit=crop&w=1200&q=85",
           "label": "Smart home controls",
-          "credit": "Illustrative category photograph; see source page for reuse terms",
+          "credit": "Real illustrative photograph; attribution and reuse terms on source page",
           "licenseUrl": "https://unsplash.com/license"
         },
         {
           "src": "https://images.unsplash.com/photo-1558008258-3256797b43f3?auto=format&fit=crop&w=1200&q=85",
           "label": "Home automation",
-          "credit": "Illustrative category photograph; see source page for reuse terms",
+          "credit": "Real illustrative photograph; attribution and reuse terms on source page",
           "licenseUrl": "https://unsplash.com/license"
         },
         {
           "src": "https://images.unsplash.com/photo-1558618666-fcd25c85cd64?auto=format&fit=crop&w=1200&q=85",
           "label": "Home technology",
-          "credit": "Illustrative category photograph; see source page for reuse terms",
+          "credit": "Real illustrative photograph; attribution and reuse terms on source page",
           "licenseUrl": "https://unsplash.com/license"
         },
         {
-          "src": "https://images.unsplash.com/photo-1509391366360-2e959784a276?auto=format&fit=crop&w=1200&q=85",
-          "label": "Solar energy",
-          "credit": "Illustrative category photograph; see source page for reuse terms",
-          "licenseUrl": "https://unsplash.com/license"
+          "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Household%20solar%20energy%20storage%20system.jpg",
+          "label": "Home energy storage",
+          "credit": "Real illustrative photograph; attribution and reuse terms on source page",
+          "licenseUrl": "https://commons.wikimedia.org"
         }
       ]
     },
@@ -5501,33 +5501,33 @@ window.TESLA_DATA = {
       "tagline": "Independent enquiry listing",
       "detail": "Indicative catalogue entry only. This is not confirmation of Tesla-manufactured stock, seller ownership, compatibility, installation, or availability. Request a written quote and verify all specifications before purchase.",
       "image": "https://images.unsplash.com/photo-1497366754035-f200968a6e72?auto=format&fit=crop&w=1200&q=85",
-      "imageAlt": "Backup-ready home consultation — illustrative category photo",
+      "imageAlt": "Backup-ready home consultation — illustrative category photograph",
       "priceLabel": "Request quote",
       "supplierType": "Independent enquiry / service listing",
       "gallery": [
         {
           "src": "https://images.unsplash.com/photo-1497366754035-f200968a6e72?auto=format&fit=crop&w=1200&q=85",
           "label": "Smart home controls",
-          "credit": "Illustrative category photograph; see source page for reuse terms",
+          "credit": "Real illustrative photograph; attribution and reuse terms on source page",
           "licenseUrl": "https://unsplash.com/license"
         },
         {
           "src": "https://images.unsplash.com/photo-1558008258-3256797b43f3?auto=format&fit=crop&w=1200&q=85",
           "label": "Home automation",
-          "credit": "Illustrative category photograph; see source page for reuse terms",
+          "credit": "Real illustrative photograph; attribution and reuse terms on source page",
           "licenseUrl": "https://unsplash.com/license"
         },
         {
           "src": "https://images.unsplash.com/photo-1558618666-fcd25c85cd64?auto=format&fit=crop&w=1200&q=85",
           "label": "Home technology",
-          "credit": "Illustrative category photograph; see source page for reuse terms",
+          "credit": "Real illustrative photograph; attribution and reuse terms on source page",
           "licenseUrl": "https://unsplash.com/license"
         },
         {
-          "src": "https://images.unsplash.com/photo-1509391366360-2e959784a276?auto=format&fit=crop&w=1200&q=85",
-          "label": "Solar energy",
-          "credit": "Illustrative category photograph; see source page for reuse terms",
-          "licenseUrl": "https://unsplash.com/license"
+          "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Household%20solar%20energy%20storage%20system.jpg",
+          "label": "Home energy storage",
+          "credit": "Real illustrative photograph; attribution and reuse terms on source page",
+          "licenseUrl": "https://commons.wikimedia.org"
         }
       ]
     },
@@ -5538,33 +5538,33 @@ window.TESLA_DATA = {
       "tagline": "Independent enquiry listing",
       "detail": "Indicative catalogue entry only. This is not confirmation of Tesla-manufactured stock, seller ownership, compatibility, installation, or availability. Request a written quote and verify all specifications before purchase.",
       "image": "https://images.unsplash.com/photo-1497366754035-f200968a6e72?auto=format&fit=crop&w=1200&q=85",
-      "imageAlt": "Home energy resilience plan — illustrative category photo",
+      "imageAlt": "Home energy resilience plan — illustrative category photograph",
       "priceLabel": "Request quote",
       "supplierType": "Independent enquiry / service listing",
       "gallery": [
         {
           "src": "https://images.unsplash.com/photo-1497366754035-f200968a6e72?auto=format&fit=crop&w=1200&q=85",
           "label": "Smart home controls",
-          "credit": "Illustrative category photograph; see source page for reuse terms",
+          "credit": "Real illustrative photograph; attribution and reuse terms on source page",
           "licenseUrl": "https://unsplash.com/license"
         },
         {
           "src": "https://images.unsplash.com/photo-1558008258-3256797b43f3?auto=format&fit=crop&w=1200&q=85",
           "label": "Home automation",
-          "credit": "Illustrative category photograph; see source page for reuse terms",
+          "credit": "Real illustrative photograph; attribution and reuse terms on source page",
           "licenseUrl": "https://unsplash.com/license"
         },
         {
           "src": "https://images.unsplash.com/photo-1558618666-fcd25c85cd64?auto=format&fit=crop&w=1200&q=85",
           "label": "Home technology",
-          "credit": "Illustrative category photograph; see source page for reuse terms",
+          "credit": "Real illustrative photograph; attribution and reuse terms on source page",
           "licenseUrl": "https://unsplash.com/license"
         },
         {
-          "src": "https://images.unsplash.com/photo-1509391366360-2e959784a276?auto=format&fit=crop&w=1200&q=85",
-          "label": "Solar energy",
-          "credit": "Illustrative category photograph; see source page for reuse terms",
-          "licenseUrl": "https://unsplash.com/license"
+          "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Household%20solar%20energy%20storage%20system.jpg",
+          "label": "Home energy storage",
+          "credit": "Real illustrative photograph; attribution and reuse terms on source page",
+          "licenseUrl": "https://commons.wikimedia.org"
         }
       ]
     },
@@ -5575,33 +5575,33 @@ window.TESLA_DATA = {
       "tagline": "Independent enquiry listing",
       "detail": "Indicative catalogue entry only. This is not confirmation of Tesla-manufactured stock, seller ownership, compatibility, installation, or availability. Request a written quote and verify all specifications before purchase.",
       "image": "https://images.unsplash.com/photo-1497366754035-f200968a6e72?auto=format&fit=crop&w=1200&q=85",
-      "imageAlt": "Time-of-use optimization setup — illustrative category photo",
+      "imageAlt": "Time-of-use optimization setup — illustrative category photograph",
       "priceLabel": "Request quote",
       "supplierType": "Independent enquiry / service listing",
       "gallery": [
         {
           "src": "https://images.unsplash.com/photo-1497366754035-f200968a6e72?auto=format&fit=crop&w=1200&q=85",
           "label": "Smart home controls",
-          "credit": "Illustrative category photograph; see source page for reuse terms",
+          "credit": "Real illustrative photograph; attribution and reuse terms on source page",
           "licenseUrl": "https://unsplash.com/license"
         },
         {
           "src": "https://images.unsplash.com/photo-1558008258-3256797b43f3?auto=format&fit=crop&w=1200&q=85",
           "label": "Home automation",
-          "credit": "Illustrative category photograph; see source page for reuse terms",
+          "credit": "Real illustrative photograph; attribution and reuse terms on source page",
           "licenseUrl": "https://unsplash.com/license"
         },
         {
           "src": "https://images.unsplash.com/photo-1558618666-fcd25c85cd64?auto=format&fit=crop&w=1200&q=85",
           "label": "Home technology",
-          "credit": "Illustrative category photograph; see source page for reuse terms",
+          "credit": "Real illustrative photograph; attribution and reuse terms on source page",
           "licenseUrl": "https://unsplash.com/license"
         },
         {
-          "src": "https://images.unsplash.com/photo-1509391366360-2e959784a276?auto=format&fit=crop&w=1200&q=85",
-          "label": "Solar energy",
-          "credit": "Illustrative category photograph; see source page for reuse terms",
-          "licenseUrl": "https://unsplash.com/license"
+          "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Household%20solar%20energy%20storage%20system.jpg",
+          "label": "Home energy storage",
+          "credit": "Real illustrative photograph; attribution and reuse terms on source page",
+          "licenseUrl": "https://commons.wikimedia.org"
         }
       ]
     },
@@ -5612,33 +5612,33 @@ window.TESLA_DATA = {
       "tagline": "Independent enquiry listing",
       "detail": "Indicative catalogue entry only. This is not confirmation of Tesla-manufactured stock, seller ownership, compatibility, installation, or availability. Request a written quote and verify all specifications before purchase.",
       "image": "https://images.unsplash.com/photo-1497366754035-f200968a6e72?auto=format&fit=crop&w=1200&q=85",
-      "imageAlt": "Peak-demand reduction plan — illustrative category photo",
+      "imageAlt": "Peak-demand reduction plan — illustrative category photograph",
       "priceLabel": "Request quote",
       "supplierType": "Independent enquiry / service listing",
       "gallery": [
         {
           "src": "https://images.unsplash.com/photo-1497366754035-f200968a6e72?auto=format&fit=crop&w=1200&q=85",
           "label": "Smart home controls",
-          "credit": "Illustrative category photograph; see source page for reuse terms",
+          "credit": "Real illustrative photograph; attribution and reuse terms on source page",
           "licenseUrl": "https://unsplash.com/license"
         },
         {
           "src": "https://images.unsplash.com/photo-1558008258-3256797b43f3?auto=format&fit=crop&w=1200&q=85",
           "label": "Home automation",
-          "credit": "Illustrative category photograph; see source page for reuse terms",
+          "credit": "Real illustrative photograph; attribution and reuse terms on source page",
           "licenseUrl": "https://unsplash.com/license"
         },
         {
           "src": "https://images.unsplash.com/photo-1558618666-fcd25c85cd64?auto=format&fit=crop&w=1200&q=85",
           "label": "Home technology",
-          "credit": "Illustrative category photograph; see source page for reuse terms",
+          "credit": "Real illustrative photograph; attribution and reuse terms on source page",
           "licenseUrl": "https://unsplash.com/license"
         },
         {
-          "src": "https://images.unsplash.com/photo-1509391366360-2e959784a276?auto=format&fit=crop&w=1200&q=85",
-          "label": "Solar energy",
-          "credit": "Illustrative category photograph; see source page for reuse terms",
-          "licenseUrl": "https://unsplash.com/license"
+          "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Household%20solar%20energy%20storage%20system.jpg",
+          "label": "Home energy storage",
+          "credit": "Real illustrative photograph; attribution and reuse terms on source page",
+          "licenseUrl": "https://commons.wikimedia.org"
         }
       ]
     },
@@ -5649,33 +5649,33 @@ window.TESLA_DATA = {
       "tagline": "Independent enquiry listing",
       "detail": "Indicative catalogue entry only. This is not confirmation of Tesla-manufactured stock, seller ownership, compatibility, installation, or availability. Request a written quote and verify all specifications before purchase.",
       "image": "https://images.unsplash.com/photo-1497366754035-f200968a6e72?auto=format&fit=crop&w=1200&q=85",
-      "imageAlt": "Home battery placement assessment — illustrative category photo",
+      "imageAlt": "Home battery placement assessment — illustrative category photograph",
       "priceLabel": "Request quote",
       "supplierType": "Independent enquiry / service listing",
       "gallery": [
         {
           "src": "https://images.unsplash.com/photo-1497366754035-f200968a6e72?auto=format&fit=crop&w=1200&q=85",
           "label": "Smart home controls",
-          "credit": "Illustrative category photograph; see source page for reuse terms",
+          "credit": "Real illustrative photograph; attribution and reuse terms on source page",
           "licenseUrl": "https://unsplash.com/license"
         },
         {
           "src": "https://images.unsplash.com/photo-1558008258-3256797b43f3?auto=format&fit=crop&w=1200&q=85",
           "label": "Home automation",
-          "credit": "Illustrative category photograph; see source page for reuse terms",
+          "credit": "Real illustrative photograph; attribution and reuse terms on source page",
           "licenseUrl": "https://unsplash.com/license"
         },
         {
           "src": "https://images.unsplash.com/photo-1558618666-fcd25c85cd64?auto=format&fit=crop&w=1200&q=85",
           "label": "Home technology",
-          "credit": "Illustrative category photograph; see source page for reuse terms",
+          "credit": "Real illustrative photograph; attribution and reuse terms on source page",
           "licenseUrl": "https://unsplash.com/license"
         },
         {
-          "src": "https://images.unsplash.com/photo-1509391366360-2e959784a276?auto=format&fit=crop&w=1200&q=85",
-          "label": "Solar energy",
-          "credit": "Illustrative category photograph; see source page for reuse terms",
-          "licenseUrl": "https://unsplash.com/license"
+          "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Household%20solar%20energy%20storage%20system.jpg",
+          "label": "Home energy storage",
+          "credit": "Real illustrative photograph; attribution and reuse terms on source page",
+          "licenseUrl": "https://commons.wikimedia.org"
         }
       ]
     },
@@ -5686,33 +5686,33 @@ window.TESLA_DATA = {
       "tagline": "Independent enquiry listing",
       "detail": "Indicative catalogue entry only. This is not confirmation of Tesla-manufactured stock, seller ownership, compatibility, installation, or availability. Request a written quote and verify all specifications before purchase.",
       "image": "https://images.unsplash.com/photo-1497366754035-f200968a6e72?auto=format&fit=crop&w=1200&q=85",
-      "imageAlt": "Garage energy upgrade plan — illustrative category photo",
+      "imageAlt": "Garage energy upgrade plan — illustrative category photograph",
       "priceLabel": "Request quote",
       "supplierType": "Independent enquiry / service listing",
       "gallery": [
         {
           "src": "https://images.unsplash.com/photo-1497366754035-f200968a6e72?auto=format&fit=crop&w=1200&q=85",
           "label": "Smart home controls",
-          "credit": "Illustrative category photograph; see source page for reuse terms",
+          "credit": "Real illustrative photograph; attribution and reuse terms on source page",
           "licenseUrl": "https://unsplash.com/license"
         },
         {
           "src": "https://images.unsplash.com/photo-1558008258-3256797b43f3?auto=format&fit=crop&w=1200&q=85",
           "label": "Home automation",
-          "credit": "Illustrative category photograph; see source page for reuse terms",
+          "credit": "Real illustrative photograph; attribution and reuse terms on source page",
           "licenseUrl": "https://unsplash.com/license"
         },
         {
           "src": "https://images.unsplash.com/photo-1558618666-fcd25c85cd64?auto=format&fit=crop&w=1200&q=85",
           "label": "Home technology",
-          "credit": "Illustrative category photograph; see source page for reuse terms",
+          "credit": "Real illustrative photograph; attribution and reuse terms on source page",
           "licenseUrl": "https://unsplash.com/license"
         },
         {
-          "src": "https://images.unsplash.com/photo-1509391366360-2e959784a276?auto=format&fit=crop&w=1200&q=85",
-          "label": "Solar energy",
-          "credit": "Illustrative category photograph; see source page for reuse terms",
-          "licenseUrl": "https://unsplash.com/license"
+          "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Household%20solar%20energy%20storage%20system.jpg",
+          "label": "Home energy storage",
+          "credit": "Real illustrative photograph; attribution and reuse terms on source page",
+          "licenseUrl": "https://commons.wikimedia.org"
         }
       ]
     },
@@ -5723,33 +5723,33 @@ window.TESLA_DATA = {
       "tagline": "Independent enquiry listing",
       "detail": "Indicative catalogue entry only. This is not confirmation of Tesla-manufactured stock, seller ownership, compatibility, installation, or availability. Request a written quote and verify all specifications before purchase.",
       "image": "https://images.unsplash.com/photo-1497366754035-f200968a6e72?auto=format&fit=crop&w=1200&q=85",
-      "imageAlt": "New-build energy planning — illustrative category photo",
+      "imageAlt": "New-build energy planning — illustrative category photograph",
       "priceLabel": "Request quote",
       "supplierType": "Independent enquiry / service listing",
       "gallery": [
         {
           "src": "https://images.unsplash.com/photo-1497366754035-f200968a6e72?auto=format&fit=crop&w=1200&q=85",
           "label": "Smart home controls",
-          "credit": "Illustrative category photograph; see source page for reuse terms",
+          "credit": "Real illustrative photograph; attribution and reuse terms on source page",
           "licenseUrl": "https://unsplash.com/license"
         },
         {
           "src": "https://images.unsplash.com/photo-1558008258-3256797b43f3?auto=format&fit=crop&w=1200&q=85",
           "label": "Home automation",
-          "credit": "Illustrative category photograph; see source page for reuse terms",
+          "credit": "Real illustrative photograph; attribution and reuse terms on source page",
           "licenseUrl": "https://unsplash.com/license"
         },
         {
           "src": "https://images.unsplash.com/photo-1558618666-fcd25c85cd64?auto=format&fit=crop&w=1200&q=85",
           "label": "Home technology",
-          "credit": "Illustrative category photograph; see source page for reuse terms",
+          "credit": "Real illustrative photograph; attribution and reuse terms on source page",
           "licenseUrl": "https://unsplash.com/license"
         },
         {
-          "src": "https://images.unsplash.com/photo-1509391366360-2e959784a276?auto=format&fit=crop&w=1200&q=85",
-          "label": "Solar energy",
-          "credit": "Illustrative category photograph; see source page for reuse terms",
-          "licenseUrl": "https://unsplash.com/license"
+          "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Household%20solar%20energy%20storage%20system.jpg",
+          "label": "Home energy storage",
+          "credit": "Real illustrative photograph; attribution and reuse terms on source page",
+          "licenseUrl": "https://commons.wikimedia.org"
         }
       ]
     },
@@ -5760,33 +5760,33 @@ window.TESLA_DATA = {
       "tagline": "Independent enquiry listing",
       "detail": "Indicative catalogue entry only. This is not confirmation of Tesla-manufactured stock, seller ownership, compatibility, installation, or availability. Request a written quote and verify all specifications before purchase.",
       "image": "https://images.unsplash.com/photo-1497366754035-f200968a6e72?auto=format&fit=crop&w=1200&q=85",
-      "imageAlt": "Renovation energy planning — illustrative category photo",
+      "imageAlt": "Renovation energy planning — illustrative category photograph",
       "priceLabel": "Request quote",
       "supplierType": "Independent enquiry / service listing",
       "gallery": [
         {
           "src": "https://images.unsplash.com/photo-1497366754035-f200968a6e72?auto=format&fit=crop&w=1200&q=85",
           "label": "Smart home controls",
-          "credit": "Illustrative category photograph; see source page for reuse terms",
+          "credit": "Real illustrative photograph; attribution and reuse terms on source page",
           "licenseUrl": "https://unsplash.com/license"
         },
         {
           "src": "https://images.unsplash.com/photo-1558008258-3256797b43f3?auto=format&fit=crop&w=1200&q=85",
           "label": "Home automation",
-          "credit": "Illustrative category photograph; see source page for reuse terms",
+          "credit": "Real illustrative photograph; attribution and reuse terms on source page",
           "licenseUrl": "https://unsplash.com/license"
         },
         {
           "src": "https://images.unsplash.com/photo-1558618666-fcd25c85cd64?auto=format&fit=crop&w=1200&q=85",
           "label": "Home technology",
-          "credit": "Illustrative category photograph; see source page for reuse terms",
+          "credit": "Real illustrative photograph; attribution and reuse terms on source page",
           "licenseUrl": "https://unsplash.com/license"
         },
         {
-          "src": "https://images.unsplash.com/photo-1509391366360-2e959784a276?auto=format&fit=crop&w=1200&q=85",
-          "label": "Solar energy",
-          "credit": "Illustrative category photograph; see source page for reuse terms",
-          "licenseUrl": "https://unsplash.com/license"
+          "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Household%20solar%20energy%20storage%20system.jpg",
+          "label": "Home energy storage",
+          "credit": "Real illustrative photograph; attribution and reuse terms on source page",
+          "licenseUrl": "https://commons.wikimedia.org"
         }
       ]
     },
@@ -5797,33 +5797,33 @@ window.TESLA_DATA = {
       "tagline": "Independent enquiry listing",
       "detail": "Indicative catalogue entry only. This is not confirmation of Tesla-manufactured stock, seller ownership, compatibility, installation, or availability. Request a written quote and verify all specifications before purchase.",
       "image": "https://images.unsplash.com/photo-1497366754035-f200968a6e72?auto=format&fit=crop&w=1200&q=85",
-      "imageAlt": "Small-home solar and storage concept — illustrative category photo",
+      "imageAlt": "Small-home solar and storage concept — illustrative category photograph",
       "priceLabel": "Request quote",
       "supplierType": "Independent enquiry / service listing",
       "gallery": [
         {
           "src": "https://images.unsplash.com/photo-1497366754035-f200968a6e72?auto=format&fit=crop&w=1200&q=85",
           "label": "Smart home controls",
-          "credit": "Illustrative category photograph; see source page for reuse terms",
+          "credit": "Real illustrative photograph; attribution and reuse terms on source page",
           "licenseUrl": "https://unsplash.com/license"
         },
         {
           "src": "https://images.unsplash.com/photo-1558008258-3256797b43f3?auto=format&fit=crop&w=1200&q=85",
           "label": "Home automation",
-          "credit": "Illustrative category photograph; see source page for reuse terms",
+          "credit": "Real illustrative photograph; attribution and reuse terms on source page",
           "licenseUrl": "https://unsplash.com/license"
         },
         {
           "src": "https://images.unsplash.com/photo-1558618666-fcd25c85cd64?auto=format&fit=crop&w=1200&q=85",
           "label": "Home technology",
-          "credit": "Illustrative category photograph; see source page for reuse terms",
+          "credit": "Real illustrative photograph; attribution and reuse terms on source page",
           "licenseUrl": "https://unsplash.com/license"
         },
         {
-          "src": "https://images.unsplash.com/photo-1509391366360-2e959784a276?auto=format&fit=crop&w=1200&q=85",
-          "label": "Solar energy",
-          "credit": "Illustrative category photograph; see source page for reuse terms",
-          "licenseUrl": "https://unsplash.com/license"
+          "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Household%20solar%20energy%20storage%20system.jpg",
+          "label": "Home energy storage",
+          "credit": "Real illustrative photograph; attribution and reuse terms on source page",
+          "licenseUrl": "https://commons.wikimedia.org"
         }
       ]
     },
@@ -5834,33 +5834,33 @@ window.TESLA_DATA = {
       "tagline": "Independent enquiry listing",
       "detail": "Indicative catalogue entry only. This is not confirmation of Tesla-manufactured stock, seller ownership, compatibility, installation, or availability. Request a written quote and verify all specifications before purchase.",
       "image": "https://images.unsplash.com/photo-1497366754035-f200968a6e72?auto=format&fit=crop&w=1200&q=85",
-      "imageAlt": "Large-home solar and storage concept — illustrative category photo",
+      "imageAlt": "Large-home solar and storage concept — illustrative category photograph",
       "priceLabel": "Request quote",
       "supplierType": "Independent enquiry / service listing",
       "gallery": [
         {
           "src": "https://images.unsplash.com/photo-1497366754035-f200968a6e72?auto=format&fit=crop&w=1200&q=85",
           "label": "Smart home controls",
-          "credit": "Illustrative category photograph; see source page for reuse terms",
+          "credit": "Real illustrative photograph; attribution and reuse terms on source page",
           "licenseUrl": "https://unsplash.com/license"
         },
         {
           "src": "https://images.unsplash.com/photo-1558008258-3256797b43f3?auto=format&fit=crop&w=1200&q=85",
           "label": "Home automation",
-          "credit": "Illustrative category photograph; see source page for reuse terms",
+          "credit": "Real illustrative photograph; attribution and reuse terms on source page",
           "licenseUrl": "https://unsplash.com/license"
         },
         {
           "src": "https://images.unsplash.com/photo-1558618666-fcd25c85cd64?auto=format&fit=crop&w=1200&q=85",
           "label": "Home technology",
-          "credit": "Illustrative category photograph; see source page for reuse terms",
+          "credit": "Real illustrative photograph; attribution and reuse terms on source page",
           "licenseUrl": "https://unsplash.com/license"
         },
         {
-          "src": "https://images.unsplash.com/photo-1509391366360-2e959784a276?auto=format&fit=crop&w=1200&q=85",
-          "label": "Solar energy",
-          "credit": "Illustrative category photograph; see source page for reuse terms",
-          "licenseUrl": "https://unsplash.com/license"
+          "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Household%20solar%20energy%20storage%20system.jpg",
+          "label": "Home energy storage",
+          "credit": "Real illustrative photograph; attribution and reuse terms on source page",
+          "licenseUrl": "https://commons.wikimedia.org"
         }
       ]
     },
@@ -5871,33 +5871,33 @@ window.TESLA_DATA = {
       "tagline": "Independent enquiry listing",
       "detail": "Indicative catalogue entry only. This is not confirmation of Tesla-manufactured stock, seller ownership, compatibility, installation, or availability. Request a written quote and verify all specifications before purchase.",
       "image": "https://images.unsplash.com/photo-1497366754035-f200968a6e72?auto=format&fit=crop&w=1200&q=85",
-      "imageAlt": "Multi-unit property energy review — illustrative category photo",
+      "imageAlt": "Multi-unit property energy review — illustrative category photograph",
       "priceLabel": "Request quote",
       "supplierType": "Independent enquiry / service listing",
       "gallery": [
         {
           "src": "https://images.unsplash.com/photo-1497366754035-f200968a6e72?auto=format&fit=crop&w=1200&q=85",
           "label": "Smart home controls",
-          "credit": "Illustrative category photograph; see source page for reuse terms",
+          "credit": "Real illustrative photograph; attribution and reuse terms on source page",
           "licenseUrl": "https://unsplash.com/license"
         },
         {
           "src": "https://images.unsplash.com/photo-1558008258-3256797b43f3?auto=format&fit=crop&w=1200&q=85",
           "label": "Home automation",
-          "credit": "Illustrative category photograph; see source page for reuse terms",
+          "credit": "Real illustrative photograph; attribution and reuse terms on source page",
           "licenseUrl": "https://unsplash.com/license"
         },
         {
           "src": "https://images.unsplash.com/photo-1558618666-fcd25c85cd64?auto=format&fit=crop&w=1200&q=85",
           "label": "Home technology",
-          "credit": "Illustrative category photograph; see source page for reuse terms",
+          "credit": "Real illustrative photograph; attribution and reuse terms on source page",
           "licenseUrl": "https://unsplash.com/license"
         },
         {
-          "src": "https://images.unsplash.com/photo-1509391366360-2e959784a276?auto=format&fit=crop&w=1200&q=85",
-          "label": "Solar energy",
-          "credit": "Illustrative category photograph; see source page for reuse terms",
-          "licenseUrl": "https://unsplash.com/license"
+          "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Household%20solar%20energy%20storage%20system.jpg",
+          "label": "Home energy storage",
+          "credit": "Real illustrative photograph; attribution and reuse terms on source page",
+          "licenseUrl": "https://commons.wikimedia.org"
         }
       ]
     },
@@ -5908,33 +5908,33 @@ window.TESLA_DATA = {
       "tagline": "Independent enquiry listing",
       "detail": "Indicative catalogue entry only. This is not confirmation of Tesla-manufactured stock, seller ownership, compatibility, installation, or availability. Request a written quote and verify all specifications before purchase.",
       "image": "https://images.unsplash.com/photo-1497366754035-f200968a6e72?auto=format&fit=crop&w=1200&q=85",
-      "imageAlt": "Rental property energy review — illustrative category photo",
+      "imageAlt": "Rental property energy review — illustrative category photograph",
       "priceLabel": "Request quote",
       "supplierType": "Independent enquiry / service listing",
       "gallery": [
         {
           "src": "https://images.unsplash.com/photo-1497366754035-f200968a6e72?auto=format&fit=crop&w=1200&q=85",
           "label": "Smart home controls",
-          "credit": "Illustrative category photograph; see source page for reuse terms",
+          "credit": "Real illustrative photograph; attribution and reuse terms on source page",
           "licenseUrl": "https://unsplash.com/license"
         },
         {
           "src": "https://images.unsplash.com/photo-1558008258-3256797b43f3?auto=format&fit=crop&w=1200&q=85",
           "label": "Home automation",
-          "credit": "Illustrative category photograph; see source page for reuse terms",
+          "credit": "Real illustrative photograph; attribution and reuse terms on source page",
           "licenseUrl": "https://unsplash.com/license"
         },
         {
           "src": "https://images.unsplash.com/photo-1558618666-fcd25c85cd64?auto=format&fit=crop&w=1200&q=85",
           "label": "Home technology",
-          "credit": "Illustrative category photograph; see source page for reuse terms",
+          "credit": "Real illustrative photograph; attribution and reuse terms on source page",
           "licenseUrl": "https://unsplash.com/license"
         },
         {
-          "src": "https://images.unsplash.com/photo-1509391366360-2e959784a276?auto=format&fit=crop&w=1200&q=85",
-          "label": "Solar energy",
-          "credit": "Illustrative category photograph; see source page for reuse terms",
-          "licenseUrl": "https://unsplash.com/license"
+          "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Household%20solar%20energy%20storage%20system.jpg",
+          "label": "Home energy storage",
+          "credit": "Real illustrative photograph; attribution and reuse terms on source page",
+          "licenseUrl": "https://commons.wikimedia.org"
         }
       ]
     },
@@ -5945,33 +5945,33 @@ window.TESLA_DATA = {
       "tagline": "Independent enquiry listing",
       "detail": "Indicative catalogue entry only. This is not confirmation of Tesla-manufactured stock, seller ownership, compatibility, installation, or availability. Request a written quote and verify all specifications before purchase.",
       "image": "https://images.unsplash.com/photo-1497366754035-f200968a6e72?auto=format&fit=crop&w=1200&q=85",
-      "imageAlt": "Home office backup power plan — illustrative category photo",
+      "imageAlt": "Home office backup power plan — illustrative category photograph",
       "priceLabel": "Request quote",
       "supplierType": "Independent enquiry / service listing",
       "gallery": [
         {
           "src": "https://images.unsplash.com/photo-1497366754035-f200968a6e72?auto=format&fit=crop&w=1200&q=85",
           "label": "Smart home controls",
-          "credit": "Illustrative category photograph; see source page for reuse terms",
+          "credit": "Real illustrative photograph; attribution and reuse terms on source page",
           "licenseUrl": "https://unsplash.com/license"
         },
         {
           "src": "https://images.unsplash.com/photo-1558008258-3256797b43f3?auto=format&fit=crop&w=1200&q=85",
           "label": "Home automation",
-          "credit": "Illustrative category photograph; see source page for reuse terms",
+          "credit": "Real illustrative photograph; attribution and reuse terms on source page",
           "licenseUrl": "https://unsplash.com/license"
         },
         {
           "src": "https://images.unsplash.com/photo-1558618666-fcd25c85cd64?auto=format&fit=crop&w=1200&q=85",
           "label": "Home technology",
-          "credit": "Illustrative category photograph; see source page for reuse terms",
+          "credit": "Real illustrative photograph; attribution and reuse terms on source page",
           "licenseUrl": "https://unsplash.com/license"
         },
         {
-          "src": "https://images.unsplash.com/photo-1509391366360-2e959784a276?auto=format&fit=crop&w=1200&q=85",
-          "label": "Solar energy",
-          "credit": "Illustrative category photograph; see source page for reuse terms",
-          "licenseUrl": "https://unsplash.com/license"
+          "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Household%20solar%20energy%20storage%20system.jpg",
+          "label": "Home energy storage",
+          "credit": "Real illustrative photograph; attribution and reuse terms on source page",
+          "licenseUrl": "https://commons.wikimedia.org"
         }
       ]
     },
@@ -5982,33 +5982,33 @@ window.TESLA_DATA = {
       "tagline": "Independent enquiry listing",
       "detail": "Indicative catalogue entry only. This is not confirmation of Tesla-manufactured stock, seller ownership, compatibility, installation, or availability. Request a written quote and verify all specifications before purchase.",
       "image": "https://images.unsplash.com/photo-1497366754035-f200968a6e72?auto=format&fit=crop&w=1200&q=85",
-      "imageAlt": "Home security backup power plan — illustrative category photo",
+      "imageAlt": "Home security backup power plan — illustrative category photograph",
       "priceLabel": "Request quote",
       "supplierType": "Independent enquiry / service listing",
       "gallery": [
         {
           "src": "https://images.unsplash.com/photo-1497366754035-f200968a6e72?auto=format&fit=crop&w=1200&q=85",
           "label": "Smart home controls",
-          "credit": "Illustrative category photograph; see source page for reuse terms",
+          "credit": "Real illustrative photograph; attribution and reuse terms on source page",
           "licenseUrl": "https://unsplash.com/license"
         },
         {
           "src": "https://images.unsplash.com/photo-1558008258-3256797b43f3?auto=format&fit=crop&w=1200&q=85",
           "label": "Home automation",
-          "credit": "Illustrative category photograph; see source page for reuse terms",
+          "credit": "Real illustrative photograph; attribution and reuse terms on source page",
           "licenseUrl": "https://unsplash.com/license"
         },
         {
           "src": "https://images.unsplash.com/photo-1558618666-fcd25c85cd64?auto=format&fit=crop&w=1200&q=85",
           "label": "Home technology",
-          "credit": "Illustrative category photograph; see source page for reuse terms",
+          "credit": "Real illustrative photograph; attribution and reuse terms on source page",
           "licenseUrl": "https://unsplash.com/license"
         },
         {
-          "src": "https://images.unsplash.com/photo-1509391366360-2e959784a276?auto=format&fit=crop&w=1200&q=85",
-          "label": "Solar energy",
-          "credit": "Illustrative category photograph; see source page for reuse terms",
-          "licenseUrl": "https://unsplash.com/license"
+          "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Household%20solar%20energy%20storage%20system.jpg",
+          "label": "Home energy storage",
+          "credit": "Real illustrative photograph; attribution and reuse terms on source page",
+          "licenseUrl": "https://commons.wikimedia.org"
         }
       ]
     },
@@ -6019,33 +6019,33 @@ window.TESLA_DATA = {
       "tagline": "Independent enquiry listing",
       "detail": "Indicative catalogue entry only. This is not confirmation of Tesla-manufactured stock, seller ownership, compatibility, installation, or availability. Request a written quote and verify all specifications before purchase.",
       "image": "https://images.unsplash.com/photo-1497366754035-f200968a6e72?auto=format&fit=crop&w=1200&q=85",
-      "imageAlt": "Home network backup power plan — illustrative category photo",
+      "imageAlt": "Home network backup power plan — illustrative category photograph",
       "priceLabel": "Request quote",
       "supplierType": "Independent enquiry / service listing",
       "gallery": [
         {
           "src": "https://images.unsplash.com/photo-1497366754035-f200968a6e72?auto=format&fit=crop&w=1200&q=85",
           "label": "Smart home controls",
-          "credit": "Illustrative category photograph; see source page for reuse terms",
+          "credit": "Real illustrative photograph; attribution and reuse terms on source page",
           "licenseUrl": "https://unsplash.com/license"
         },
         {
           "src": "https://images.unsplash.com/photo-1558008258-3256797b43f3?auto=format&fit=crop&w=1200&q=85",
           "label": "Home automation",
-          "credit": "Illustrative category photograph; see source page for reuse terms",
+          "credit": "Real illustrative photograph; attribution and reuse terms on source page",
           "licenseUrl": "https://unsplash.com/license"
         },
         {
           "src": "https://images.unsplash.com/photo-1558618666-fcd25c85cd64?auto=format&fit=crop&w=1200&q=85",
           "label": "Home technology",
-          "credit": "Illustrative category photograph; see source page for reuse terms",
+          "credit": "Real illustrative photograph; attribution and reuse terms on source page",
           "licenseUrl": "https://unsplash.com/license"
         },
         {
-          "src": "https://images.unsplash.com/photo-1509391366360-2e959784a276?auto=format&fit=crop&w=1200&q=85",
-          "label": "Solar energy",
-          "credit": "Illustrative category photograph; see source page for reuse terms",
-          "licenseUrl": "https://unsplash.com/license"
+          "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Household%20solar%20energy%20storage%20system.jpg",
+          "label": "Home energy storage",
+          "credit": "Real illustrative photograph; attribution and reuse terms on source page",
+          "licenseUrl": "https://commons.wikimedia.org"
         }
       ]
     },
@@ -6056,33 +6056,33 @@ window.TESLA_DATA = {
       "tagline": "Independent enquiry listing",
       "detail": "Indicative catalogue entry only. This is not confirmation of Tesla-manufactured stock, seller ownership, compatibility, installation, or availability. Request a written quote and verify all specifications before purchase.",
       "image": "https://images.unsplash.com/photo-1497366754035-f200968a6e72?auto=format&fit=crop&w=1200&q=85",
-      "imageAlt": "Kitchen essential-load backup plan — illustrative category photo",
+      "imageAlt": "Kitchen essential-load backup plan — illustrative category photograph",
       "priceLabel": "Request quote",
       "supplierType": "Independent enquiry / service listing",
       "gallery": [
         {
           "src": "https://images.unsplash.com/photo-1497366754035-f200968a6e72?auto=format&fit=crop&w=1200&q=85",
           "label": "Smart home controls",
-          "credit": "Illustrative category photograph; see source page for reuse terms",
+          "credit": "Real illustrative photograph; attribution and reuse terms on source page",
           "licenseUrl": "https://unsplash.com/license"
         },
         {
           "src": "https://images.unsplash.com/photo-1558008258-3256797b43f3?auto=format&fit=crop&w=1200&q=85",
           "label": "Home automation",
-          "credit": "Illustrative category photograph; see source page for reuse terms",
+          "credit": "Real illustrative photograph; attribution and reuse terms on source page",
           "licenseUrl": "https://unsplash.com/license"
         },
         {
           "src": "https://images.unsplash.com/photo-1558618666-fcd25c85cd64?auto=format&fit=crop&w=1200&q=85",
           "label": "Home technology",
-          "credit": "Illustrative category photograph; see source page for reuse terms",
+          "credit": "Real illustrative photograph; attribution and reuse terms on source page",
           "licenseUrl": "https://unsplash.com/license"
         },
         {
-          "src": "https://images.unsplash.com/photo-1509391366360-2e959784a276?auto=format&fit=crop&w=1200&q=85",
-          "label": "Solar energy",
-          "credit": "Illustrative category photograph; see source page for reuse terms",
-          "licenseUrl": "https://unsplash.com/license"
+          "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Household%20solar%20energy%20storage%20system.jpg",
+          "label": "Home energy storage",
+          "credit": "Real illustrative photograph; attribution and reuse terms on source page",
+          "licenseUrl": "https://commons.wikimedia.org"
         }
       ]
     },
@@ -6093,33 +6093,33 @@ window.TESLA_DATA = {
       "tagline": "Independent enquiry listing",
       "detail": "Indicative catalogue entry only. This is not confirmation of Tesla-manufactured stock, seller ownership, compatibility, installation, or availability. Request a written quote and verify all specifications before purchase.",
       "image": "https://images.unsplash.com/photo-1497366754035-f200968a6e72?auto=format&fit=crop&w=1200&q=85",
-      "imageAlt": "Home workshop power assessment — illustrative category photo",
+      "imageAlt": "Home workshop power assessment — illustrative category photograph",
       "priceLabel": "Request quote",
       "supplierType": "Independent enquiry / service listing",
       "gallery": [
         {
           "src": "https://images.unsplash.com/photo-1497366754035-f200968a6e72?auto=format&fit=crop&w=1200&q=85",
           "label": "Smart home controls",
-          "credit": "Illustrative category photograph; see source page for reuse terms",
+          "credit": "Real illustrative photograph; attribution and reuse terms on source page",
           "licenseUrl": "https://unsplash.com/license"
         },
         {
           "src": "https://images.unsplash.com/photo-1558008258-3256797b43f3?auto=format&fit=crop&w=1200&q=85",
           "label": "Home automation",
-          "credit": "Illustrative category photograph; see source page for reuse terms",
+          "credit": "Real illustrative photograph; attribution and reuse terms on source page",
           "licenseUrl": "https://unsplash.com/license"
         },
         {
           "src": "https://images.unsplash.com/photo-1558618666-fcd25c85cd64?auto=format&fit=crop&w=1200&q=85",
           "label": "Home technology",
-          "credit": "Illustrative category photograph; see source page for reuse terms",
+          "credit": "Real illustrative photograph; attribution and reuse terms on source page",
           "licenseUrl": "https://unsplash.com/license"
         },
         {
-          "src": "https://images.unsplash.com/photo-1509391366360-2e959784a276?auto=format&fit=crop&w=1200&q=85",
-          "label": "Solar energy",
-          "credit": "Illustrative category photograph; see source page for reuse terms",
-          "licenseUrl": "https://unsplash.com/license"
+          "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Household%20solar%20energy%20storage%20system.jpg",
+          "label": "Home energy storage",
+          "credit": "Real illustrative photograph; attribution and reuse terms on source page",
+          "licenseUrl": "https://commons.wikimedia.org"
         }
       ]
     },
@@ -6130,33 +6130,33 @@ window.TESLA_DATA = {
       "tagline": "Independent enquiry listing",
       "detail": "Indicative catalogue entry only. This is not confirmation of Tesla-manufactured stock, seller ownership, compatibility, installation, or availability. Request a written quote and verify all specifications before purchase.",
       "image": "https://images.unsplash.com/photo-1497366754035-f200968a6e72?auto=format&fit=crop&w=1200&q=85",
-      "imageAlt": "Outdoor lighting backup plan — illustrative category photo",
+      "imageAlt": "Outdoor lighting backup plan — illustrative category photograph",
       "priceLabel": "Request quote",
       "supplierType": "Independent enquiry / service listing",
       "gallery": [
         {
           "src": "https://images.unsplash.com/photo-1497366754035-f200968a6e72?auto=format&fit=crop&w=1200&q=85",
           "label": "Smart home controls",
-          "credit": "Illustrative category photograph; see source page for reuse terms",
+          "credit": "Real illustrative photograph; attribution and reuse terms on source page",
           "licenseUrl": "https://unsplash.com/license"
         },
         {
           "src": "https://images.unsplash.com/photo-1558008258-3256797b43f3?auto=format&fit=crop&w=1200&q=85",
           "label": "Home automation",
-          "credit": "Illustrative category photograph; see source page for reuse terms",
+          "credit": "Real illustrative photograph; attribution and reuse terms on source page",
           "licenseUrl": "https://unsplash.com/license"
         },
         {
           "src": "https://images.unsplash.com/photo-1558618666-fcd25c85cd64?auto=format&fit=crop&w=1200&q=85",
           "label": "Home technology",
-          "credit": "Illustrative category photograph; see source page for reuse terms",
+          "credit": "Real illustrative photograph; attribution and reuse terms on source page",
           "licenseUrl": "https://unsplash.com/license"
         },
         {
-          "src": "https://images.unsplash.com/photo-1509391366360-2e959784a276?auto=format&fit=crop&w=1200&q=85",
-          "label": "Solar energy",
-          "credit": "Illustrative category photograph; see source page for reuse terms",
-          "licenseUrl": "https://unsplash.com/license"
+          "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Household%20solar%20energy%20storage%20system.jpg",
+          "label": "Home energy storage",
+          "credit": "Real illustrative photograph; attribution and reuse terms on source page",
+          "licenseUrl": "https://commons.wikimedia.org"
         }
       ]
     },
@@ -6167,33 +6167,33 @@ window.TESLA_DATA = {
       "tagline": "Independent enquiry listing",
       "detail": "Indicative catalogue entry only. This is not confirmation of Tesla-manufactured stock, seller ownership, compatibility, installation, or availability. Request a written quote and verify all specifications before purchase.",
       "image": "https://images.unsplash.com/photo-1497366754035-f200968a6e72?auto=format&fit=crop&w=1200&q=85",
-      "imageAlt": "Home energy maintenance plan — illustrative category photo",
+      "imageAlt": "Home energy maintenance plan — illustrative category photograph",
       "priceLabel": "Request quote",
       "supplierType": "Independent enquiry / service listing",
       "gallery": [
         {
           "src": "https://images.unsplash.com/photo-1497366754035-f200968a6e72?auto=format&fit=crop&w=1200&q=85",
           "label": "Smart home controls",
-          "credit": "Illustrative category photograph; see source page for reuse terms",
+          "credit": "Real illustrative photograph; attribution and reuse terms on source page",
           "licenseUrl": "https://unsplash.com/license"
         },
         {
           "src": "https://images.unsplash.com/photo-1558008258-3256797b43f3?auto=format&fit=crop&w=1200&q=85",
           "label": "Home automation",
-          "credit": "Illustrative category photograph; see source page for reuse terms",
+          "credit": "Real illustrative photograph; attribution and reuse terms on source page",
           "licenseUrl": "https://unsplash.com/license"
         },
         {
           "src": "https://images.unsplash.com/photo-1558618666-fcd25c85cd64?auto=format&fit=crop&w=1200&q=85",
           "label": "Home technology",
-          "credit": "Illustrative category photograph; see source page for reuse terms",
+          "credit": "Real illustrative photograph; attribution and reuse terms on source page",
           "licenseUrl": "https://unsplash.com/license"
         },
         {
-          "src": "https://images.unsplash.com/photo-1509391366360-2e959784a276?auto=format&fit=crop&w=1200&q=85",
-          "label": "Solar energy",
-          "credit": "Illustrative category photograph; see source page for reuse terms",
-          "licenseUrl": "https://unsplash.com/license"
+          "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Household%20solar%20energy%20storage%20system.jpg",
+          "label": "Home energy storage",
+          "credit": "Real illustrative photograph; attribution and reuse terms on source page",
+          "licenseUrl": "https://commons.wikimedia.org"
         }
       ]
     },
@@ -6204,33 +6204,33 @@ window.TESLA_DATA = {
       "tagline": "Independent enquiry listing",
       "detail": "Indicative catalogue entry only. This is not confirmation of Tesla-manufactured stock, seller ownership, compatibility, installation, or availability. Request a written quote and verify all specifications before purchase.",
       "image": "https://images.unsplash.com/photo-1497366754035-f200968a6e72?auto=format&fit=crop&w=1200&q=85",
-      "imageAlt": "Annual solar performance review — illustrative category photo",
+      "imageAlt": "Annual solar performance review — illustrative category photograph",
       "priceLabel": "Request quote",
       "supplierType": "Independent enquiry / service listing",
       "gallery": [
         {
           "src": "https://images.unsplash.com/photo-1497366754035-f200968a6e72?auto=format&fit=crop&w=1200&q=85",
           "label": "Smart home controls",
-          "credit": "Illustrative category photograph; see source page for reuse terms",
+          "credit": "Real illustrative photograph; attribution and reuse terms on source page",
           "licenseUrl": "https://unsplash.com/license"
         },
         {
           "src": "https://images.unsplash.com/photo-1558008258-3256797b43f3?auto=format&fit=crop&w=1200&q=85",
           "label": "Home automation",
-          "credit": "Illustrative category photograph; see source page for reuse terms",
+          "credit": "Real illustrative photograph; attribution and reuse terms on source page",
           "licenseUrl": "https://unsplash.com/license"
         },
         {
           "src": "https://images.unsplash.com/photo-1558618666-fcd25c85cd64?auto=format&fit=crop&w=1200&q=85",
           "label": "Home technology",
-          "credit": "Illustrative category photograph; see source page for reuse terms",
+          "credit": "Real illustrative photograph; attribution and reuse terms on source page",
           "licenseUrl": "https://unsplash.com/license"
         },
         {
-          "src": "https://images.unsplash.com/photo-1509391366360-2e959784a276?auto=format&fit=crop&w=1200&q=85",
-          "label": "Solar energy",
-          "credit": "Illustrative category photograph; see source page for reuse terms",
-          "licenseUrl": "https://unsplash.com/license"
+          "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Household%20solar%20energy%20storage%20system.jpg",
+          "label": "Home energy storage",
+          "credit": "Real illustrative photograph; attribution and reuse terms on source page",
+          "licenseUrl": "https://commons.wikimedia.org"
         }
       ]
     },
@@ -6241,33 +6241,33 @@ window.TESLA_DATA = {
       "tagline": "Independent enquiry listing",
       "detail": "Indicative catalogue entry only. This is not confirmation of Tesla-manufactured stock, seller ownership, compatibility, installation, or availability. Request a written quote and verify all specifications before purchase.",
       "image": "https://images.unsplash.com/photo-1497366754035-f200968a6e72?auto=format&fit=crop&w=1200&q=85",
-      "imageAlt": "Annual battery health review — illustrative category photo",
+      "imageAlt": "Annual battery health review — illustrative category photograph",
       "priceLabel": "Request quote",
       "supplierType": "Independent enquiry / service listing",
       "gallery": [
         {
           "src": "https://images.unsplash.com/photo-1497366754035-f200968a6e72?auto=format&fit=crop&w=1200&q=85",
           "label": "Smart home controls",
-          "credit": "Illustrative category photograph; see source page for reuse terms",
+          "credit": "Real illustrative photograph; attribution and reuse terms on source page",
           "licenseUrl": "https://unsplash.com/license"
         },
         {
           "src": "https://images.unsplash.com/photo-1558008258-3256797b43f3?auto=format&fit=crop&w=1200&q=85",
           "label": "Home automation",
-          "credit": "Illustrative category photograph; see source page for reuse terms",
+          "credit": "Real illustrative photograph; attribution and reuse terms on source page",
           "licenseUrl": "https://unsplash.com/license"
         },
         {
           "src": "https://images.unsplash.com/photo-1558618666-fcd25c85cd64?auto=format&fit=crop&w=1200&q=85",
           "label": "Home technology",
-          "credit": "Illustrative category photograph; see source page for reuse terms",
+          "credit": "Real illustrative photograph; attribution and reuse terms on source page",
           "licenseUrl": "https://unsplash.com/license"
         },
         {
-          "src": "https://images.unsplash.com/photo-1509391366360-2e959784a276?auto=format&fit=crop&w=1200&q=85",
-          "label": "Solar energy",
-          "credit": "Illustrative category photograph; see source page for reuse terms",
-          "licenseUrl": "https://unsplash.com/license"
+          "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Household%20solar%20energy%20storage%20system.jpg",
+          "label": "Home energy storage",
+          "credit": "Real illustrative photograph; attribution and reuse terms on source page",
+          "licenseUrl": "https://commons.wikimedia.org"
         }
       ]
     },
@@ -6278,33 +6278,33 @@ window.TESLA_DATA = {
       "tagline": "Independent enquiry listing",
       "detail": "Indicative catalogue entry only. This is not confirmation of Tesla-manufactured stock, seller ownership, compatibility, installation, or availability. Request a written quote and verify all specifications before purchase.",
       "image": "https://images.unsplash.com/photo-1497366754035-f200968a6e72?auto=format&fit=crop&w=1200&q=85",
-      "imageAlt": "Home energy system commissioning — illustrative category photo",
+      "imageAlt": "Home energy system commissioning — illustrative category photograph",
       "priceLabel": "Request quote",
       "supplierType": "Independent enquiry / service listing",
       "gallery": [
         {
           "src": "https://images.unsplash.com/photo-1497366754035-f200968a6e72?auto=format&fit=crop&w=1200&q=85",
           "label": "Smart home controls",
-          "credit": "Illustrative category photograph; see source page for reuse terms",
+          "credit": "Real illustrative photograph; attribution and reuse terms on source page",
           "licenseUrl": "https://unsplash.com/license"
         },
         {
           "src": "https://images.unsplash.com/photo-1558008258-3256797b43f3?auto=format&fit=crop&w=1200&q=85",
           "label": "Home automation",
-          "credit": "Illustrative category photograph; see source page for reuse terms",
+          "credit": "Real illustrative photograph; attribution and reuse terms on source page",
           "licenseUrl": "https://unsplash.com/license"
         },
         {
           "src": "https://images.unsplash.com/photo-1558618666-fcd25c85cd64?auto=format&fit=crop&w=1200&q=85",
           "label": "Home technology",
-          "credit": "Illustrative category photograph; see source page for reuse terms",
+          "credit": "Real illustrative photograph; attribution and reuse terms on source page",
           "licenseUrl": "https://unsplash.com/license"
         },
         {
-          "src": "https://images.unsplash.com/photo-1509391366360-2e959784a276?auto=format&fit=crop&w=1200&q=85",
-          "label": "Solar energy",
-          "credit": "Illustrative category photograph; see source page for reuse terms",
-          "licenseUrl": "https://unsplash.com/license"
+          "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Household%20solar%20energy%20storage%20system.jpg",
+          "label": "Home energy storage",
+          "credit": "Real illustrative photograph; attribution and reuse terms on source page",
+          "licenseUrl": "https://commons.wikimedia.org"
         }
       ]
     },
@@ -6315,33 +6315,33 @@ window.TESLA_DATA = {
       "tagline": "Independent enquiry listing",
       "detail": "Indicative catalogue entry only. This is not confirmation of Tesla-manufactured stock, seller ownership, compatibility, installation, or availability. Request a written quote and verify all specifications before purchase.",
       "image": "https://images.unsplash.com/photo-1497366754035-f200968a6e72?auto=format&fit=crop&w=1200&q=85",
-      "imageAlt": "Home energy support visit — illustrative category photo",
+      "imageAlt": "Home energy support visit — illustrative category photograph",
       "priceLabel": "Request quote",
       "supplierType": "Independent enquiry / service listing",
       "gallery": [
         {
           "src": "https://images.unsplash.com/photo-1497366754035-f200968a6e72?auto=format&fit=crop&w=1200&q=85",
           "label": "Smart home controls",
-          "credit": "Illustrative category photograph; see source page for reuse terms",
+          "credit": "Real illustrative photograph; attribution and reuse terms on source page",
           "licenseUrl": "https://unsplash.com/license"
         },
         {
           "src": "https://images.unsplash.com/photo-1558008258-3256797b43f3?auto=format&fit=crop&w=1200&q=85",
           "label": "Home automation",
-          "credit": "Illustrative category photograph; see source page for reuse terms",
+          "credit": "Real illustrative photograph; attribution and reuse terms on source page",
           "licenseUrl": "https://unsplash.com/license"
         },
         {
           "src": "https://images.unsplash.com/photo-1558618666-fcd25c85cd64?auto=format&fit=crop&w=1200&q=85",
           "label": "Home technology",
-          "credit": "Illustrative category photograph; see source page for reuse terms",
+          "credit": "Real illustrative photograph; attribution and reuse terms on source page",
           "licenseUrl": "https://unsplash.com/license"
         },
         {
-          "src": "https://images.unsplash.com/photo-1509391366360-2e959784a276?auto=format&fit=crop&w=1200&q=85",
-          "label": "Solar energy",
-          "credit": "Illustrative category photograph; see source page for reuse terms",
-          "licenseUrl": "https://unsplash.com/license"
+          "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Household%20solar%20energy%20storage%20system.jpg",
+          "label": "Home energy storage",
+          "credit": "Real illustrative photograph; attribution and reuse terms on source page",
+          "licenseUrl": "https://commons.wikimedia.org"
         }
       ]
     },
@@ -6352,33 +6352,33 @@ window.TESLA_DATA = {
       "tagline": "Independent home-energy planning service",
       "detail": "Indicative catalogue entry only. This is not confirmation of Tesla-manufactured stock, seller ownership, compatibility, installation, or availability. Request a written quote and verify all specifications before purchase.",
       "image": "https://images.unsplash.com/photo-1600585154340-be6161a56a0c?auto=format&fit=crop&w=1200&q=85",
-      "imageAlt": "Solar-ready home design consultation — illustrative category photo",
+      "imageAlt": "Solar-ready home design consultation — illustrative category photograph",
       "priceLabel": "Request quote",
       "supplierType": "Independent enquiry / service listing",
       "gallery": [
         {
           "src": "https://images.unsplash.com/photo-1600585154340-be6161a56a0c?auto=format&fit=crop&w=1200&q=85",
           "label": "Modern home exterior",
-          "credit": "Illustrative category photograph; see source page for reuse terms",
+          "credit": "Real illustrative photograph; attribution and reuse terms on source page",
           "licenseUrl": "https://unsplash.com/license"
         },
         {
           "src": "https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?auto=format&fit=crop&w=1200&q=85",
           "label": "Home interior",
-          "credit": "Illustrative category photograph; see source page for reuse terms",
+          "credit": "Real illustrative photograph; attribution and reuse terms on source page",
           "licenseUrl": "https://unsplash.com/license"
         },
         {
           "src": "https://images.unsplash.com/photo-1509391366360-2e959784a276?auto=format&fit=crop&w=1200&q=85",
           "label": "Solar home energy",
-          "credit": "Illustrative category photograph; see source page for reuse terms",
+          "credit": "Real illustrative photograph; attribution and reuse terms on source page",
           "licenseUrl": "https://unsplash.com/license"
         },
         {
-          "src": "https://images.unsplash.com/photo-1497440001374-f26997328c1b?auto=format&fit=crop&w=1200&q=85",
-          "label": "Roof energy system",
-          "credit": "Illustrative category photograph; see source page for reuse terms",
-          "licenseUrl": "https://unsplash.com/license"
+          "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Tesla%20Powerwall%20in%20Kenya.jpg",
+          "label": "Home battery installation",
+          "credit": "Real illustrative photograph; attribution and reuse terms on source page",
+          "licenseUrl": "https://commons.wikimedia.org"
         }
       ]
     },
@@ -6389,33 +6389,33 @@ window.TESLA_DATA = {
       "tagline": "Independent home-energy planning service",
       "detail": "Indicative catalogue entry only. This is not confirmation of Tesla-manufactured stock, seller ownership, compatibility, installation, or availability. Request a written quote and verify all specifications before purchase.",
       "image": "https://images.unsplash.com/photo-1600585154340-be6161a56a0c?auto=format&fit=crop&w=1200&q=85",
-      "imageAlt": "Energy-efficient home planning package — illustrative category photo",
+      "imageAlt": "Energy-efficient home planning package — illustrative category photograph",
       "priceLabel": "Request quote",
       "supplierType": "Independent enquiry / service listing",
       "gallery": [
         {
           "src": "https://images.unsplash.com/photo-1600585154340-be6161a56a0c?auto=format&fit=crop&w=1200&q=85",
           "label": "Modern home exterior",
-          "credit": "Illustrative category photograph; see source page for reuse terms",
+          "credit": "Real illustrative photograph; attribution and reuse terms on source page",
           "licenseUrl": "https://unsplash.com/license"
         },
         {
           "src": "https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?auto=format&fit=crop&w=1200&q=85",
           "label": "Home interior",
-          "credit": "Illustrative category photograph; see source page for reuse terms",
+          "credit": "Real illustrative photograph; attribution and reuse terms on source page",
           "licenseUrl": "https://unsplash.com/license"
         },
         {
           "src": "https://images.unsplash.com/photo-1509391366360-2e959784a276?auto=format&fit=crop&w=1200&q=85",
           "label": "Solar home energy",
-          "credit": "Illustrative category photograph; see source page for reuse terms",
+          "credit": "Real illustrative photograph; attribution and reuse terms on source page",
           "licenseUrl": "https://unsplash.com/license"
         },
         {
-          "src": "https://images.unsplash.com/photo-1497440001374-f26997328c1b?auto=format&fit=crop&w=1200&q=85",
-          "label": "Roof energy system",
-          "credit": "Illustrative category photograph; see source page for reuse terms",
-          "licenseUrl": "https://unsplash.com/license"
+          "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Tesla%20Powerwall%20in%20Kenya.jpg",
+          "label": "Home battery installation",
+          "credit": "Real illustrative photograph; attribution and reuse terms on source page",
+          "licenseUrl": "https://commons.wikimedia.org"
         }
       ]
     },
@@ -6426,33 +6426,33 @@ window.TESLA_DATA = {
       "tagline": "Independent home-energy planning service",
       "detail": "Indicative catalogue entry only. This is not confirmation of Tesla-manufactured stock, seller ownership, compatibility, installation, or availability. Request a written quote and verify all specifications before purchase.",
       "image": "https://images.unsplash.com/photo-1600585154340-be6161a56a0c?auto=format&fit=crop&w=1200&q=85",
-      "imageAlt": "Smart-home wiring consultation — illustrative category photo",
+      "imageAlt": "Smart-home wiring consultation — illustrative category photograph",
       "priceLabel": "Request quote",
       "supplierType": "Independent enquiry / service listing",
       "gallery": [
         {
           "src": "https://images.unsplash.com/photo-1600585154340-be6161a56a0c?auto=format&fit=crop&w=1200&q=85",
           "label": "Modern home exterior",
-          "credit": "Illustrative category photograph; see source page for reuse terms",
+          "credit": "Real illustrative photograph; attribution and reuse terms on source page",
           "licenseUrl": "https://unsplash.com/license"
         },
         {
           "src": "https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?auto=format&fit=crop&w=1200&q=85",
           "label": "Home interior",
-          "credit": "Illustrative category photograph; see source page for reuse terms",
+          "credit": "Real illustrative photograph; attribution and reuse terms on source page",
           "licenseUrl": "https://unsplash.com/license"
         },
         {
           "src": "https://images.unsplash.com/photo-1509391366360-2e959784a276?auto=format&fit=crop&w=1200&q=85",
           "label": "Solar home energy",
-          "credit": "Illustrative category photograph; see source page for reuse terms",
+          "credit": "Real illustrative photograph; attribution and reuse terms on source page",
           "licenseUrl": "https://unsplash.com/license"
         },
         {
-          "src": "https://images.unsplash.com/photo-1497440001374-f26997328c1b?auto=format&fit=crop&w=1200&q=85",
-          "label": "Roof energy system",
-          "credit": "Illustrative category photograph; see source page for reuse terms",
-          "licenseUrl": "https://unsplash.com/license"
+          "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Tesla%20Powerwall%20in%20Kenya.jpg",
+          "label": "Home battery installation",
+          "credit": "Real illustrative photograph; attribution and reuse terms on source page",
+          "licenseUrl": "https://commons.wikimedia.org"
         }
       ]
     },
@@ -6463,33 +6463,33 @@ window.TESLA_DATA = {
       "tagline": "Independent home-energy planning service",
       "detail": "Indicative catalogue entry only. This is not confirmation of Tesla-manufactured stock, seller ownership, compatibility, installation, or availability. Request a written quote and verify all specifications before purchase.",
       "image": "https://images.unsplash.com/photo-1600585154340-be6161a56a0c?auto=format&fit=crop&w=1200&q=85",
-      "imageAlt": "Solar roof home feasibility package — illustrative category photo",
+      "imageAlt": "Solar roof home feasibility package — illustrative category photograph",
       "priceLabel": "Request quote",
       "supplierType": "Independent enquiry / service listing",
       "gallery": [
         {
           "src": "https://images.unsplash.com/photo-1600585154340-be6161a56a0c?auto=format&fit=crop&w=1200&q=85",
           "label": "Modern home exterior",
-          "credit": "Illustrative category photograph; see source page for reuse terms",
+          "credit": "Real illustrative photograph; attribution and reuse terms on source page",
           "licenseUrl": "https://unsplash.com/license"
         },
         {
           "src": "https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?auto=format&fit=crop&w=1200&q=85",
           "label": "Home interior",
-          "credit": "Illustrative category photograph; see source page for reuse terms",
+          "credit": "Real illustrative photograph; attribution and reuse terms on source page",
           "licenseUrl": "https://unsplash.com/license"
         },
         {
           "src": "https://images.unsplash.com/photo-1509391366360-2e959784a276?auto=format&fit=crop&w=1200&q=85",
           "label": "Solar home energy",
-          "credit": "Illustrative category photograph; see source page for reuse terms",
+          "credit": "Real illustrative photograph; attribution and reuse terms on source page",
           "licenseUrl": "https://unsplash.com/license"
         },
         {
-          "src": "https://images.unsplash.com/photo-1497440001374-f26997328c1b?auto=format&fit=crop&w=1200&q=85",
-          "label": "Roof energy system",
-          "credit": "Illustrative category photograph; see source page for reuse terms",
-          "licenseUrl": "https://unsplash.com/license"
+          "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Tesla%20Powerwall%20in%20Kenya.jpg",
+          "label": "Home battery installation",
+          "credit": "Real illustrative photograph; attribution and reuse terms on source page",
+          "licenseUrl": "https://commons.wikimedia.org"
         }
       ]
     },
@@ -6500,33 +6500,33 @@ window.TESLA_DATA = {
       "tagline": "Independent home-energy planning service",
       "detail": "Indicative catalogue entry only. This is not confirmation of Tesla-manufactured stock, seller ownership, compatibility, installation, or availability. Request a written quote and verify all specifications before purchase.",
       "image": "https://images.unsplash.com/photo-1600585154340-be6161a56a0c?auto=format&fit=crop&w=1200&q=85",
-      "imageAlt": "Battery-ready home electrical package — illustrative category photo",
+      "imageAlt": "Battery-ready home electrical package — illustrative category photograph",
       "priceLabel": "Request quote",
       "supplierType": "Independent enquiry / service listing",
       "gallery": [
         {
           "src": "https://images.unsplash.com/photo-1600585154340-be6161a56a0c?auto=format&fit=crop&w=1200&q=85",
           "label": "Modern home exterior",
-          "credit": "Illustrative category photograph; see source page for reuse terms",
+          "credit": "Real illustrative photograph; attribution and reuse terms on source page",
           "licenseUrl": "https://unsplash.com/license"
         },
         {
           "src": "https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?auto=format&fit=crop&w=1200&q=85",
           "label": "Home interior",
-          "credit": "Illustrative category photograph; see source page for reuse terms",
+          "credit": "Real illustrative photograph; attribution and reuse terms on source page",
           "licenseUrl": "https://unsplash.com/license"
         },
         {
           "src": "https://images.unsplash.com/photo-1509391366360-2e959784a276?auto=format&fit=crop&w=1200&q=85",
           "label": "Solar home energy",
-          "credit": "Illustrative category photograph; see source page for reuse terms",
+          "credit": "Real illustrative photograph; attribution and reuse terms on source page",
           "licenseUrl": "https://unsplash.com/license"
         },
         {
-          "src": "https://images.unsplash.com/photo-1497440001374-f26997328c1b?auto=format&fit=crop&w=1200&q=85",
-          "label": "Roof energy system",
-          "credit": "Illustrative category photograph; see source page for reuse terms",
-          "licenseUrl": "https://unsplash.com/license"
+          "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Tesla%20Powerwall%20in%20Kenya.jpg",
+          "label": "Home battery installation",
+          "credit": "Real illustrative photograph; attribution and reuse terms on source page",
+          "licenseUrl": "https://commons.wikimedia.org"
         }
       ]
     },
@@ -6537,33 +6537,33 @@ window.TESLA_DATA = {
       "tagline": "Independent home-energy planning service",
       "detail": "Indicative catalogue entry only. This is not confirmation of Tesla-manufactured stock, seller ownership, compatibility, installation, or availability. Request a written quote and verify all specifications before purchase.",
       "image": "https://images.unsplash.com/photo-1600585154340-be6161a56a0c?auto=format&fit=crop&w=1200&q=85",
-      "imageAlt": "EV-ready garage planning package — illustrative category photo",
+      "imageAlt": "EV-ready garage planning package — illustrative category photograph",
       "priceLabel": "Request quote",
       "supplierType": "Independent enquiry / service listing",
       "gallery": [
         {
           "src": "https://images.unsplash.com/photo-1600585154340-be6161a56a0c?auto=format&fit=crop&w=1200&q=85",
           "label": "Modern home exterior",
-          "credit": "Illustrative category photograph; see source page for reuse terms",
+          "credit": "Real illustrative photograph; attribution and reuse terms on source page",
           "licenseUrl": "https://unsplash.com/license"
         },
         {
           "src": "https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?auto=format&fit=crop&w=1200&q=85",
           "label": "Home interior",
-          "credit": "Illustrative category photograph; see source page for reuse terms",
+          "credit": "Real illustrative photograph; attribution and reuse terms on source page",
           "licenseUrl": "https://unsplash.com/license"
         },
         {
           "src": "https://images.unsplash.com/photo-1509391366360-2e959784a276?auto=format&fit=crop&w=1200&q=85",
           "label": "Solar home energy",
-          "credit": "Illustrative category photograph; see source page for reuse terms",
+          "credit": "Real illustrative photograph; attribution and reuse terms on source page",
           "licenseUrl": "https://unsplash.com/license"
         },
         {
-          "src": "https://images.unsplash.com/photo-1497440001374-f26997328c1b?auto=format&fit=crop&w=1200&q=85",
-          "label": "Roof energy system",
-          "credit": "Illustrative category photograph; see source page for reuse terms",
-          "licenseUrl": "https://unsplash.com/license"
+          "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Tesla%20Powerwall%20in%20Kenya.jpg",
+          "label": "Home battery installation",
+          "credit": "Real illustrative photograph; attribution and reuse terms on source page",
+          "licenseUrl": "https://commons.wikimedia.org"
         }
       ]
     },
@@ -6574,33 +6574,33 @@ window.TESLA_DATA = {
       "tagline": "Independent home-energy planning service",
       "detail": "Indicative catalogue entry only. This is not confirmation of Tesla-manufactured stock, seller ownership, compatibility, installation, or availability. Request a written quote and verify all specifications before purchase.",
       "image": "https://images.unsplash.com/photo-1600585154340-be6161a56a0c?auto=format&fit=crop&w=1200&q=85",
-      "imageAlt": "New residential build energy package — illustrative category photo",
+      "imageAlt": "New residential build energy package — illustrative category photograph",
       "priceLabel": "Request quote",
       "supplierType": "Independent enquiry / service listing",
       "gallery": [
         {
           "src": "https://images.unsplash.com/photo-1600585154340-be6161a56a0c?auto=format&fit=crop&w=1200&q=85",
           "label": "Modern home exterior",
-          "credit": "Illustrative category photograph; see source page for reuse terms",
+          "credit": "Real illustrative photograph; attribution and reuse terms on source page",
           "licenseUrl": "https://unsplash.com/license"
         },
         {
           "src": "https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?auto=format&fit=crop&w=1200&q=85",
           "label": "Home interior",
-          "credit": "Illustrative category photograph; see source page for reuse terms",
+          "credit": "Real illustrative photograph; attribution and reuse terms on source page",
           "licenseUrl": "https://unsplash.com/license"
         },
         {
           "src": "https://images.unsplash.com/photo-1509391366360-2e959784a276?auto=format&fit=crop&w=1200&q=85",
           "label": "Solar home energy",
-          "credit": "Illustrative category photograph; see source page for reuse terms",
+          "credit": "Real illustrative photograph; attribution and reuse terms on source page",
           "licenseUrl": "https://unsplash.com/license"
         },
         {
-          "src": "https://images.unsplash.com/photo-1497440001374-f26997328c1b?auto=format&fit=crop&w=1200&q=85",
-          "label": "Roof energy system",
-          "credit": "Illustrative category photograph; see source page for reuse terms",
-          "licenseUrl": "https://unsplash.com/license"
+          "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Tesla%20Powerwall%20in%20Kenya.jpg",
+          "label": "Home battery installation",
+          "credit": "Real illustrative photograph; attribution and reuse terms on source page",
+          "licenseUrl": "https://commons.wikimedia.org"
         }
       ]
     },
@@ -6611,33 +6611,33 @@ window.TESLA_DATA = {
       "tagline": "Independent home-energy planning service",
       "detail": "Indicative catalogue entry only. This is not confirmation of Tesla-manufactured stock, seller ownership, compatibility, installation, or availability. Request a written quote and verify all specifications before purchase.",
       "image": "https://images.unsplash.com/photo-1600585154340-be6161a56a0c?auto=format&fit=crop&w=1200&q=85",
-      "imageAlt": "Existing home energy upgrade package — illustrative category photo",
+      "imageAlt": "Existing home energy upgrade package — illustrative category photograph",
       "priceLabel": "Request quote",
       "supplierType": "Independent enquiry / service listing",
       "gallery": [
         {
           "src": "https://images.unsplash.com/photo-1600585154340-be6161a56a0c?auto=format&fit=crop&w=1200&q=85",
           "label": "Modern home exterior",
-          "credit": "Illustrative category photograph; see source page for reuse terms",
+          "credit": "Real illustrative photograph; attribution and reuse terms on source page",
           "licenseUrl": "https://unsplash.com/license"
         },
         {
           "src": "https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?auto=format&fit=crop&w=1200&q=85",
           "label": "Home interior",
-          "credit": "Illustrative category photograph; see source page for reuse terms",
+          "credit": "Real illustrative photograph; attribution and reuse terms on source page",
           "licenseUrl": "https://unsplash.com/license"
         },
         {
           "src": "https://images.unsplash.com/photo-1509391366360-2e959784a276?auto=format&fit=crop&w=1200&q=85",
           "label": "Solar home energy",
-          "credit": "Illustrative category photograph; see source page for reuse terms",
+          "credit": "Real illustrative photograph; attribution and reuse terms on source page",
           "licenseUrl": "https://unsplash.com/license"
         },
         {
-          "src": "https://images.unsplash.com/photo-1497440001374-f26997328c1b?auto=format&fit=crop&w=1200&q=85",
-          "label": "Roof energy system",
-          "credit": "Illustrative category photograph; see source page for reuse terms",
-          "licenseUrl": "https://unsplash.com/license"
+          "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Tesla%20Powerwall%20in%20Kenya.jpg",
+          "label": "Home battery installation",
+          "credit": "Real illustrative photograph; attribution and reuse terms on source page",
+          "licenseUrl": "https://commons.wikimedia.org"
         }
       ]
     },
@@ -6648,33 +6648,33 @@ window.TESLA_DATA = {
       "tagline": "Independent home-energy planning service",
       "detail": "Indicative catalogue entry only. This is not confirmation of Tesla-manufactured stock, seller ownership, compatibility, installation, or availability. Request a written quote and verify all specifications before purchase.",
       "image": "https://images.unsplash.com/photo-1600585154340-be6161a56a0c?auto=format&fit=crop&w=1200&q=85",
-      "imageAlt": "Remote property solar feasibility package — illustrative category photo",
+      "imageAlt": "Remote property solar feasibility package — illustrative category photograph",
       "priceLabel": "Request quote",
       "supplierType": "Independent enquiry / service listing",
       "gallery": [
         {
           "src": "https://images.unsplash.com/photo-1600585154340-be6161a56a0c?auto=format&fit=crop&w=1200&q=85",
           "label": "Modern home exterior",
-          "credit": "Illustrative category photograph; see source page for reuse terms",
+          "credit": "Real illustrative photograph; attribution and reuse terms on source page",
           "licenseUrl": "https://unsplash.com/license"
         },
         {
           "src": "https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?auto=format&fit=crop&w=1200&q=85",
           "label": "Home interior",
-          "credit": "Illustrative category photograph; see source page for reuse terms",
+          "credit": "Real illustrative photograph; attribution and reuse terms on source page",
           "licenseUrl": "https://unsplash.com/license"
         },
         {
           "src": "https://images.unsplash.com/photo-1509391366360-2e959784a276?auto=format&fit=crop&w=1200&q=85",
           "label": "Solar home energy",
-          "credit": "Illustrative category photograph; see source page for reuse terms",
+          "credit": "Real illustrative photograph; attribution and reuse terms on source page",
           "licenseUrl": "https://unsplash.com/license"
         },
         {
-          "src": "https://images.unsplash.com/photo-1497440001374-f26997328c1b?auto=format&fit=crop&w=1200&q=85",
-          "label": "Roof energy system",
-          "credit": "Illustrative category photograph; see source page for reuse terms",
-          "licenseUrl": "https://unsplash.com/license"
+          "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Tesla%20Powerwall%20in%20Kenya.jpg",
+          "label": "Home battery installation",
+          "credit": "Real illustrative photograph; attribution and reuse terms on source page",
+          "licenseUrl": "https://commons.wikimedia.org"
         }
       ]
     },
@@ -6685,33 +6685,33 @@ window.TESLA_DATA = {
       "tagline": "Independent home-energy planning service",
       "detail": "Indicative catalogue entry only. This is not confirmation of Tesla-manufactured stock, seller ownership, compatibility, installation, or availability. Request a written quote and verify all specifications before purchase.",
       "image": "https://images.unsplash.com/photo-1600585154340-be6161a56a0c?auto=format&fit=crop&w=1200&q=85",
-      "imageAlt": "Rural home backup power consultation — illustrative category photo",
+      "imageAlt": "Rural home backup power consultation — illustrative category photograph",
       "priceLabel": "Request quote",
       "supplierType": "Independent enquiry / service listing",
       "gallery": [
         {
           "src": "https://images.unsplash.com/photo-1600585154340-be6161a56a0c?auto=format&fit=crop&w=1200&q=85",
           "label": "Modern home exterior",
-          "credit": "Illustrative category photograph; see source page for reuse terms",
+          "credit": "Real illustrative photograph; attribution and reuse terms on source page",
           "licenseUrl": "https://unsplash.com/license"
         },
         {
           "src": "https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?auto=format&fit=crop&w=1200&q=85",
           "label": "Home interior",
-          "credit": "Illustrative category photograph; see source page for reuse terms",
+          "credit": "Real illustrative photograph; attribution and reuse terms on source page",
           "licenseUrl": "https://unsplash.com/license"
         },
         {
           "src": "https://images.unsplash.com/photo-1509391366360-2e959784a276?auto=format&fit=crop&w=1200&q=85",
           "label": "Solar home energy",
-          "credit": "Illustrative category photograph; see source page for reuse terms",
+          "credit": "Real illustrative photograph; attribution and reuse terms on source page",
           "licenseUrl": "https://unsplash.com/license"
         },
         {
-          "src": "https://images.unsplash.com/photo-1497440001374-f26997328c1b?auto=format&fit=crop&w=1200&q=85",
-          "label": "Roof energy system",
-          "credit": "Illustrative category photograph; see source page for reuse terms",
-          "licenseUrl": "https://unsplash.com/license"
+          "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Tesla%20Powerwall%20in%20Kenya.jpg",
+          "label": "Home battery installation",
+          "credit": "Real illustrative photograph; attribution and reuse terms on source page",
+          "licenseUrl": "https://commons.wikimedia.org"
         }
       ]
     },
@@ -6722,33 +6722,33 @@ window.TESLA_DATA = {
       "tagline": "Independent home-energy planning service",
       "detail": "Indicative catalogue entry only. This is not confirmation of Tesla-manufactured stock, seller ownership, compatibility, installation, or availability. Request a written quote and verify all specifications before purchase.",
       "image": "https://images.unsplash.com/photo-1600585154340-be6161a56a0c?auto=format&fit=crop&w=1200&q=85",
-      "imageAlt": "Urban home energy assessment — illustrative category photo",
+      "imageAlt": "Urban home energy assessment — illustrative category photograph",
       "priceLabel": "Request quote",
       "supplierType": "Independent enquiry / service listing",
       "gallery": [
         {
           "src": "https://images.unsplash.com/photo-1600585154340-be6161a56a0c?auto=format&fit=crop&w=1200&q=85",
           "label": "Modern home exterior",
-          "credit": "Illustrative category photograph; see source page for reuse terms",
+          "credit": "Real illustrative photograph; attribution and reuse terms on source page",
           "licenseUrl": "https://unsplash.com/license"
         },
         {
           "src": "https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?auto=format&fit=crop&w=1200&q=85",
           "label": "Home interior",
-          "credit": "Illustrative category photograph; see source page for reuse terms",
+          "credit": "Real illustrative photograph; attribution and reuse terms on source page",
           "licenseUrl": "https://unsplash.com/license"
         },
         {
           "src": "https://images.unsplash.com/photo-1509391366360-2e959784a276?auto=format&fit=crop&w=1200&q=85",
           "label": "Solar home energy",
-          "credit": "Illustrative category photograph; see source page for reuse terms",
+          "credit": "Real illustrative photograph; attribution and reuse terms on source page",
           "licenseUrl": "https://unsplash.com/license"
         },
         {
-          "src": "https://images.unsplash.com/photo-1497440001374-f26997328c1b?auto=format&fit=crop&w=1200&q=85",
-          "label": "Roof energy system",
-          "credit": "Illustrative category photograph; see source page for reuse terms",
-          "licenseUrl": "https://unsplash.com/license"
+          "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Tesla%20Powerwall%20in%20Kenya.jpg",
+          "label": "Home battery installation",
+          "credit": "Real illustrative photograph; attribution and reuse terms on source page",
+          "licenseUrl": "https://commons.wikimedia.org"
         }
       ]
     },
@@ -6759,33 +6759,33 @@ window.TESLA_DATA = {
       "tagline": "Independent home-energy planning service",
       "detail": "Indicative catalogue entry only. This is not confirmation of Tesla-manufactured stock, seller ownership, compatibility, installation, or availability. Request a written quote and verify all specifications before purchase.",
       "image": "https://images.unsplash.com/photo-1600585154340-be6161a56a0c?auto=format&fit=crop&w=1200&q=85",
-      "imageAlt": "Coastal home solar suitability review — illustrative category photo",
+      "imageAlt": "Coastal home solar suitability review — illustrative category photograph",
       "priceLabel": "Request quote",
       "supplierType": "Independent enquiry / service listing",
       "gallery": [
         {
           "src": "https://images.unsplash.com/photo-1600585154340-be6161a56a0c?auto=format&fit=crop&w=1200&q=85",
           "label": "Modern home exterior",
-          "credit": "Illustrative category photograph; see source page for reuse terms",
+          "credit": "Real illustrative photograph; attribution and reuse terms on source page",
           "licenseUrl": "https://unsplash.com/license"
         },
         {
           "src": "https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?auto=format&fit=crop&w=1200&q=85",
           "label": "Home interior",
-          "credit": "Illustrative category photograph; see source page for reuse terms",
+          "credit": "Real illustrative photograph; attribution and reuse terms on source page",
           "licenseUrl": "https://unsplash.com/license"
         },
         {
           "src": "https://images.unsplash.com/photo-1509391366360-2e959784a276?auto=format&fit=crop&w=1200&q=85",
           "label": "Solar home energy",
-          "credit": "Illustrative category photograph; see source page for reuse terms",
+          "credit": "Real illustrative photograph; attribution and reuse terms on source page",
           "licenseUrl": "https://unsplash.com/license"
         },
         {
-          "src": "https://images.unsplash.com/photo-1497440001374-f26997328c1b?auto=format&fit=crop&w=1200&q=85",
-          "label": "Roof energy system",
-          "credit": "Illustrative category photograph; see source page for reuse terms",
-          "licenseUrl": "https://unsplash.com/license"
+          "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Tesla%20Powerwall%20in%20Kenya.jpg",
+          "label": "Home battery installation",
+          "credit": "Real illustrative photograph; attribution and reuse terms on source page",
+          "licenseUrl": "https://commons.wikimedia.org"
         }
       ]
     },
@@ -6796,33 +6796,33 @@ window.TESLA_DATA = {
       "tagline": "Independent home-energy planning service",
       "detail": "Indicative catalogue entry only. This is not confirmation of Tesla-manufactured stock, seller ownership, compatibility, installation, or availability. Request a written quote and verify all specifications before purchase.",
       "image": "https://images.unsplash.com/photo-1600585154340-be6161a56a0c?auto=format&fit=crop&w=1200&q=85",
-      "imageAlt": "Hot-climate home energy plan — illustrative category photo",
+      "imageAlt": "Hot-climate home energy plan — illustrative category photograph",
       "priceLabel": "Request quote",
       "supplierType": "Independent enquiry / service listing",
       "gallery": [
         {
           "src": "https://images.unsplash.com/photo-1600585154340-be6161a56a0c?auto=format&fit=crop&w=1200&q=85",
           "label": "Modern home exterior",
-          "credit": "Illustrative category photograph; see source page for reuse terms",
+          "credit": "Real illustrative photograph; attribution and reuse terms on source page",
           "licenseUrl": "https://unsplash.com/license"
         },
         {
           "src": "https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?auto=format&fit=crop&w=1200&q=85",
           "label": "Home interior",
-          "credit": "Illustrative category photograph; see source page for reuse terms",
+          "credit": "Real illustrative photograph; attribution and reuse terms on source page",
           "licenseUrl": "https://unsplash.com/license"
         },
         {
           "src": "https://images.unsplash.com/photo-1509391366360-2e959784a276?auto=format&fit=crop&w=1200&q=85",
           "label": "Solar home energy",
-          "credit": "Illustrative category photograph; see source page for reuse terms",
+          "credit": "Real illustrative photograph; attribution and reuse terms on source page",
           "licenseUrl": "https://unsplash.com/license"
         },
         {
-          "src": "https://images.unsplash.com/photo-1497440001374-f26997328c1b?auto=format&fit=crop&w=1200&q=85",
-          "label": "Roof energy system",
-          "credit": "Illustrative category photograph; see source page for reuse terms",
-          "licenseUrl": "https://unsplash.com/license"
+          "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Tesla%20Powerwall%20in%20Kenya.jpg",
+          "label": "Home battery installation",
+          "credit": "Real illustrative photograph; attribution and reuse terms on source page",
+          "licenseUrl": "https://commons.wikimedia.org"
         }
       ]
     },
@@ -6833,33 +6833,33 @@ window.TESLA_DATA = {
       "tagline": "Independent home-energy planning service",
       "detail": "Indicative catalogue entry only. This is not confirmation of Tesla-manufactured stock, seller ownership, compatibility, installation, or availability. Request a written quote and verify all specifications before purchase.",
       "image": "https://images.unsplash.com/photo-1600585154340-be6161a56a0c?auto=format&fit=crop&w=1200&q=85",
-      "imageAlt": "Multi-bedroom home energy plan — illustrative category photo",
+      "imageAlt": "Multi-bedroom home energy plan — illustrative category photograph",
       "priceLabel": "Request quote",
       "supplierType": "Independent enquiry / service listing",
       "gallery": [
         {
           "src": "https://images.unsplash.com/photo-1600585154340-be6161a56a0c?auto=format&fit=crop&w=1200&q=85",
           "label": "Modern home exterior",
-          "credit": "Illustrative category photograph; see source page for reuse terms",
+          "credit": "Real illustrative photograph; attribution and reuse terms on source page",
           "licenseUrl": "https://unsplash.com/license"
         },
         {
           "src": "https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?auto=format&fit=crop&w=1200&q=85",
           "label": "Home interior",
-          "credit": "Illustrative category photograph; see source page for reuse terms",
+          "credit": "Real illustrative photograph; attribution and reuse terms on source page",
           "licenseUrl": "https://unsplash.com/license"
         },
         {
           "src": "https://images.unsplash.com/photo-1509391366360-2e959784a276?auto=format&fit=crop&w=1200&q=85",
           "label": "Solar home energy",
-          "credit": "Illustrative category photograph; see source page for reuse terms",
+          "credit": "Real illustrative photograph; attribution and reuse terms on source page",
           "licenseUrl": "https://unsplash.com/license"
         },
         {
-          "src": "https://images.unsplash.com/photo-1497440001374-f26997328c1b?auto=format&fit=crop&w=1200&q=85",
-          "label": "Roof energy system",
-          "credit": "Illustrative category photograph; see source page for reuse terms",
-          "licenseUrl": "https://unsplash.com/license"
+          "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Tesla%20Powerwall%20in%20Kenya.jpg",
+          "label": "Home battery installation",
+          "credit": "Real illustrative photograph; attribution and reuse terms on source page",
+          "licenseUrl": "https://commons.wikimedia.org"
         }
       ]
     },
@@ -6870,33 +6870,33 @@ window.TESLA_DATA = {
       "tagline": "Independent home-energy planning service",
       "detail": "Indicative catalogue entry only. This is not confirmation of Tesla-manufactured stock, seller ownership, compatibility, installation, or availability. Request a written quote and verify all specifications before purchase.",
       "image": "https://images.unsplash.com/photo-1600585154340-be6161a56a0c?auto=format&fit=crop&w=1200&q=85",
-      "imageAlt": "Compact home energy plan — illustrative category photo",
+      "imageAlt": "Compact home energy plan — illustrative category photograph",
       "priceLabel": "Request quote",
       "supplierType": "Independent enquiry / service listing",
       "gallery": [
         {
           "src": "https://images.unsplash.com/photo-1600585154340-be6161a56a0c?auto=format&fit=crop&w=1200&q=85",
           "label": "Modern home exterior",
-          "credit": "Illustrative category photograph; see source page for reuse terms",
+          "credit": "Real illustrative photograph; attribution and reuse terms on source page",
           "licenseUrl": "https://unsplash.com/license"
         },
         {
           "src": "https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?auto=format&fit=crop&w=1200&q=85",
           "label": "Home interior",
-          "credit": "Illustrative category photograph; see source page for reuse terms",
+          "credit": "Real illustrative photograph; attribution and reuse terms on source page",
           "licenseUrl": "https://unsplash.com/license"
         },
         {
           "src": "https://images.unsplash.com/photo-1509391366360-2e959784a276?auto=format&fit=crop&w=1200&q=85",
           "label": "Solar home energy",
-          "credit": "Illustrative category photograph; see source page for reuse terms",
+          "credit": "Real illustrative photograph; attribution and reuse terms on source page",
           "licenseUrl": "https://unsplash.com/license"
         },
         {
-          "src": "https://images.unsplash.com/photo-1497440001374-f26997328c1b?auto=format&fit=crop&w=1200&q=85",
-          "label": "Roof energy system",
-          "credit": "Illustrative category photograph; see source page for reuse terms",
-          "licenseUrl": "https://unsplash.com/license"
+          "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Tesla%20Powerwall%20in%20Kenya.jpg",
+          "label": "Home battery installation",
+          "credit": "Real illustrative photograph; attribution and reuse terms on source page",
+          "licenseUrl": "https://commons.wikimedia.org"
         }
       ]
     },
@@ -6907,33 +6907,33 @@ window.TESLA_DATA = {
       "tagline": "Independent home-energy planning service",
       "detail": "Indicative catalogue entry only. This is not confirmation of Tesla-manufactured stock, seller ownership, compatibility, installation, or availability. Request a written quote and verify all specifications before purchase.",
       "image": "https://images.unsplash.com/photo-1600585154340-be6161a56a0c?auto=format&fit=crop&w=1200&q=85",
-      "imageAlt": "Two-storey home energy plan — illustrative category photo",
+      "imageAlt": "Two-storey home energy plan — illustrative category photograph",
       "priceLabel": "Request quote",
       "supplierType": "Independent enquiry / service listing",
       "gallery": [
         {
           "src": "https://images.unsplash.com/photo-1600585154340-be6161a56a0c?auto=format&fit=crop&w=1200&q=85",
           "label": "Modern home exterior",
-          "credit": "Illustrative category photograph; see source page for reuse terms",
+          "credit": "Real illustrative photograph; attribution and reuse terms on source page",
           "licenseUrl": "https://unsplash.com/license"
         },
         {
           "src": "https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?auto=format&fit=crop&w=1200&q=85",
           "label": "Home interior",
-          "credit": "Illustrative category photograph; see source page for reuse terms",
+          "credit": "Real illustrative photograph; attribution and reuse terms on source page",
           "licenseUrl": "https://unsplash.com/license"
         },
         {
           "src": "https://images.unsplash.com/photo-1509391366360-2e959784a276?auto=format&fit=crop&w=1200&q=85",
           "label": "Solar home energy",
-          "credit": "Illustrative category photograph; see source page for reuse terms",
+          "credit": "Real illustrative photograph; attribution and reuse terms on source page",
           "licenseUrl": "https://unsplash.com/license"
         },
         {
-          "src": "https://images.unsplash.com/photo-1497440001374-f26997328c1b?auto=format&fit=crop&w=1200&q=85",
-          "label": "Roof energy system",
-          "credit": "Illustrative category photograph; see source page for reuse terms",
-          "licenseUrl": "https://unsplash.com/license"
+          "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Tesla%20Powerwall%20in%20Kenya.jpg",
+          "label": "Home battery installation",
+          "credit": "Real illustrative photograph; attribution and reuse terms on source page",
+          "licenseUrl": "https://commons.wikimedia.org"
         }
       ]
     },
@@ -6944,33 +6944,33 @@ window.TESLA_DATA = {
       "tagline": "Independent home-energy planning service",
       "detail": "Indicative catalogue entry only. This is not confirmation of Tesla-manufactured stock, seller ownership, compatibility, installation, or availability. Request a written quote and verify all specifications before purchase.",
       "image": "https://images.unsplash.com/photo-1600585154340-be6161a56a0c?auto=format&fit=crop&w=1200&q=85",
-      "imageAlt": "Home extension energy review — illustrative category photo",
+      "imageAlt": "Home extension energy review — illustrative category photograph",
       "priceLabel": "Request quote",
       "supplierType": "Independent enquiry / service listing",
       "gallery": [
         {
           "src": "https://images.unsplash.com/photo-1600585154340-be6161a56a0c?auto=format&fit=crop&w=1200&q=85",
           "label": "Modern home exterior",
-          "credit": "Illustrative category photograph; see source page for reuse terms",
+          "credit": "Real illustrative photograph; attribution and reuse terms on source page",
           "licenseUrl": "https://unsplash.com/license"
         },
         {
           "src": "https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?auto=format&fit=crop&w=1200&q=85",
           "label": "Home interior",
-          "credit": "Illustrative category photograph; see source page for reuse terms",
+          "credit": "Real illustrative photograph; attribution and reuse terms on source page",
           "licenseUrl": "https://unsplash.com/license"
         },
         {
           "src": "https://images.unsplash.com/photo-1509391366360-2e959784a276?auto=format&fit=crop&w=1200&q=85",
           "label": "Solar home energy",
-          "credit": "Illustrative category photograph; see source page for reuse terms",
+          "credit": "Real illustrative photograph; attribution and reuse terms on source page",
           "licenseUrl": "https://unsplash.com/license"
         },
         {
-          "src": "https://images.unsplash.com/photo-1497440001374-f26997328c1b?auto=format&fit=crop&w=1200&q=85",
-          "label": "Roof energy system",
-          "credit": "Illustrative category photograph; see source page for reuse terms",
-          "licenseUrl": "https://unsplash.com/license"
+          "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Tesla%20Powerwall%20in%20Kenya.jpg",
+          "label": "Home battery installation",
+          "credit": "Real illustrative photograph; attribution and reuse terms on source page",
+          "licenseUrl": "https://commons.wikimedia.org"
         }
       ]
     },
@@ -6981,33 +6981,33 @@ window.TESLA_DATA = {
       "tagline": "Independent home-energy planning service",
       "detail": "Indicative catalogue entry only. This is not confirmation of Tesla-manufactured stock, seller ownership, compatibility, installation, or availability. Request a written quote and verify all specifications before purchase.",
       "image": "https://images.unsplash.com/photo-1600585154340-be6161a56a0c?auto=format&fit=crop&w=1200&q=85",
-      "imageAlt": "Home renovation electrical review — illustrative category photo",
+      "imageAlt": "Home renovation electrical review — illustrative category photograph",
       "priceLabel": "Request quote",
       "supplierType": "Independent enquiry / service listing",
       "gallery": [
         {
           "src": "https://images.unsplash.com/photo-1600585154340-be6161a56a0c?auto=format&fit=crop&w=1200&q=85",
           "label": "Modern home exterior",
-          "credit": "Illustrative category photograph; see source page for reuse terms",
+          "credit": "Real illustrative photograph; attribution and reuse terms on source page",
           "licenseUrl": "https://unsplash.com/license"
         },
         {
           "src": "https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?auto=format&fit=crop&w=1200&q=85",
           "label": "Home interior",
-          "credit": "Illustrative category photograph; see source page for reuse terms",
+          "credit": "Real illustrative photograph; attribution and reuse terms on source page",
           "licenseUrl": "https://unsplash.com/license"
         },
         {
           "src": "https://images.unsplash.com/photo-1509391366360-2e959784a276?auto=format&fit=crop&w=1200&q=85",
           "label": "Solar home energy",
-          "credit": "Illustrative category photograph; see source page for reuse terms",
+          "credit": "Real illustrative photograph; attribution and reuse terms on source page",
           "licenseUrl": "https://unsplash.com/license"
         },
         {
-          "src": "https://images.unsplash.com/photo-1497440001374-f26997328c1b?auto=format&fit=crop&w=1200&q=85",
-          "label": "Roof energy system",
-          "credit": "Illustrative category photograph; see source page for reuse terms",
-          "licenseUrl": "https://unsplash.com/license"
+          "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Tesla%20Powerwall%20in%20Kenya.jpg",
+          "label": "Home battery installation",
+          "credit": "Real illustrative photograph; attribution and reuse terms on source page",
+          "licenseUrl": "https://commons.wikimedia.org"
         }
       ]
     },
@@ -7018,33 +7018,33 @@ window.TESLA_DATA = {
       "tagline": "Independent home-energy planning service",
       "detail": "Indicative catalogue entry only. This is not confirmation of Tesla-manufactured stock, seller ownership, compatibility, installation, or availability. Request a written quote and verify all specifications before purchase.",
       "image": "https://images.unsplash.com/photo-1600585154340-be6161a56a0c?auto=format&fit=crop&w=1200&q=85",
-      "imageAlt": "Home office energy upgrade — illustrative category photo",
+      "imageAlt": "Home office energy upgrade — illustrative category photograph",
       "priceLabel": "Request quote",
       "supplierType": "Independent enquiry / service listing",
       "gallery": [
         {
           "src": "https://images.unsplash.com/photo-1600585154340-be6161a56a0c?auto=format&fit=crop&w=1200&q=85",
           "label": "Modern home exterior",
-          "credit": "Illustrative category photograph; see source page for reuse terms",
+          "credit": "Real illustrative photograph; attribution and reuse terms on source page",
           "licenseUrl": "https://unsplash.com/license"
         },
         {
           "src": "https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?auto=format&fit=crop&w=1200&q=85",
           "label": "Home interior",
-          "credit": "Illustrative category photograph; see source page for reuse terms",
+          "credit": "Real illustrative photograph; attribution and reuse terms on source page",
           "licenseUrl": "https://unsplash.com/license"
         },
         {
           "src": "https://images.unsplash.com/photo-1509391366360-2e959784a276?auto=format&fit=crop&w=1200&q=85",
           "label": "Solar home energy",
-          "credit": "Illustrative category photograph; see source page for reuse terms",
+          "credit": "Real illustrative photograph; attribution and reuse terms on source page",
           "licenseUrl": "https://unsplash.com/license"
         },
         {
-          "src": "https://images.unsplash.com/photo-1497440001374-f26997328c1b?auto=format&fit=crop&w=1200&q=85",
-          "label": "Roof energy system",
-          "credit": "Illustrative category photograph; see source page for reuse terms",
-          "licenseUrl": "https://unsplash.com/license"
+          "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Tesla%20Powerwall%20in%20Kenya.jpg",
+          "label": "Home battery installation",
+          "credit": "Real illustrative photograph; attribution and reuse terms on source page",
+          "licenseUrl": "https://commons.wikimedia.org"
         }
       ]
     },
@@ -7055,33 +7055,33 @@ window.TESLA_DATA = {
       "tagline": "Independent home-energy planning service",
       "detail": "Indicative catalogue entry only. This is not confirmation of Tesla-manufactured stock, seller ownership, compatibility, installation, or availability. Request a written quote and verify all specifications before purchase.",
       "image": "https://images.unsplash.com/photo-1600585154340-be6161a56a0c?auto=format&fit=crop&w=1200&q=85",
-      "imageAlt": "Home workshop energy upgrade — illustrative category photo",
+      "imageAlt": "Home workshop energy upgrade — illustrative category photograph",
       "priceLabel": "Request quote",
       "supplierType": "Independent enquiry / service listing",
       "gallery": [
         {
           "src": "https://images.unsplash.com/photo-1600585154340-be6161a56a0c?auto=format&fit=crop&w=1200&q=85",
           "label": "Modern home exterior",
-          "credit": "Illustrative category photograph; see source page for reuse terms",
+          "credit": "Real illustrative photograph; attribution and reuse terms on source page",
           "licenseUrl": "https://unsplash.com/license"
         },
         {
           "src": "https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?auto=format&fit=crop&w=1200&q=85",
           "label": "Home interior",
-          "credit": "Illustrative category photograph; see source page for reuse terms",
+          "credit": "Real illustrative photograph; attribution and reuse terms on source page",
           "licenseUrl": "https://unsplash.com/license"
         },
         {
           "src": "https://images.unsplash.com/photo-1509391366360-2e959784a276?auto=format&fit=crop&w=1200&q=85",
           "label": "Solar home energy",
-          "credit": "Illustrative category photograph; see source page for reuse terms",
+          "credit": "Real illustrative photograph; attribution and reuse terms on source page",
           "licenseUrl": "https://unsplash.com/license"
         },
         {
-          "src": "https://images.unsplash.com/photo-1497440001374-f26997328c1b?auto=format&fit=crop&w=1200&q=85",
-          "label": "Roof energy system",
-          "credit": "Illustrative category photograph; see source page for reuse terms",
-          "licenseUrl": "https://unsplash.com/license"
+          "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Tesla%20Powerwall%20in%20Kenya.jpg",
+          "label": "Home battery installation",
+          "credit": "Real illustrative photograph; attribution and reuse terms on source page",
+          "licenseUrl": "https://commons.wikimedia.org"
         }
       ]
     },
@@ -7092,33 +7092,33 @@ window.TESLA_DATA = {
       "tagline": "Independent home-energy planning service",
       "detail": "Indicative catalogue entry only. This is not confirmation of Tesla-manufactured stock, seller ownership, compatibility, installation, or availability. Request a written quote and verify all specifications before purchase.",
       "image": "https://images.unsplash.com/photo-1600585154340-be6161a56a0c?auto=format&fit=crop&w=1200&q=85",
-      "imageAlt": "Small business solar consultation — illustrative category photo",
+      "imageAlt": "Small business solar consultation — illustrative category photograph",
       "priceLabel": "Request quote",
       "supplierType": "Independent enquiry / service listing",
       "gallery": [
         {
           "src": "https://images.unsplash.com/photo-1600585154340-be6161a56a0c?auto=format&fit=crop&w=1200&q=85",
           "label": "Modern home exterior",
-          "credit": "Illustrative category photograph; see source page for reuse terms",
+          "credit": "Real illustrative photograph; attribution and reuse terms on source page",
           "licenseUrl": "https://unsplash.com/license"
         },
         {
           "src": "https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?auto=format&fit=crop&w=1200&q=85",
           "label": "Home interior",
-          "credit": "Illustrative category photograph; see source page for reuse terms",
+          "credit": "Real illustrative photograph; attribution and reuse terms on source page",
           "licenseUrl": "https://unsplash.com/license"
         },
         {
           "src": "https://images.unsplash.com/photo-1509391366360-2e959784a276?auto=format&fit=crop&w=1200&q=85",
           "label": "Solar home energy",
-          "credit": "Illustrative category photograph; see source page for reuse terms",
+          "credit": "Real illustrative photograph; attribution and reuse terms on source page",
           "licenseUrl": "https://unsplash.com/license"
         },
         {
-          "src": "https://images.unsplash.com/photo-1497440001374-f26997328c1b?auto=format&fit=crop&w=1200&q=85",
-          "label": "Roof energy system",
-          "credit": "Illustrative category photograph; see source page for reuse terms",
-          "licenseUrl": "https://unsplash.com/license"
+          "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Tesla%20Powerwall%20in%20Kenya.jpg",
+          "label": "Home battery installation",
+          "credit": "Real illustrative photograph; attribution and reuse terms on source page",
+          "licenseUrl": "https://commons.wikimedia.org"
         }
       ]
     },
@@ -7129,33 +7129,33 @@ window.TESLA_DATA = {
       "tagline": "Independent home-energy planning service",
       "detail": "Indicative catalogue entry only. This is not confirmation of Tesla-manufactured stock, seller ownership, compatibility, installation, or availability. Request a written quote and verify all specifications before purchase.",
       "image": "https://images.unsplash.com/photo-1600585154340-be6161a56a0c?auto=format&fit=crop&w=1200&q=85",
-      "imageAlt": "Retail premises energy assessment — illustrative category photo",
+      "imageAlt": "Retail premises energy assessment — illustrative category photograph",
       "priceLabel": "Request quote",
       "supplierType": "Independent enquiry / service listing",
       "gallery": [
         {
           "src": "https://images.unsplash.com/photo-1600585154340-be6161a56a0c?auto=format&fit=crop&w=1200&q=85",
           "label": "Modern home exterior",
-          "credit": "Illustrative category photograph; see source page for reuse terms",
+          "credit": "Real illustrative photograph; attribution and reuse terms on source page",
           "licenseUrl": "https://unsplash.com/license"
         },
         {
           "src": "https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?auto=format&fit=crop&w=1200&q=85",
           "label": "Home interior",
-          "credit": "Illustrative category photograph; see source page for reuse terms",
+          "credit": "Real illustrative photograph; attribution and reuse terms on source page",
           "licenseUrl": "https://unsplash.com/license"
         },
         {
           "src": "https://images.unsplash.com/photo-1509391366360-2e959784a276?auto=format&fit=crop&w=1200&q=85",
           "label": "Solar home energy",
-          "credit": "Illustrative category photograph; see source page for reuse terms",
+          "credit": "Real illustrative photograph; attribution and reuse terms on source page",
           "licenseUrl": "https://unsplash.com/license"
         },
         {
-          "src": "https://images.unsplash.com/photo-1497440001374-f26997328c1b?auto=format&fit=crop&w=1200&q=85",
-          "label": "Roof energy system",
-          "credit": "Illustrative category photograph; see source page for reuse terms",
-          "licenseUrl": "https://unsplash.com/license"
+          "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Tesla%20Powerwall%20in%20Kenya.jpg",
+          "label": "Home battery installation",
+          "credit": "Real illustrative photograph; attribution and reuse terms on source page",
+          "licenseUrl": "https://commons.wikimedia.org"
         }
       ]
     },
@@ -7166,33 +7166,33 @@ window.TESLA_DATA = {
       "tagline": "Independent home-energy planning service",
       "detail": "Indicative catalogue entry only. This is not confirmation of Tesla-manufactured stock, seller ownership, compatibility, installation, or availability. Request a written quote and verify all specifications before purchase.",
       "image": "https://images.unsplash.com/photo-1600585154340-be6161a56a0c?auto=format&fit=crop&w=1200&q=85",
-      "imageAlt": "Office battery backup assessment — illustrative category photo",
+      "imageAlt": "Office battery backup assessment — illustrative category photograph",
       "priceLabel": "Request quote",
       "supplierType": "Independent enquiry / service listing",
       "gallery": [
         {
           "src": "https://images.unsplash.com/photo-1600585154340-be6161a56a0c?auto=format&fit=crop&w=1200&q=85",
           "label": "Modern home exterior",
-          "credit": "Illustrative category photograph; see source page for reuse terms",
+          "credit": "Real illustrative photograph; attribution and reuse terms on source page",
           "licenseUrl": "https://unsplash.com/license"
         },
         {
           "src": "https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?auto=format&fit=crop&w=1200&q=85",
           "label": "Home interior",
-          "credit": "Illustrative category photograph; see source page for reuse terms",
+          "credit": "Real illustrative photograph; attribution and reuse terms on source page",
           "licenseUrl": "https://unsplash.com/license"
         },
         {
           "src": "https://images.unsplash.com/photo-1509391366360-2e959784a276?auto=format&fit=crop&w=1200&q=85",
           "label": "Solar home energy",
-          "credit": "Illustrative category photograph; see source page for reuse terms",
+          "credit": "Real illustrative photograph; attribution and reuse terms on source page",
           "licenseUrl": "https://unsplash.com/license"
         },
         {
-          "src": "https://images.unsplash.com/photo-1497440001374-f26997328c1b?auto=format&fit=crop&w=1200&q=85",
-          "label": "Roof energy system",
-          "credit": "Illustrative category photograph; see source page for reuse terms",
-          "licenseUrl": "https://unsplash.com/license"
+          "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Tesla%20Powerwall%20in%20Kenya.jpg",
+          "label": "Home battery installation",
+          "credit": "Real illustrative photograph; attribution and reuse terms on source page",
+          "licenseUrl": "https://commons.wikimedia.org"
         }
       ]
     },
@@ -7203,33 +7203,33 @@ window.TESLA_DATA = {
       "tagline": "Independent home-energy planning service",
       "detail": "Indicative catalogue entry only. This is not confirmation of Tesla-manufactured stock, seller ownership, compatibility, installation, or availability. Request a written quote and verify all specifications before purchase.",
       "image": "https://images.unsplash.com/photo-1600585154340-be6161a56a0c?auto=format&fit=crop&w=1200&q=85",
-      "imageAlt": "Warehouse solar feasibility study — illustrative category photo",
+      "imageAlt": "Warehouse solar feasibility study — illustrative category photograph",
       "priceLabel": "Request quote",
       "supplierType": "Independent enquiry / service listing",
       "gallery": [
         {
           "src": "https://images.unsplash.com/photo-1600585154340-be6161a56a0c?auto=format&fit=crop&w=1200&q=85",
           "label": "Modern home exterior",
-          "credit": "Illustrative category photograph; see source page for reuse terms",
+          "credit": "Real illustrative photograph; attribution and reuse terms on source page",
           "licenseUrl": "https://unsplash.com/license"
         },
         {
           "src": "https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?auto=format&fit=crop&w=1200&q=85",
           "label": "Home interior",
-          "credit": "Illustrative category photograph; see source page for reuse terms",
+          "credit": "Real illustrative photograph; attribution and reuse terms on source page",
           "licenseUrl": "https://unsplash.com/license"
         },
         {
           "src": "https://images.unsplash.com/photo-1509391366360-2e959784a276?auto=format&fit=crop&w=1200&q=85",
           "label": "Solar home energy",
-          "credit": "Illustrative category photograph; see source page for reuse terms",
+          "credit": "Real illustrative photograph; attribution and reuse terms on source page",
           "licenseUrl": "https://unsplash.com/license"
         },
         {
-          "src": "https://images.unsplash.com/photo-1497440001374-f26997328c1b?auto=format&fit=crop&w=1200&q=85",
-          "label": "Roof energy system",
-          "credit": "Illustrative category photograph; see source page for reuse terms",
-          "licenseUrl": "https://unsplash.com/license"
+          "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Tesla%20Powerwall%20in%20Kenya.jpg",
+          "label": "Home battery installation",
+          "credit": "Real illustrative photograph; attribution and reuse terms on source page",
+          "licenseUrl": "https://commons.wikimedia.org"
         }
       ]
     },
@@ -7240,33 +7240,33 @@ window.TESLA_DATA = {
       "tagline": "Independent home-energy planning service",
       "detail": "Indicative catalogue entry only. This is not confirmation of Tesla-manufactured stock, seller ownership, compatibility, installation, or availability. Request a written quote and verify all specifications before purchase.",
       "image": "https://images.unsplash.com/photo-1600585154340-be6161a56a0c?auto=format&fit=crop&w=1200&q=85",
-      "imageAlt": "Farm energy resilience consultation — illustrative category photo",
+      "imageAlt": "Farm energy resilience consultation — illustrative category photograph",
       "priceLabel": "Request quote",
       "supplierType": "Independent enquiry / service listing",
       "gallery": [
         {
           "src": "https://images.unsplash.com/photo-1600585154340-be6161a56a0c?auto=format&fit=crop&w=1200&q=85",
           "label": "Modern home exterior",
-          "credit": "Illustrative category photograph; see source page for reuse terms",
+          "credit": "Real illustrative photograph; attribution and reuse terms on source page",
           "licenseUrl": "https://unsplash.com/license"
         },
         {
           "src": "https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?auto=format&fit=crop&w=1200&q=85",
           "label": "Home interior",
-          "credit": "Illustrative category photograph; see source page for reuse terms",
+          "credit": "Real illustrative photograph; attribution and reuse terms on source page",
           "licenseUrl": "https://unsplash.com/license"
         },
         {
           "src": "https://images.unsplash.com/photo-1509391366360-2e959784a276?auto=format&fit=crop&w=1200&q=85",
           "label": "Solar home energy",
-          "credit": "Illustrative category photograph; see source page for reuse terms",
+          "credit": "Real illustrative photograph; attribution and reuse terms on source page",
           "licenseUrl": "https://unsplash.com/license"
         },
         {
-          "src": "https://images.unsplash.com/photo-1497440001374-f26997328c1b?auto=format&fit=crop&w=1200&q=85",
-          "label": "Roof energy system",
-          "credit": "Illustrative category photograph; see source page for reuse terms",
-          "licenseUrl": "https://unsplash.com/license"
+          "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Tesla%20Powerwall%20in%20Kenya.jpg",
+          "label": "Home battery installation",
+          "credit": "Real illustrative photograph; attribution and reuse terms on source page",
+          "licenseUrl": "https://commons.wikimedia.org"
         }
       ]
     },
@@ -7277,33 +7277,33 @@ window.TESLA_DATA = {
       "tagline": "Independent home-energy planning service",
       "detail": "Indicative catalogue entry only. This is not confirmation of Tesla-manufactured stock, seller ownership, compatibility, installation, or availability. Request a written quote and verify all specifications before purchase.",
       "image": "https://images.unsplash.com/photo-1600585154340-be6161a56a0c?auto=format&fit=crop&w=1200&q=85",
-      "imageAlt": "Guest house energy assessment — illustrative category photo",
+      "imageAlt": "Guest house energy assessment — illustrative category photograph",
       "priceLabel": "Request quote",
       "supplierType": "Independent enquiry / service listing",
       "gallery": [
         {
           "src": "https://images.unsplash.com/photo-1600585154340-be6161a56a0c?auto=format&fit=crop&w=1200&q=85",
           "label": "Modern home exterior",
-          "credit": "Illustrative category photograph; see source page for reuse terms",
+          "credit": "Real illustrative photograph; attribution and reuse terms on source page",
           "licenseUrl": "https://unsplash.com/license"
         },
         {
           "src": "https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?auto=format&fit=crop&w=1200&q=85",
           "label": "Home interior",
-          "credit": "Illustrative category photograph; see source page for reuse terms",
+          "credit": "Real illustrative photograph; attribution and reuse terms on source page",
           "licenseUrl": "https://unsplash.com/license"
         },
         {
           "src": "https://images.unsplash.com/photo-1509391366360-2e959784a276?auto=format&fit=crop&w=1200&q=85",
           "label": "Solar home energy",
-          "credit": "Illustrative category photograph; see source page for reuse terms",
+          "credit": "Real illustrative photograph; attribution and reuse terms on source page",
           "licenseUrl": "https://unsplash.com/license"
         },
         {
-          "src": "https://images.unsplash.com/photo-1497440001374-f26997328c1b?auto=format&fit=crop&w=1200&q=85",
-          "label": "Roof energy system",
-          "credit": "Illustrative category photograph; see source page for reuse terms",
-          "licenseUrl": "https://unsplash.com/license"
+          "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Tesla%20Powerwall%20in%20Kenya.jpg",
+          "label": "Home battery installation",
+          "credit": "Real illustrative photograph; attribution and reuse terms on source page",
+          "licenseUrl": "https://commons.wikimedia.org"
         }
       ]
     },
@@ -7314,33 +7314,33 @@ window.TESLA_DATA = {
       "tagline": "Independent home-energy planning service",
       "detail": "Indicative catalogue entry only. This is not confirmation of Tesla-manufactured stock, seller ownership, compatibility, installation, or availability. Request a written quote and verify all specifications before purchase.",
       "image": "https://images.unsplash.com/photo-1600585154340-be6161a56a0c?auto=format&fit=crop&w=1200&q=85",
-      "imageAlt": "Apartment block solar feasibility study — illustrative category photo",
+      "imageAlt": "Apartment block solar feasibility study — illustrative category photograph",
       "priceLabel": "Request quote",
       "supplierType": "Independent enquiry / service listing",
       "gallery": [
         {
           "src": "https://images.unsplash.com/photo-1600585154340-be6161a56a0c?auto=format&fit=crop&w=1200&q=85",
           "label": "Modern home exterior",
-          "credit": "Illustrative category photograph; see source page for reuse terms",
+          "credit": "Real illustrative photograph; attribution and reuse terms on source page",
           "licenseUrl": "https://unsplash.com/license"
         },
         {
           "src": "https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?auto=format&fit=crop&w=1200&q=85",
           "label": "Home interior",
-          "credit": "Illustrative category photograph; see source page for reuse terms",
+          "credit": "Real illustrative photograph; attribution and reuse terms on source page",
           "licenseUrl": "https://unsplash.com/license"
         },
         {
           "src": "https://images.unsplash.com/photo-1509391366360-2e959784a276?auto=format&fit=crop&w=1200&q=85",
           "label": "Solar home energy",
-          "credit": "Illustrative category photograph; see source page for reuse terms",
+          "credit": "Real illustrative photograph; attribution and reuse terms on source page",
           "licenseUrl": "https://unsplash.com/license"
         },
         {
-          "src": "https://images.unsplash.com/photo-1497440001374-f26997328c1b?auto=format&fit=crop&w=1200&q=85",
-          "label": "Roof energy system",
-          "credit": "Illustrative category photograph; see source page for reuse terms",
-          "licenseUrl": "https://unsplash.com/license"
+          "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Tesla%20Powerwall%20in%20Kenya.jpg",
+          "label": "Home battery installation",
+          "credit": "Real illustrative photograph; attribution and reuse terms on source page",
+          "licenseUrl": "https://commons.wikimedia.org"
         }
       ]
     },
@@ -7351,33 +7351,33 @@ window.TESLA_DATA = {
       "tagline": "Independent home-energy planning service",
       "detail": "Indicative catalogue entry only. This is not confirmation of Tesla-manufactured stock, seller ownership, compatibility, installation, or availability. Request a written quote and verify all specifications before purchase.",
       "image": "https://images.unsplash.com/photo-1600585154340-be6161a56a0c?auto=format&fit=crop&w=1200&q=85",
-      "imageAlt": "Estate common-area energy plan — illustrative category photo",
+      "imageAlt": "Estate common-area energy plan — illustrative category photograph",
       "priceLabel": "Request quote",
       "supplierType": "Independent enquiry / service listing",
       "gallery": [
         {
           "src": "https://images.unsplash.com/photo-1600585154340-be6161a56a0c?auto=format&fit=crop&w=1200&q=85",
           "label": "Modern home exterior",
-          "credit": "Illustrative category photograph; see source page for reuse terms",
+          "credit": "Real illustrative photograph; attribution and reuse terms on source page",
           "licenseUrl": "https://unsplash.com/license"
         },
         {
           "src": "https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?auto=format&fit=crop&w=1200&q=85",
           "label": "Home interior",
-          "credit": "Illustrative category photograph; see source page for reuse terms",
+          "credit": "Real illustrative photograph; attribution and reuse terms on source page",
           "licenseUrl": "https://unsplash.com/license"
         },
         {
           "src": "https://images.unsplash.com/photo-1509391366360-2e959784a276?auto=format&fit=crop&w=1200&q=85",
           "label": "Solar home energy",
-          "credit": "Illustrative category photograph; see source page for reuse terms",
+          "credit": "Real illustrative photograph; attribution and reuse terms on source page",
           "licenseUrl": "https://unsplash.com/license"
         },
         {
-          "src": "https://images.unsplash.com/photo-1497440001374-f26997328c1b?auto=format&fit=crop&w=1200&q=85",
-          "label": "Roof energy system",
-          "credit": "Illustrative category photograph; see source page for reuse terms",
-          "licenseUrl": "https://unsplash.com/license"
+          "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Tesla%20Powerwall%20in%20Kenya.jpg",
+          "label": "Home battery installation",
+          "credit": "Real illustrative photograph; attribution and reuse terms on source page",
+          "licenseUrl": "https://commons.wikimedia.org"
         }
       ]
     },
@@ -7388,33 +7388,33 @@ window.TESLA_DATA = {
       "tagline": "Independent home-energy planning service",
       "detail": "Indicative catalogue entry only. This is not confirmation of Tesla-manufactured stock, seller ownership, compatibility, installation, or availability. Request a written quote and verify all specifications before purchase.",
       "image": "https://images.unsplash.com/photo-1600585154340-be6161a56a0c?auto=format&fit=crop&w=1200&q=85",
-      "imageAlt": "Residential EV charging design — illustrative category photo",
+      "imageAlt": "Residential EV charging design — illustrative category photograph",
       "priceLabel": "Request quote",
       "supplierType": "Independent enquiry / service listing",
       "gallery": [
         {
           "src": "https://images.unsplash.com/photo-1600585154340-be6161a56a0c?auto=format&fit=crop&w=1200&q=85",
           "label": "Modern home exterior",
-          "credit": "Illustrative category photograph; see source page for reuse terms",
+          "credit": "Real illustrative photograph; attribution and reuse terms on source page",
           "licenseUrl": "https://unsplash.com/license"
         },
         {
           "src": "https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?auto=format&fit=crop&w=1200&q=85",
           "label": "Home interior",
-          "credit": "Illustrative category photograph; see source page for reuse terms",
+          "credit": "Real illustrative photograph; attribution and reuse terms on source page",
           "licenseUrl": "https://unsplash.com/license"
         },
         {
           "src": "https://images.unsplash.com/photo-1509391366360-2e959784a276?auto=format&fit=crop&w=1200&q=85",
           "label": "Solar home energy",
-          "credit": "Illustrative category photograph; see source page for reuse terms",
+          "credit": "Real illustrative photograph; attribution and reuse terms on source page",
           "licenseUrl": "https://unsplash.com/license"
         },
         {
-          "src": "https://images.unsplash.com/photo-1497440001374-f26997328c1b?auto=format&fit=crop&w=1200&q=85",
-          "label": "Roof energy system",
-          "credit": "Illustrative category photograph; see source page for reuse terms",
-          "licenseUrl": "https://unsplash.com/license"
+          "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Tesla%20Powerwall%20in%20Kenya.jpg",
+          "label": "Home battery installation",
+          "credit": "Real illustrative photograph; attribution and reuse terms on source page",
+          "licenseUrl": "https://commons.wikimedia.org"
         }
       ]
     },
@@ -7425,33 +7425,33 @@ window.TESLA_DATA = {
       "tagline": "Independent home-energy planning service",
       "detail": "Indicative catalogue entry only. This is not confirmation of Tesla-manufactured stock, seller ownership, compatibility, installation, or availability. Request a written quote and verify all specifications before purchase.",
       "image": "https://images.unsplash.com/photo-1600585154340-be6161a56a0c?auto=format&fit=crop&w=1200&q=85",
-      "imageAlt": "Home solar maintenance agreement — illustrative category photo",
+      "imageAlt": "Home solar maintenance agreement — illustrative category photograph",
       "priceLabel": "Request quote",
       "supplierType": "Independent enquiry / service listing",
       "gallery": [
         {
           "src": "https://images.unsplash.com/photo-1600585154340-be6161a56a0c?auto=format&fit=crop&w=1200&q=85",
           "label": "Modern home exterior",
-          "credit": "Illustrative category photograph; see source page for reuse terms",
+          "credit": "Real illustrative photograph; attribution and reuse terms on source page",
           "licenseUrl": "https://unsplash.com/license"
         },
         {
           "src": "https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?auto=format&fit=crop&w=1200&q=85",
           "label": "Home interior",
-          "credit": "Illustrative category photograph; see source page for reuse terms",
+          "credit": "Real illustrative photograph; attribution and reuse terms on source page",
           "licenseUrl": "https://unsplash.com/license"
         },
         {
           "src": "https://images.unsplash.com/photo-1509391366360-2e959784a276?auto=format&fit=crop&w=1200&q=85",
           "label": "Solar home energy",
-          "credit": "Illustrative category photograph; see source page for reuse terms",
+          "credit": "Real illustrative photograph; attribution and reuse terms on source page",
           "licenseUrl": "https://unsplash.com/license"
         },
         {
-          "src": "https://images.unsplash.com/photo-1497440001374-f26997328c1b?auto=format&fit=crop&w=1200&q=85",
-          "label": "Roof energy system",
-          "credit": "Illustrative category photograph; see source page for reuse terms",
-          "licenseUrl": "https://unsplash.com/license"
+          "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Tesla%20Powerwall%20in%20Kenya.jpg",
+          "label": "Home battery installation",
+          "credit": "Real illustrative photograph; attribution and reuse terms on source page",
+          "licenseUrl": "https://commons.wikimedia.org"
         }
       ]
     },
@@ -7462,33 +7462,33 @@ window.TESLA_DATA = {
       "tagline": "Independent home-energy planning service",
       "detail": "Indicative catalogue entry only. This is not confirmation of Tesla-manufactured stock, seller ownership, compatibility, installation, or availability. Request a written quote and verify all specifications before purchase.",
       "image": "https://images.unsplash.com/photo-1600585154340-be6161a56a0c?auto=format&fit=crop&w=1200&q=85",
-      "imageAlt": "Home energy system design review — illustrative category photo",
+      "imageAlt": "Home energy system design review — illustrative category photograph",
       "priceLabel": "Request quote",
       "supplierType": "Independent enquiry / service listing",
       "gallery": [
         {
           "src": "https://images.unsplash.com/photo-1600585154340-be6161a56a0c?auto=format&fit=crop&w=1200&q=85",
           "label": "Modern home exterior",
-          "credit": "Illustrative category photograph; see source page for reuse terms",
+          "credit": "Real illustrative photograph; attribution and reuse terms on source page",
           "licenseUrl": "https://unsplash.com/license"
         },
         {
           "src": "https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?auto=format&fit=crop&w=1200&q=85",
           "label": "Home interior",
-          "credit": "Illustrative category photograph; see source page for reuse terms",
+          "credit": "Real illustrative photograph; attribution and reuse terms on source page",
           "licenseUrl": "https://unsplash.com/license"
         },
         {
           "src": "https://images.unsplash.com/photo-1509391366360-2e959784a276?auto=format&fit=crop&w=1200&q=85",
           "label": "Solar home energy",
-          "credit": "Illustrative category photograph; see source page for reuse terms",
+          "credit": "Real illustrative photograph; attribution and reuse terms on source page",
           "licenseUrl": "https://unsplash.com/license"
         },
         {
-          "src": "https://images.unsplash.com/photo-1497440001374-f26997328c1b?auto=format&fit=crop&w=1200&q=85",
-          "label": "Roof energy system",
-          "credit": "Illustrative category photograph; see source page for reuse terms",
-          "licenseUrl": "https://unsplash.com/license"
+          "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Tesla%20Powerwall%20in%20Kenya.jpg",
+          "label": "Home battery installation",
+          "credit": "Real illustrative photograph; attribution and reuse terms on source page",
+          "licenseUrl": "https://commons.wikimedia.org"
         }
       ]
     },
@@ -7499,33 +7499,33 @@ window.TESLA_DATA = {
       "tagline": "Independent home-energy planning service",
       "detail": "Indicative catalogue entry only. This is not confirmation of Tesla-manufactured stock, seller ownership, compatibility, installation, or availability. Request a written quote and verify all specifications before purchase.",
       "image": "https://images.unsplash.com/photo-1600585154340-be6161a56a0c?auto=format&fit=crop&w=1200&q=85",
-      "imageAlt": "Solar-powered home charging concept — illustrative category photo",
+      "imageAlt": "Solar-powered home charging concept — illustrative category photograph",
       "priceLabel": "Request quote",
       "supplierType": "Independent enquiry / service listing",
       "gallery": [
         {
           "src": "https://images.unsplash.com/photo-1600585154340-be6161a56a0c?auto=format&fit=crop&w=1200&q=85",
           "label": "Modern home exterior",
-          "credit": "Illustrative category photograph; see source page for reuse terms",
+          "credit": "Real illustrative photograph; attribution and reuse terms on source page",
           "licenseUrl": "https://unsplash.com/license"
         },
         {
           "src": "https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?auto=format&fit=crop&w=1200&q=85",
           "label": "Home interior",
-          "credit": "Illustrative category photograph; see source page for reuse terms",
+          "credit": "Real illustrative photograph; attribution and reuse terms on source page",
           "licenseUrl": "https://unsplash.com/license"
         },
         {
           "src": "https://images.unsplash.com/photo-1509391366360-2e959784a276?auto=format&fit=crop&w=1200&q=85",
           "label": "Solar home energy",
-          "credit": "Illustrative category photograph; see source page for reuse terms",
+          "credit": "Real illustrative photograph; attribution and reuse terms on source page",
           "licenseUrl": "https://unsplash.com/license"
         },
         {
-          "src": "https://images.unsplash.com/photo-1497440001374-f26997328c1b?auto=format&fit=crop&w=1200&q=85",
-          "label": "Roof energy system",
-          "credit": "Illustrative category photograph; see source page for reuse terms",
-          "licenseUrl": "https://unsplash.com/license"
+          "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Tesla%20Powerwall%20in%20Kenya.jpg",
+          "label": "Home battery installation",
+          "credit": "Real illustrative photograph; attribution and reuse terms on source page",
+          "licenseUrl": "https://commons.wikimedia.org"
         }
       ]
     },
@@ -7536,33 +7536,33 @@ window.TESLA_DATA = {
       "tagline": "Independent home-energy planning service",
       "detail": "Indicative catalogue entry only. This is not confirmation of Tesla-manufactured stock, seller ownership, compatibility, installation, or availability. Request a written quote and verify all specifications before purchase.",
       "image": "https://images.unsplash.com/photo-1600585154340-be6161a56a0c?auto=format&fit=crop&w=1200&q=85",
-      "imageAlt": "Battery-backed home essentials package — illustrative category photo",
+      "imageAlt": "Battery-backed home essentials package — illustrative category photograph",
       "priceLabel": "Request quote",
       "supplierType": "Independent enquiry / service listing",
       "gallery": [
         {
           "src": "https://images.unsplash.com/photo-1600585154340-be6161a56a0c?auto=format&fit=crop&w=1200&q=85",
           "label": "Modern home exterior",
-          "credit": "Illustrative category photograph; see source page for reuse terms",
+          "credit": "Real illustrative photograph; attribution and reuse terms on source page",
           "licenseUrl": "https://unsplash.com/license"
         },
         {
           "src": "https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?auto=format&fit=crop&w=1200&q=85",
           "label": "Home interior",
-          "credit": "Illustrative category photograph; see source page for reuse terms",
+          "credit": "Real illustrative photograph; attribution and reuse terms on source page",
           "licenseUrl": "https://unsplash.com/license"
         },
         {
           "src": "https://images.unsplash.com/photo-1509391366360-2e959784a276?auto=format&fit=crop&w=1200&q=85",
           "label": "Solar home energy",
-          "credit": "Illustrative category photograph; see source page for reuse terms",
+          "credit": "Real illustrative photograph; attribution and reuse terms on source page",
           "licenseUrl": "https://unsplash.com/license"
         },
         {
-          "src": "https://images.unsplash.com/photo-1497440001374-f26997328c1b?auto=format&fit=crop&w=1200&q=85",
-          "label": "Roof energy system",
-          "credit": "Illustrative category photograph; see source page for reuse terms",
-          "licenseUrl": "https://unsplash.com/license"
+          "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Tesla%20Powerwall%20in%20Kenya.jpg",
+          "label": "Home battery installation",
+          "credit": "Real illustrative photograph; attribution and reuse terms on source page",
+          "licenseUrl": "https://commons.wikimedia.org"
         }
       ]
     },
@@ -7573,33 +7573,33 @@ window.TESLA_DATA = {
       "tagline": "Independent home-energy planning service",
       "detail": "Indicative catalogue entry only. This is not confirmation of Tesla-manufactured stock, seller ownership, compatibility, installation, or availability. Request a written quote and verify all specifications before purchase.",
       "image": "https://images.unsplash.com/photo-1600585154340-be6161a56a0c?auto=format&fit=crop&w=1200&q=85",
-      "imageAlt": "Home energy monitoring service plan — illustrative category photo",
+      "imageAlt": "Home energy monitoring service plan — illustrative category photograph",
       "priceLabel": "Request quote",
       "supplierType": "Independent enquiry / service listing",
       "gallery": [
         {
           "src": "https://images.unsplash.com/photo-1600585154340-be6161a56a0c?auto=format&fit=crop&w=1200&q=85",
           "label": "Modern home exterior",
-          "credit": "Illustrative category photograph; see source page for reuse terms",
+          "credit": "Real illustrative photograph; attribution and reuse terms on source page",
           "licenseUrl": "https://unsplash.com/license"
         },
         {
           "src": "https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?auto=format&fit=crop&w=1200&q=85",
           "label": "Home interior",
-          "credit": "Illustrative category photograph; see source page for reuse terms",
+          "credit": "Real illustrative photograph; attribution and reuse terms on source page",
           "licenseUrl": "https://unsplash.com/license"
         },
         {
           "src": "https://images.unsplash.com/photo-1509391366360-2e959784a276?auto=format&fit=crop&w=1200&q=85",
           "label": "Solar home energy",
-          "credit": "Illustrative category photograph; see source page for reuse terms",
+          "credit": "Real illustrative photograph; attribution and reuse terms on source page",
           "licenseUrl": "https://unsplash.com/license"
         },
         {
-          "src": "https://images.unsplash.com/photo-1497440001374-f26997328c1b?auto=format&fit=crop&w=1200&q=85",
-          "label": "Roof energy system",
-          "credit": "Illustrative category photograph; see source page for reuse terms",
-          "licenseUrl": "https://unsplash.com/license"
+          "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Tesla%20Powerwall%20in%20Kenya.jpg",
+          "label": "Home battery installation",
+          "credit": "Real illustrative photograph; attribution and reuse terms on source page",
+          "licenseUrl": "https://commons.wikimedia.org"
         }
       ]
     },
@@ -7610,33 +7610,33 @@ window.TESLA_DATA = {
       "tagline": "Independent home-energy planning service",
       "detail": "Indicative catalogue entry only. This is not confirmation of Tesla-manufactured stock, seller ownership, compatibility, installation, or availability. Request a written quote and verify all specifications before purchase.",
       "image": "https://images.unsplash.com/photo-1600585154340-be6161a56a0c?auto=format&fit=crop&w=1200&q=85",
-      "imageAlt": "Home electrical safety inspection — illustrative category photo",
+      "imageAlt": "Home electrical safety inspection — illustrative category photograph",
       "priceLabel": "Request quote",
       "supplierType": "Independent enquiry / service listing",
       "gallery": [
         {
           "src": "https://images.unsplash.com/photo-1600585154340-be6161a56a0c?auto=format&fit=crop&w=1200&q=85",
           "label": "Modern home exterior",
-          "credit": "Illustrative category photograph; see source page for reuse terms",
+          "credit": "Real illustrative photograph; attribution and reuse terms on source page",
           "licenseUrl": "https://unsplash.com/license"
         },
         {
           "src": "https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?auto=format&fit=crop&w=1200&q=85",
           "label": "Home interior",
-          "credit": "Illustrative category photograph; see source page for reuse terms",
+          "credit": "Real illustrative photograph; attribution and reuse terms on source page",
           "licenseUrl": "https://unsplash.com/license"
         },
         {
           "src": "https://images.unsplash.com/photo-1509391366360-2e959784a276?auto=format&fit=crop&w=1200&q=85",
           "label": "Solar home energy",
-          "credit": "Illustrative category photograph; see source page for reuse terms",
+          "credit": "Real illustrative photograph; attribution and reuse terms on source page",
           "licenseUrl": "https://unsplash.com/license"
         },
         {
-          "src": "https://images.unsplash.com/photo-1497440001374-f26997328c1b?auto=format&fit=crop&w=1200&q=85",
-          "label": "Roof energy system",
-          "credit": "Illustrative category photograph; see source page for reuse terms",
-          "licenseUrl": "https://unsplash.com/license"
+          "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Tesla%20Powerwall%20in%20Kenya.jpg",
+          "label": "Home battery installation",
+          "credit": "Real illustrative photograph; attribution and reuse terms on source page",
+          "licenseUrl": "https://commons.wikimedia.org"
         }
       ]
     },
@@ -7647,33 +7647,33 @@ window.TESLA_DATA = {
       "tagline": "Independent home-energy planning service",
       "detail": "Indicative catalogue entry only. This is not confirmation of Tesla-manufactured stock, seller ownership, compatibility, installation, or availability. Request a written quote and verify all specifications before purchase.",
       "image": "https://images.unsplash.com/photo-1600585154340-be6161a56a0c?auto=format&fit=crop&w=1200&q=85",
-      "imageAlt": "Solar panel output troubleshooting — illustrative category photo",
+      "imageAlt": "Solar panel output troubleshooting — illustrative category photograph",
       "priceLabel": "Request quote",
       "supplierType": "Independent enquiry / service listing",
       "gallery": [
         {
           "src": "https://images.unsplash.com/photo-1600585154340-be6161a56a0c?auto=format&fit=crop&w=1200&q=85",
           "label": "Modern home exterior",
-          "credit": "Illustrative category photograph; see source page for reuse terms",
+          "credit": "Real illustrative photograph; attribution and reuse terms on source page",
           "licenseUrl": "https://unsplash.com/license"
         },
         {
           "src": "https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?auto=format&fit=crop&w=1200&q=85",
           "label": "Home interior",
-          "credit": "Illustrative category photograph; see source page for reuse terms",
+          "credit": "Real illustrative photograph; attribution and reuse terms on source page",
           "licenseUrl": "https://unsplash.com/license"
         },
         {
           "src": "https://images.unsplash.com/photo-1509391366360-2e959784a276?auto=format&fit=crop&w=1200&q=85",
           "label": "Solar home energy",
-          "credit": "Illustrative category photograph; see source page for reuse terms",
+          "credit": "Real illustrative photograph; attribution and reuse terms on source page",
           "licenseUrl": "https://unsplash.com/license"
         },
         {
-          "src": "https://images.unsplash.com/photo-1497440001374-f26997328c1b?auto=format&fit=crop&w=1200&q=85",
-          "label": "Roof energy system",
-          "credit": "Illustrative category photograph; see source page for reuse terms",
-          "licenseUrl": "https://unsplash.com/license"
+          "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Tesla%20Powerwall%20in%20Kenya.jpg",
+          "label": "Home battery installation",
+          "credit": "Real illustrative photograph; attribution and reuse terms on source page",
+          "licenseUrl": "https://commons.wikimedia.org"
         }
       ]
     },
@@ -7684,33 +7684,33 @@ window.TESLA_DATA = {
       "tagline": "Independent home-energy planning service",
       "detail": "Indicative catalogue entry only. This is not confirmation of Tesla-manufactured stock, seller ownership, compatibility, installation, or availability. Request a written quote and verify all specifications before purchase.",
       "image": "https://images.unsplash.com/photo-1600585154340-be6161a56a0c?auto=format&fit=crop&w=1200&q=85",
-      "imageAlt": "Home battery backup readiness check — illustrative category photo",
+      "imageAlt": "Home battery backup readiness check — illustrative category photograph",
       "priceLabel": "Request quote",
       "supplierType": "Independent enquiry / service listing",
       "gallery": [
         {
           "src": "https://images.unsplash.com/photo-1600585154340-be6161a56a0c?auto=format&fit=crop&w=1200&q=85",
           "label": "Modern home exterior",
-          "credit": "Illustrative category photograph; see source page for reuse terms",
+          "credit": "Real illustrative photograph; attribution and reuse terms on source page",
           "licenseUrl": "https://unsplash.com/license"
         },
         {
           "src": "https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?auto=format&fit=crop&w=1200&q=85",
           "label": "Home interior",
-          "credit": "Illustrative category photograph; see source page for reuse terms",
+          "credit": "Real illustrative photograph; attribution and reuse terms on source page",
           "licenseUrl": "https://unsplash.com/license"
         },
         {
           "src": "https://images.unsplash.com/photo-1509391366360-2e959784a276?auto=format&fit=crop&w=1200&q=85",
           "label": "Solar home energy",
-          "credit": "Illustrative category photograph; see source page for reuse terms",
+          "credit": "Real illustrative photograph; attribution and reuse terms on source page",
           "licenseUrl": "https://unsplash.com/license"
         },
         {
-          "src": "https://images.unsplash.com/photo-1497440001374-f26997328c1b?auto=format&fit=crop&w=1200&q=85",
-          "label": "Roof energy system",
-          "credit": "Illustrative category photograph; see source page for reuse terms",
-          "licenseUrl": "https://unsplash.com/license"
+          "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Tesla%20Powerwall%20in%20Kenya.jpg",
+          "label": "Home battery installation",
+          "credit": "Real illustrative photograph; attribution and reuse terms on source page",
+          "licenseUrl": "https://commons.wikimedia.org"
         }
       ]
     },
@@ -7721,33 +7721,33 @@ window.TESLA_DATA = {
       "tagline": "Independent home-energy planning service",
       "detail": "Indicative catalogue entry only. This is not confirmation of Tesla-manufactured stock, seller ownership, compatibility, installation, or availability. Request a written quote and verify all specifications before purchase.",
       "image": "https://images.unsplash.com/photo-1600585154340-be6161a56a0c?auto=format&fit=crop&w=1200&q=85",
-      "imageAlt": "Residential energy storage upgrade plan — illustrative category photo",
+      "imageAlt": "Residential energy storage upgrade plan — illustrative category photograph",
       "priceLabel": "Request quote",
       "supplierType": "Independent enquiry / service listing",
       "gallery": [
         {
           "src": "https://images.unsplash.com/photo-1600585154340-be6161a56a0c?auto=format&fit=crop&w=1200&q=85",
           "label": "Modern home exterior",
-          "credit": "Illustrative category photograph; see source page for reuse terms",
+          "credit": "Real illustrative photograph; attribution and reuse terms on source page",
           "licenseUrl": "https://unsplash.com/license"
         },
         {
           "src": "https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?auto=format&fit=crop&w=1200&q=85",
           "label": "Home interior",
-          "credit": "Illustrative category photograph; see source page for reuse terms",
+          "credit": "Real illustrative photograph; attribution and reuse terms on source page",
           "licenseUrl": "https://unsplash.com/license"
         },
         {
           "src": "https://images.unsplash.com/photo-1509391366360-2e959784a276?auto=format&fit=crop&w=1200&q=85",
           "label": "Solar home energy",
-          "credit": "Illustrative category photograph; see source page for reuse terms",
+          "credit": "Real illustrative photograph; attribution and reuse terms on source page",
           "licenseUrl": "https://unsplash.com/license"
         },
         {
-          "src": "https://images.unsplash.com/photo-1497440001374-f26997328c1b?auto=format&fit=crop&w=1200&q=85",
-          "label": "Roof energy system",
-          "credit": "Illustrative category photograph; see source page for reuse terms",
-          "licenseUrl": "https://unsplash.com/license"
+          "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Tesla%20Powerwall%20in%20Kenya.jpg",
+          "label": "Home battery installation",
+          "credit": "Real illustrative photograph; attribution and reuse terms on source page",
+          "licenseUrl": "https://commons.wikimedia.org"
         }
       ]
     },
@@ -7758,33 +7758,33 @@ window.TESLA_DATA = {
       "tagline": "Independent home-energy planning service",
       "detail": "Indicative catalogue entry only. This is not confirmation of Tesla-manufactured stock, seller ownership, compatibility, installation, or availability. Request a written quote and verify all specifications before purchase.",
       "image": "https://images.unsplash.com/photo-1600585154340-be6161a56a0c?auto=format&fit=crop&w=1200&q=85",
-      "imageAlt": "Smart-home energy automation consultation — illustrative category photo",
+      "imageAlt": "Smart-home energy automation consultation — illustrative category photograph",
       "priceLabel": "Request quote",
       "supplierType": "Independent enquiry / service listing",
       "gallery": [
         {
           "src": "https://images.unsplash.com/photo-1600585154340-be6161a56a0c?auto=format&fit=crop&w=1200&q=85",
           "label": "Modern home exterior",
-          "credit": "Illustrative category photograph; see source page for reuse terms",
+          "credit": "Real illustrative photograph; attribution and reuse terms on source page",
           "licenseUrl": "https://unsplash.com/license"
         },
         {
           "src": "https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?auto=format&fit=crop&w=1200&q=85",
           "label": "Home interior",
-          "credit": "Illustrative category photograph; see source page for reuse terms",
+          "credit": "Real illustrative photograph; attribution and reuse terms on source page",
           "licenseUrl": "https://unsplash.com/license"
         },
         {
           "src": "https://images.unsplash.com/photo-1509391366360-2e959784a276?auto=format&fit=crop&w=1200&q=85",
           "label": "Solar home energy",
-          "credit": "Illustrative category photograph; see source page for reuse terms",
+          "credit": "Real illustrative photograph; attribution and reuse terms on source page",
           "licenseUrl": "https://unsplash.com/license"
         },
         {
-          "src": "https://images.unsplash.com/photo-1497440001374-f26997328c1b?auto=format&fit=crop&w=1200&q=85",
-          "label": "Roof energy system",
-          "credit": "Illustrative category photograph; see source page for reuse terms",
-          "licenseUrl": "https://unsplash.com/license"
+          "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Tesla%20Powerwall%20in%20Kenya.jpg",
+          "label": "Home battery installation",
+          "credit": "Real illustrative photograph; attribution and reuse terms on source page",
+          "licenseUrl": "https://commons.wikimedia.org"
         }
       ]
     },
@@ -7795,33 +7795,33 @@ window.TESLA_DATA = {
       "tagline": "Independent home-energy planning service",
       "detail": "Indicative catalogue entry only. This is not confirmation of Tesla-manufactured stock, seller ownership, compatibility, installation, or availability. Request a written quote and verify all specifications before purchase.",
       "image": "https://images.unsplash.com/photo-1600585154340-be6161a56a0c?auto=format&fit=crop&w=1200&q=85",
-      "imageAlt": "Home solar and storage maintenance visit — illustrative category photo",
+      "imageAlt": "Home solar and storage maintenance visit — illustrative category photograph",
       "priceLabel": "Request quote",
       "supplierType": "Independent enquiry / service listing",
       "gallery": [
         {
           "src": "https://images.unsplash.com/photo-1600585154340-be6161a56a0c?auto=format&fit=crop&w=1200&q=85",
           "label": "Modern home exterior",
-          "credit": "Illustrative category photograph; see source page for reuse terms",
+          "credit": "Real illustrative photograph; attribution and reuse terms on source page",
           "licenseUrl": "https://unsplash.com/license"
         },
         {
           "src": "https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?auto=format&fit=crop&w=1200&q=85",
           "label": "Home interior",
-          "credit": "Illustrative category photograph; see source page for reuse terms",
+          "credit": "Real illustrative photograph; attribution and reuse terms on source page",
           "licenseUrl": "https://unsplash.com/license"
         },
         {
           "src": "https://images.unsplash.com/photo-1509391366360-2e959784a276?auto=format&fit=crop&w=1200&q=85",
           "label": "Solar home energy",
-          "credit": "Illustrative category photograph; see source page for reuse terms",
+          "credit": "Real illustrative photograph; attribution and reuse terms on source page",
           "licenseUrl": "https://unsplash.com/license"
         },
         {
-          "src": "https://images.unsplash.com/photo-1497440001374-f26997328c1b?auto=format&fit=crop&w=1200&q=85",
-          "label": "Roof energy system",
-          "credit": "Illustrative category photograph; see source page for reuse terms",
-          "licenseUrl": "https://unsplash.com/license"
+          "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Tesla%20Powerwall%20in%20Kenya.jpg",
+          "label": "Home battery installation",
+          "credit": "Real illustrative photograph; attribution and reuse terms on source page",
+          "licenseUrl": "https://commons.wikimedia.org"
         }
       ]
     },
@@ -7832,33 +7832,33 @@ window.TESLA_DATA = {
       "tagline": "Independent home-energy planning service",
       "detail": "Indicative catalogue entry only. This is not confirmation of Tesla-manufactured stock, seller ownership, compatibility, installation, or availability. Request a written quote and verify all specifications before purchase.",
       "image": "https://images.unsplash.com/photo-1600585154340-be6161a56a0c?auto=format&fit=crop&w=1200&q=85",
-      "imageAlt": "Residential energy project coordination — illustrative category photo",
+      "imageAlt": "Residential energy project coordination — illustrative category photograph",
       "priceLabel": "Request quote",
       "supplierType": "Independent enquiry / service listing",
       "gallery": [
         {
           "src": "https://images.unsplash.com/photo-1600585154340-be6161a56a0c?auto=format&fit=crop&w=1200&q=85",
           "label": "Modern home exterior",
-          "credit": "Illustrative category photograph; see source page for reuse terms",
+          "credit": "Real illustrative photograph; attribution and reuse terms on source page",
           "licenseUrl": "https://unsplash.com/license"
         },
         {
           "src": "https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?auto=format&fit=crop&w=1200&q=85",
           "label": "Home interior",
-          "credit": "Illustrative category photograph; see source page for reuse terms",
+          "credit": "Real illustrative photograph; attribution and reuse terms on source page",
           "licenseUrl": "https://unsplash.com/license"
         },
         {
           "src": "https://images.unsplash.com/photo-1509391366360-2e959784a276?auto=format&fit=crop&w=1200&q=85",
           "label": "Solar home energy",
-          "credit": "Illustrative category photograph; see source page for reuse terms",
+          "credit": "Real illustrative photograph; attribution and reuse terms on source page",
           "licenseUrl": "https://unsplash.com/license"
         },
         {
-          "src": "https://images.unsplash.com/photo-1497440001374-f26997328c1b?auto=format&fit=crop&w=1200&q=85",
-          "label": "Roof energy system",
-          "credit": "Illustrative category photograph; see source page for reuse terms",
-          "licenseUrl": "https://unsplash.com/license"
+          "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Tesla%20Powerwall%20in%20Kenya.jpg",
+          "label": "Home battery installation",
+          "credit": "Real illustrative photograph; attribution and reuse terms on source page",
+          "licenseUrl": "https://commons.wikimedia.org"
         }
       ]
     },
@@ -7869,33 +7869,33 @@ window.TESLA_DATA = {
       "tagline": "Independent home-energy planning service",
       "detail": "Indicative catalogue entry only. This is not confirmation of Tesla-manufactured stock, seller ownership, compatibility, installation, or availability. Request a written quote and verify all specifications before purchase.",
       "image": "https://images.unsplash.com/photo-1600585154340-be6161a56a0c?auto=format&fit=crop&w=1200&q=85",
-      "imageAlt": "Energy system documentation package — illustrative category photo",
+      "imageAlt": "Energy system documentation package — illustrative category photograph",
       "priceLabel": "Request quote",
       "supplierType": "Independent enquiry / service listing",
       "gallery": [
         {
           "src": "https://images.unsplash.com/photo-1600585154340-be6161a56a0c?auto=format&fit=crop&w=1200&q=85",
           "label": "Modern home exterior",
-          "credit": "Illustrative category photograph; see source page for reuse terms",
+          "credit": "Real illustrative photograph; attribution and reuse terms on source page",
           "licenseUrl": "https://unsplash.com/license"
         },
         {
           "src": "https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?auto=format&fit=crop&w=1200&q=85",
           "label": "Home interior",
-          "credit": "Illustrative category photograph; see source page for reuse terms",
+          "credit": "Real illustrative photograph; attribution and reuse terms on source page",
           "licenseUrl": "https://unsplash.com/license"
         },
         {
           "src": "https://images.unsplash.com/photo-1509391366360-2e959784a276?auto=format&fit=crop&w=1200&q=85",
           "label": "Solar home energy",
-          "credit": "Illustrative category photograph; see source page for reuse terms",
+          "credit": "Real illustrative photograph; attribution and reuse terms on source page",
           "licenseUrl": "https://unsplash.com/license"
         },
         {
-          "src": "https://images.unsplash.com/photo-1497440001374-f26997328c1b?auto=format&fit=crop&w=1200&q=85",
-          "label": "Roof energy system",
-          "credit": "Illustrative category photograph; see source page for reuse terms",
-          "licenseUrl": "https://unsplash.com/license"
+          "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Tesla%20Powerwall%20in%20Kenya.jpg",
+          "label": "Home battery installation",
+          "credit": "Real illustrative photograph; attribution and reuse terms on source page",
+          "licenseUrl": "https://commons.wikimedia.org"
         }
       ]
     },
@@ -7906,33 +7906,33 @@ window.TESLA_DATA = {
       "tagline": "Independent home-energy planning service",
       "detail": "Indicative catalogue entry only. This is not confirmation of Tesla-manufactured stock, seller ownership, compatibility, installation, or availability. Request a written quote and verify all specifications before purchase.",
       "image": "https://images.unsplash.com/photo-1600585154340-be6161a56a0c?auto=format&fit=crop&w=1200&q=85",
-      "imageAlt": "Home energy installation planning — illustrative category photo",
+      "imageAlt": "Home energy installation planning — illustrative category photograph",
       "priceLabel": "Request quote",
       "supplierType": "Independent enquiry / service listing",
       "gallery": [
         {
           "src": "https://images.unsplash.com/photo-1600585154340-be6161a56a0c?auto=format&fit=crop&w=1200&q=85",
           "label": "Modern home exterior",
-          "credit": "Illustrative category photograph; see source page for reuse terms",
+          "credit": "Real illustrative photograph; attribution and reuse terms on source page",
           "licenseUrl": "https://unsplash.com/license"
         },
         {
           "src": "https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?auto=format&fit=crop&w=1200&q=85",
           "label": "Home interior",
-          "credit": "Illustrative category photograph; see source page for reuse terms",
+          "credit": "Real illustrative photograph; attribution and reuse terms on source page",
           "licenseUrl": "https://unsplash.com/license"
         },
         {
           "src": "https://images.unsplash.com/photo-1509391366360-2e959784a276?auto=format&fit=crop&w=1200&q=85",
           "label": "Solar home energy",
-          "credit": "Illustrative category photograph; see source page for reuse terms",
+          "credit": "Real illustrative photograph; attribution and reuse terms on source page",
           "licenseUrl": "https://unsplash.com/license"
         },
         {
-          "src": "https://images.unsplash.com/photo-1497440001374-f26997328c1b?auto=format&fit=crop&w=1200&q=85",
-          "label": "Roof energy system",
-          "credit": "Illustrative category photograph; see source page for reuse terms",
-          "licenseUrl": "https://unsplash.com/license"
+          "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Tesla%20Powerwall%20in%20Kenya.jpg",
+          "label": "Home battery installation",
+          "credit": "Real illustrative photograph; attribution and reuse terms on source page",
+          "licenseUrl": "https://commons.wikimedia.org"
         }
       ]
     },
@@ -7943,33 +7943,33 @@ window.TESLA_DATA = {
       "tagline": "Independent home-energy planning service",
       "detail": "Indicative catalogue entry only. This is not confirmation of Tesla-manufactured stock, seller ownership, compatibility, installation, or availability. Request a written quote and verify all specifications before purchase.",
       "image": "https://images.unsplash.com/photo-1600585154340-be6161a56a0c?auto=format&fit=crop&w=1200&q=85",
-      "imageAlt": "Solar and storage system handover support — illustrative category photo",
+      "imageAlt": "Solar and storage system handover support — illustrative category photograph",
       "priceLabel": "Request quote",
       "supplierType": "Independent enquiry / service listing",
       "gallery": [
         {
           "src": "https://images.unsplash.com/photo-1600585154340-be6161a56a0c?auto=format&fit=crop&w=1200&q=85",
           "label": "Modern home exterior",
-          "credit": "Illustrative category photograph; see source page for reuse terms",
+          "credit": "Real illustrative photograph; attribution and reuse terms on source page",
           "licenseUrl": "https://unsplash.com/license"
         },
         {
           "src": "https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?auto=format&fit=crop&w=1200&q=85",
           "label": "Home interior",
-          "credit": "Illustrative category photograph; see source page for reuse terms",
+          "credit": "Real illustrative photograph; attribution and reuse terms on source page",
           "licenseUrl": "https://unsplash.com/license"
         },
         {
           "src": "https://images.unsplash.com/photo-1509391366360-2e959784a276?auto=format&fit=crop&w=1200&q=85",
           "label": "Solar home energy",
-          "credit": "Illustrative category photograph; see source page for reuse terms",
+          "credit": "Real illustrative photograph; attribution and reuse terms on source page",
           "licenseUrl": "https://unsplash.com/license"
         },
         {
-          "src": "https://images.unsplash.com/photo-1497440001374-f26997328c1b?auto=format&fit=crop&w=1200&q=85",
-          "label": "Roof energy system",
-          "credit": "Illustrative category photograph; see source page for reuse terms",
-          "licenseUrl": "https://unsplash.com/license"
+          "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Tesla%20Powerwall%20in%20Kenya.jpg",
+          "label": "Home battery installation",
+          "credit": "Real illustrative photograph; attribution and reuse terms on source page",
+          "licenseUrl": "https://commons.wikimedia.org"
         }
       ]
     },
@@ -7980,33 +7980,33 @@ window.TESLA_DATA = {
       "tagline": "Independent home-energy planning service",
       "detail": "Indicative catalogue entry only. This is not confirmation of Tesla-manufactured stock, seller ownership, compatibility, installation, or availability. Request a written quote and verify all specifications before purchase.",
       "image": "https://images.unsplash.com/photo-1600585154340-be6161a56a0c?auto=format&fit=crop&w=1200&q=85",
-      "imageAlt": "Annual home energy optimization review — illustrative category photo",
+      "imageAlt": "Annual home energy optimization review — illustrative category photograph",
       "priceLabel": "Request quote",
       "supplierType": "Independent enquiry / service listing",
       "gallery": [
         {
           "src": "https://images.unsplash.com/photo-1600585154340-be6161a56a0c?auto=format&fit=crop&w=1200&q=85",
           "label": "Modern home exterior",
-          "credit": "Illustrative category photograph; see source page for reuse terms",
+          "credit": "Real illustrative photograph; attribution and reuse terms on source page",
           "licenseUrl": "https://unsplash.com/license"
         },
         {
           "src": "https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?auto=format&fit=crop&w=1200&q=85",
           "label": "Home interior",
-          "credit": "Illustrative category photograph; see source page for reuse terms",
+          "credit": "Real illustrative photograph; attribution and reuse terms on source page",
           "licenseUrl": "https://unsplash.com/license"
         },
         {
           "src": "https://images.unsplash.com/photo-1509391366360-2e959784a276?auto=format&fit=crop&w=1200&q=85",
           "label": "Solar home energy",
-          "credit": "Illustrative category photograph; see source page for reuse terms",
+          "credit": "Real illustrative photograph; attribution and reuse terms on source page",
           "licenseUrl": "https://unsplash.com/license"
         },
         {
-          "src": "https://images.unsplash.com/photo-1497440001374-f26997328c1b?auto=format&fit=crop&w=1200&q=85",
-          "label": "Roof energy system",
-          "credit": "Illustrative category photograph; see source page for reuse terms",
-          "licenseUrl": "https://unsplash.com/license"
+          "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Tesla%20Powerwall%20in%20Kenya.jpg",
+          "label": "Home battery installation",
+          "credit": "Real illustrative photograph; attribution and reuse terms on source page",
+          "licenseUrl": "https://commons.wikimedia.org"
         }
       ]
     },
