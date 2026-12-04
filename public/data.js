@@ -10,7 +10,9 @@ window.TESLA_DATA = {
       "name": "Model 3",
       "tagline": "All-electric sports sedan",
       "category": "Sedan",
-      "image": "https://images.unsplash.com/photo-1560958089-b8a1929cea89?auto=format&fit=crop&w=1400&q=85",
+      "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Tesla%20Model%203%20Front.jpg",
+      "imageCredit": "Darin Caggiano · CC BY-SA 4.0",
+      "imageLicenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
       "imageAlt": "Electric sedan on a road",
       "seats": "5 adults",
       "drivetrain": "Rear-wheel drive or dual-motor all-wheel drive",
@@ -51,7 +53,9 @@ window.TESLA_DATA = {
       "name": "Model Y",
       "tagline": "Versatile all-electric SUV",
       "category": "SUV",
-      "image": "https://images.unsplash.com/photo-1617788138017-80ad40651399?auto=format&fit=crop&w=1400&q=85",
+      "image": "https://commons.wikimedia.org/wiki/Special:FilePath/2020s%20Tesla%20Model%20Y.jpg",
+      "imageCredit": "Oleg Yunakov · CC BY-SA 4.0",
+      "imageLicenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
       "imageAlt": "Modern electric SUV",
       "seats": "5 adults; options vary",
       "drivetrain": "Rear-wheel drive or dual-motor all-wheel drive",
@@ -92,7 +96,9 @@ window.TESLA_DATA = {
       "name": "Model S",
       "tagline": "Premium all-electric sedan",
       "category": "Sedan",
-      "image": "https://images.unsplash.com/photo-1593941707882-a5bba14938c7?auto=format&fit=crop&w=1400&q=85",
+      "image": "https://commons.wikimedia.org/wiki/Special:FilePath/2021%20Tesla%20Model%20S%20P2%20Long%20Range%20front%20right%20view.jpg",
+      "imageCredit": "Wikimedia Commons contributor · CC BY-SA 4.0",
+      "imageLicenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
       "imageAlt": "Premium electric car",
       "seats": "5 adults",
       "drivetrain": "Dual-motor all-wheel drive; performance versions vary",
@@ -133,7 +139,9 @@ window.TESLA_DATA = {
       "name": "Model X",
       "tagline": "Premium all-electric SUV",
       "category": "SUV",
-      "image": "https://images.unsplash.com/photo-1606611013016-969c19ba27bb?auto=format&fit=crop&w=1400&q=85",
+      "image": "https://commons.wikimedia.org/wiki/Special:FilePath/TESLA%20MODEL%20X.jpg",
+      "imageCredit": "Tokumeigakarinoaoshima · CC BY-SA 4.0",
+      "imageLicenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
       "imageAlt": "Electric luxury SUV",
       "seats": "5, 6 or 7; options vary",
       "drivetrain": "Dual-motor all-wheel drive; performance versions vary",
@@ -165,7 +173,9 @@ window.TESLA_DATA = {
       "name": "Cybertruck",
       "tagline": "All-electric utility truck",
       "category": "Truck",
-      "image": "https://images.unsplash.com/photo-1605893477799-b99e3b8b93fe?auto=format&fit=crop&w=1400&q=85",
+      "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Tesla%20Cybertruck.jpg",
+      "imageCredit": "Mliu92 · CC BY-SA 3.0",
+      "imageLicenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
       "imageAlt": "Futuristic electric pickup truck",
       "seats": "5 adults",
       "drivetrain": "Dual-motor or tri-motor configurations vary",
@@ -185,6 +195,36 @@ window.TESLA_DATA = {
           "zeroToSixty": "Configuration dependent",
           "topSpeed": "Configuration dependent",
           "power": "Dual motor, AWD"
+        }
+      ]
+    },
+    {
+      "id": "roadster",
+      "name": "Tesla Roadster",
+      "tagline": "All-electric sports car",
+      "category": "Sports car",
+      "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Roadster%20San%20Diego.jpg",
+      "imageAlt": "First-generation Tesla Roadster photographed in San Diego",
+      "imageCredit": "Tesla Motors Inc. · Wikimedia Commons permission archive",
+      "imageLicenseUrl": "https://commons.wikimedia.org/wiki/File:Roadster_San_Diego.jpg",
+      "seats": "2 adults",
+      "drivetrain": "Rear-wheel drive",
+      "description": "First-generation Tesla Roadster. Historical model; confirm vehicle condition, provenance and availability independently.",
+      "interior": "Two-seat sports-car cabin.",
+      "safety": "Equipment varies by year and vehicle.",
+      "chargingDetail": "Charging capability varies by model year and condition.",
+      "colors": [
+        "Red"
+      ],
+      "trims": [
+        {
+          "name": "Roadster",
+          "originalPrice": 0,
+          "price": 0,
+          "rangeMi": "Historical model",
+          "zeroToSixty": "Varies by version",
+          "topSpeed": "Varies by version",
+          "power": "Electric rear-wheel drive"
         }
       ]
     }
