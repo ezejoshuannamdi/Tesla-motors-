@@ -30,17 +30,23 @@ window.TESLA_DATA = {
       "trims": [
         {
           "name": "Rear-Wheel Drive",
-          "originalPrice": 38630,
-          "price": 30904,
+          "officialReferencePrice": 36990,
+          "originalPrice": 36990,
+          "price": 33291,
+          "currency": "USD",
+          "discountPercent": 10,
           "rangeMi": "Market dependent",
           "zeroToSixty": "Configuration dependent",
           "topSpeed": "Configuration dependent",
           "power": "Single motor, RWD"
         },
         {
-          "name": "Long Range AWD",
+          "name": "Premium All-Wheel Drive",
+          "officialReferencePrice": 47490,
           "originalPrice": 47490,
-          "price": 37992,
+          "price": 42741,
+          "currency": "USD",
+          "discountPercent": 10,
           "rangeMi": "Market dependent",
           "zeroToSixty": "Configuration dependent",
           "topSpeed": "Configuration dependent",
@@ -72,7 +78,10 @@ window.TESLA_DATA = {
           "credit": "Coolomon Tetris · CC BY-SA 4.0",
           "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/"
         }
-      ]
+      ],
+      "priceCurrency": "USD",
+      "priceNote": "Illustrative independent offer calculated at 10% below the current Tesla US vehicle price reference. Taxes, delivery, registration and options are not included. Confirm availability and final written quote with support.",
+      "priceSource": "https://www.tesla.com/model3/design"
     },
     {
       "id": "model-y",
@@ -98,18 +107,24 @@ window.TESLA_DATA = {
       ],
       "trims": [
         {
-          "name": "Long Range RWD",
-          "originalPrice": 41630,
-          "price": 33304,
+          "name": "Rear-Wheel Drive",
+          "officialReferencePrice": 39990,
+          "originalPrice": 39990,
+          "price": 35991,
+          "currency": "USD",
+          "discountPercent": 10,
           "rangeMi": "Market dependent",
           "zeroToSixty": "Configuration dependent",
           "topSpeed": "Configuration dependent",
           "power": "Single motor, RWD"
         },
         {
-          "name": "Long Range AWD",
-          "originalPrice": 45990,
-          "price": 36792,
+          "name": "All-Wheel Drive",
+          "officialReferencePrice": 41990,
+          "originalPrice": 41990,
+          "price": 37791,
+          "currency": "USD",
+          "discountPercent": 10,
           "rangeMi": "Market dependent",
           "zeroToSixty": "Configuration dependent",
           "topSpeed": "Configuration dependent",
@@ -141,7 +156,10 @@ window.TESLA_DATA = {
           "credit": "Ethan Llamas · license on file page",
           "licenseUrl": "https://commons.wikimedia.org/wiki/File:Tesla_Model_Y_2025_interior.jpg"
         }
-      ]
+      ],
+      "priceCurrency": "USD",
+      "priceNote": "Illustrative independent offer calculated at 10% below the current Tesla US vehicle price reference. Taxes, delivery, registration and options are not included. Confirm availability and final written quote with support.",
+      "priceSource": "https://www.tesla.com/modely/design"
     },
     {
       "id": "model-s",
@@ -168,21 +186,27 @@ window.TESLA_DATA = {
       "trims": [
         {
           "name": "All-Wheel Drive",
-          "originalPrice": 96630,
-          "price": 77304,
+          "originalPrice": null,
+          "price": null,
           "rangeMi": "Market dependent",
           "zeroToSixty": "Configuration dependent",
           "topSpeed": "Configuration dependent",
-          "power": "Dual motor, AWD"
+          "power": "Dual motor, AWD",
+          "officialReferencePrice": null,
+          "currency": "USD",
+          "priceLabel": "Request quote"
         },
         {
           "name": "Plaid",
-          "originalPrice": 111630,
-          "price": 89304,
+          "originalPrice": null,
+          "price": null,
           "rangeMi": "Market dependent",
           "zeroToSixty": "Configuration dependent",
           "topSpeed": "Configuration dependent",
-          "power": "Tri motor, AWD"
+          "power": "Tri motor, AWD",
+          "officialReferencePrice": null,
+          "currency": "USD",
+          "priceLabel": "Request quote"
         }
       ],
       "gallery": [
@@ -210,7 +234,9 @@ window.TESLA_DATA = {
           "credit": "Wikimedia Commons · license on file page",
           "licenseUrl": "https://commons.wikimedia.org/wiki/File:The_interior_of_Tesla_Model_S.jpg"
         }
-      ]
+      ],
+      "priceCurrency": "USD",
+      "priceNote": "Request a quote. No current new-vehicle US price is confirmed for this model on Tesla's current configurator."
     },
     {
       "id": "model-x",
@@ -237,12 +263,15 @@ window.TESLA_DATA = {
       "trims": [
         {
           "name": "All-Wheel Drive",
-          "originalPrice": 101630,
-          "price": 81304,
+          "originalPrice": null,
+          "price": null,
           "rangeMi": "Market dependent",
           "zeroToSixty": "Configuration dependent",
           "topSpeed": "Configuration dependent",
-          "power": "Dual motor, AWD"
+          "power": "Dual motor, AWD",
+          "officialReferencePrice": null,
+          "currency": "USD",
+          "priceLabel": "Request quote"
         }
       ],
       "gallery": [
@@ -270,7 +299,9 @@ window.TESLA_DATA = {
           "credit": "Wikimedia Commons · license on file page",
           "licenseUrl": "https://commons.wikimedia.org/wiki/Category:Tesla_Model_X_interiors"
         }
-      ]
+      ],
+      "priceCurrency": "USD",
+      "priceNote": "Request a quote. No current new-vehicle US price is confirmed for this model on Tesla's current configurator."
     },
     {
       "id": "cybertruck",
@@ -292,13 +323,40 @@ window.TESLA_DATA = {
       ],
       "trims": [
         {
-          "name": "Dual Motor AWD",
-          "originalPrice": 72235,
-          "price": 57788,
+          "name": "Dual Motor All-Wheel Drive",
+          "officialReferencePrice": 82490,
+          "originalPrice": 82490,
+          "price": 74241,
+          "currency": "USD",
+          "discountPercent": 10,
           "rangeMi": "Market dependent",
           "zeroToSixty": "Configuration dependent",
           "topSpeed": "Configuration dependent",
           "power": "Dual motor, AWD"
+        },
+        {
+          "name": "Premium All-Wheel Drive",
+          "officialReferencePrice": 97490,
+          "originalPrice": 97490,
+          "price": 87741,
+          "currency": "USD",
+          "discountPercent": 10,
+          "rangeMi": "Market dependent",
+          "zeroToSixty": "Configuration dependent",
+          "topSpeed": "Configuration dependent",
+          "power": "Dual motor, AWD"
+        },
+        {
+          "name": "Cyberbeast",
+          "officialReferencePrice": 114990,
+          "originalPrice": 114990,
+          "price": 103491,
+          "currency": "USD",
+          "discountPercent": 10,
+          "rangeMi": "Market dependent",
+          "zeroToSixty": "Configuration dependent",
+          "topSpeed": "Configuration dependent",
+          "power": "Tri motor, AWD"
         }
       ],
       "gallery": [
@@ -326,7 +384,10 @@ window.TESLA_DATA = {
           "credit": "u/mrlewaynee · CC BY-SA 4.0",
           "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/"
         }
-      ]
+      ],
+      "priceCurrency": "USD",
+      "priceNote": "Illustrative independent offer calculated at 10% below the current Tesla US vehicle price reference. Taxes, delivery, registration and options are not included. Confirm availability and final written quote with support.",
+      "priceSource": "https://www.tesla.com/cybertruck/design"
     },
     {
       "id": "roadster",
@@ -349,12 +410,15 @@ window.TESLA_DATA = {
       "trims": [
         {
           "name": "Roadster",
-          "originalPrice": 0,
-          "price": 0,
+          "originalPrice": null,
+          "price": null,
           "rangeMi": "Historical model",
           "zeroToSixty": "Varies by version",
           "topSpeed": "Varies by version",
-          "power": "Electric rear-wheel drive"
+          "power": "Electric rear-wheel drive",
+          "officialReferencePrice": null,
+          "currency": "USD",
+          "priceLabel": "Request quote"
         }
       ],
       "gallery": [
@@ -382,7 +446,9 @@ window.TESLA_DATA = {
           "credit": "dave_7 · license on file page",
           "licenseUrl": "https://commons.wikimedia.org/wiki/File:Tesla_Roadster_-_interior_(7229828706).jpg"
         }
-      ]
+      ],
+      "priceCurrency": "USD",
+      "priceNote": "Request a quote. No current new-vehicle US price is confirmed for this model on Tesla's current configurator."
     }
   ],
   "ENERGY_PRODUCTS": [
@@ -433,7 +499,7 @@ window.TESLA_DATA = {
       "detail": "Indicative catalogue entry only. This is not confirmation of Tesla-manufactured stock, seller ownership, compatibility, installation, or availability. Request a written quote and verify all specifications before purchase.",
       "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Tesla%20Model%203%20Aero%20Wheel.png",
       "imageAlt": "Model 3 all-weather floor mats — illustrative category photograph",
-      "priceLabel": "Request quote",
+      "priceLabel": "Order request — support will confirm and update the price manually",
       "supplierType": "Third-party accessory; compatibility must be confirmed",
       "gallery": [
         {
@@ -460,7 +526,8 @@ window.TESLA_DATA = {
           "credit": "Real illustrative photograph; attribution and reuse terms on source page",
           "licenseUrl": "https://commons.wikimedia.org"
         }
-      ]
+      ],
+      "pricingMode": "manual_support_quote"
     },
     {
       "id": "catalog-2",
@@ -470,7 +537,7 @@ window.TESLA_DATA = {
       "detail": "Indicative catalogue entry only. This is not confirmation of Tesla-manufactured stock, seller ownership, compatibility, installation, or availability. Request a written quote and verify all specifications before purchase.",
       "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Tesla%20Model%203%20Aero%20Wheel.png",
       "imageAlt": "Model Y all-weather floor mats — illustrative category photograph",
-      "priceLabel": "Request quote",
+      "priceLabel": "Order request — support will confirm and update the price manually",
       "supplierType": "Third-party accessory; compatibility must be confirmed",
       "gallery": [
         {
@@ -497,7 +564,8 @@ window.TESLA_DATA = {
           "credit": "Real illustrative photograph; attribution and reuse terms on source page",
           "licenseUrl": "https://commons.wikimedia.org"
         }
-      ]
+      ],
+      "pricingMode": "manual_support_quote"
     },
     {
       "id": "catalog-3",
@@ -507,7 +575,7 @@ window.TESLA_DATA = {
       "detail": "Indicative catalogue entry only. This is not confirmation of Tesla-manufactured stock, seller ownership, compatibility, installation, or availability. Request a written quote and verify all specifications before purchase.",
       "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Tesla%20Model%203%20Aero%20Wheel.png",
       "imageAlt": "Model S all-weather floor mats — illustrative category photograph",
-      "priceLabel": "Request quote",
+      "priceLabel": "Order request — support will confirm and update the price manually",
       "supplierType": "Third-party accessory; compatibility must be confirmed",
       "gallery": [
         {
@@ -534,7 +602,8 @@ window.TESLA_DATA = {
           "credit": "Real illustrative photograph; attribution and reuse terms on source page",
           "licenseUrl": "https://commons.wikimedia.org"
         }
-      ]
+      ],
+      "pricingMode": "manual_support_quote"
     },
     {
       "id": "catalog-4",
@@ -544,7 +613,7 @@ window.TESLA_DATA = {
       "detail": "Indicative catalogue entry only. This is not confirmation of Tesla-manufactured stock, seller ownership, compatibility, installation, or availability. Request a written quote and verify all specifications before purchase.",
       "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Tesla%20Model%203%20Aero%20Wheel.png",
       "imageAlt": "Model X all-weather floor mats — illustrative category photograph",
-      "priceLabel": "Request quote",
+      "priceLabel": "Order request — support will confirm and update the price manually",
       "supplierType": "Third-party accessory; compatibility must be confirmed",
       "gallery": [
         {
@@ -571,7 +640,8 @@ window.TESLA_DATA = {
           "credit": "Real illustrative photograph; attribution and reuse terms on source page",
           "licenseUrl": "https://commons.wikimedia.org"
         }
-      ]
+      ],
+      "pricingMode": "manual_support_quote"
     },
     {
       "id": "catalog-5",
@@ -581,7 +651,7 @@ window.TESLA_DATA = {
       "detail": "Indicative catalogue entry only. This is not confirmation of Tesla-manufactured stock, seller ownership, compatibility, installation, or availability. Request a written quote and verify all specifications before purchase.",
       "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Tesla%20Model%203%20Aero%20Wheel.png",
       "imageAlt": "Cybertruck all-weather floor mats — illustrative category photograph",
-      "priceLabel": "Request quote",
+      "priceLabel": "Order request — support will confirm and update the price manually",
       "supplierType": "Third-party accessory; compatibility must be confirmed",
       "gallery": [
         {
@@ -608,7 +678,8 @@ window.TESLA_DATA = {
           "credit": "Real illustrative photograph; attribution and reuse terms on source page",
           "licenseUrl": "https://commons.wikimedia.org"
         }
-      ]
+      ],
+      "pricingMode": "manual_support_quote"
     },
     {
       "id": "catalog-6",
@@ -618,7 +689,7 @@ window.TESLA_DATA = {
       "detail": "Indicative catalogue entry only. This is not confirmation of Tesla-manufactured stock, seller ownership, compatibility, installation, or availability. Request a written quote and verify all specifications before purchase.",
       "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Tesla%20Model%203%20Aero%20Wheel.png",
       "imageAlt": "Model 3 trunk liner — illustrative category photograph",
-      "priceLabel": "Request quote",
+      "priceLabel": "Order request — support will confirm and update the price manually",
       "supplierType": "Third-party accessory; compatibility must be confirmed",
       "gallery": [
         {
@@ -645,7 +716,8 @@ window.TESLA_DATA = {
           "credit": "Real illustrative photograph; attribution and reuse terms on source page",
           "licenseUrl": "https://commons.wikimedia.org"
         }
-      ]
+      ],
+      "pricingMode": "manual_support_quote"
     },
     {
       "id": "catalog-7",
@@ -655,7 +727,7 @@ window.TESLA_DATA = {
       "detail": "Indicative catalogue entry only. This is not confirmation of Tesla-manufactured stock, seller ownership, compatibility, installation, or availability. Request a written quote and verify all specifications before purchase.",
       "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Tesla%20Model%203%20Aero%20Wheel.png",
       "imageAlt": "Model Y cargo liner — illustrative category photograph",
-      "priceLabel": "Request quote",
+      "priceLabel": "Order request — support will confirm and update the price manually",
       "supplierType": "Third-party accessory; compatibility must be confirmed",
       "gallery": [
         {
@@ -682,7 +754,8 @@ window.TESLA_DATA = {
           "credit": "Real illustrative photograph; attribution and reuse terms on source page",
           "licenseUrl": "https://commons.wikimedia.org"
         }
-      ]
+      ],
+      "pricingMode": "manual_support_quote"
     },
     {
       "id": "catalog-8",
@@ -692,7 +765,7 @@ window.TESLA_DATA = {
       "detail": "Indicative catalogue entry only. This is not confirmation of Tesla-manufactured stock, seller ownership, compatibility, installation, or availability. Request a written quote and verify all specifications before purchase.",
       "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Tesla%20Model%203%20Aero%20Wheel.png",
       "imageAlt": "Model S cargo liner — illustrative category photograph",
-      "priceLabel": "Request quote",
+      "priceLabel": "Order request — support will confirm and update the price manually",
       "supplierType": "Third-party accessory; compatibility must be confirmed",
       "gallery": [
         {
@@ -719,7 +792,8 @@ window.TESLA_DATA = {
           "credit": "Real illustrative photograph; attribution and reuse terms on source page",
           "licenseUrl": "https://commons.wikimedia.org"
         }
-      ]
+      ],
+      "pricingMode": "manual_support_quote"
     },
     {
       "id": "catalog-9",
@@ -729,7 +803,7 @@ window.TESLA_DATA = {
       "detail": "Indicative catalogue entry only. This is not confirmation of Tesla-manufactured stock, seller ownership, compatibility, installation, or availability. Request a written quote and verify all specifications before purchase.",
       "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Tesla%20Model%203%20Aero%20Wheel.png",
       "imageAlt": "Model X cargo liner — illustrative category photograph",
-      "priceLabel": "Request quote",
+      "priceLabel": "Order request — support will confirm and update the price manually",
       "supplierType": "Third-party accessory; compatibility must be confirmed",
       "gallery": [
         {
@@ -756,7 +830,8 @@ window.TESLA_DATA = {
           "credit": "Real illustrative photograph; attribution and reuse terms on source page",
           "licenseUrl": "https://commons.wikimedia.org"
         }
-      ]
+      ],
+      "pricingMode": "manual_support_quote"
     },
     {
       "id": "catalog-10",
@@ -766,7 +841,7 @@ window.TESLA_DATA = {
       "detail": "Indicative catalogue entry only. This is not confirmation of Tesla-manufactured stock, seller ownership, compatibility, installation, or availability. Request a written quote and verify all specifications before purchase.",
       "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Tesla%20Model%203%20Aero%20Wheel.png",
       "imageAlt": "Cybertruck bed liner — illustrative category photograph",
-      "priceLabel": "Request quote",
+      "priceLabel": "Order request — support will confirm and update the price manually",
       "supplierType": "Third-party accessory; compatibility must be confirmed",
       "gallery": [
         {
@@ -793,7 +868,8 @@ window.TESLA_DATA = {
           "credit": "Real illustrative photograph; attribution and reuse terms on source page",
           "licenseUrl": "https://commons.wikimedia.org"
         }
-      ]
+      ],
+      "pricingMode": "manual_support_quote"
     },
     {
       "id": "catalog-11",
@@ -803,7 +879,7 @@ window.TESLA_DATA = {
       "detail": "Indicative catalogue entry only. This is not confirmation of Tesla-manufactured stock, seller ownership, compatibility, installation, or availability. Request a written quote and verify all specifications before purchase.",
       "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Tesla%20Model%203%20Aero%20Wheel.png",
       "imageAlt": "Model 3 sunshade set — illustrative category photograph",
-      "priceLabel": "Request quote",
+      "priceLabel": "Order request — support will confirm and update the price manually",
       "supplierType": "Third-party accessory; compatibility must be confirmed",
       "gallery": [
         {
@@ -830,7 +906,8 @@ window.TESLA_DATA = {
           "credit": "Real illustrative photograph; attribution and reuse terms on source page",
           "licenseUrl": "https://commons.wikimedia.org"
         }
-      ]
+      ],
+      "pricingMode": "manual_support_quote"
     },
     {
       "id": "catalog-12",
@@ -840,7 +917,7 @@ window.TESLA_DATA = {
       "detail": "Indicative catalogue entry only. This is not confirmation of Tesla-manufactured stock, seller ownership, compatibility, installation, or availability. Request a written quote and verify all specifications before purchase.",
       "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Tesla%20Model%203%20Aero%20Wheel.png",
       "imageAlt": "Model Y panoramic roof sunshade — illustrative category photograph",
-      "priceLabel": "Request quote",
+      "priceLabel": "Order request — support will confirm and update the price manually",
       "supplierType": "Third-party accessory; compatibility must be confirmed",
       "gallery": [
         {
@@ -867,7 +944,8 @@ window.TESLA_DATA = {
           "credit": "Real illustrative photograph; attribution and reuse terms on source page",
           "licenseUrl": "https://commons.wikimedia.org"
         }
-      ]
+      ],
+      "pricingMode": "manual_support_quote"
     },
     {
       "id": "catalog-13",
@@ -877,7 +955,7 @@ window.TESLA_DATA = {
       "detail": "Indicative catalogue entry only. This is not confirmation of Tesla-manufactured stock, seller ownership, compatibility, installation, or availability. Request a written quote and verify all specifications before purchase.",
       "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Tesla%20Model%203%20Aero%20Wheel.png",
       "imageAlt": "Model S roof sunshade — illustrative category photograph",
-      "priceLabel": "Request quote",
+      "priceLabel": "Order request — support will confirm and update the price manually",
       "supplierType": "Third-party accessory; compatibility must be confirmed",
       "gallery": [
         {
@@ -904,7 +982,8 @@ window.TESLA_DATA = {
           "credit": "Real illustrative photograph; attribution and reuse terms on source page",
           "licenseUrl": "https://commons.wikimedia.org"
         }
-      ]
+      ],
+      "pricingMode": "manual_support_quote"
     },
     {
       "id": "catalog-14",
@@ -914,7 +993,7 @@ window.TESLA_DATA = {
       "detail": "Indicative catalogue entry only. This is not confirmation of Tesla-manufactured stock, seller ownership, compatibility, installation, or availability. Request a written quote and verify all specifications before purchase.",
       "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Tesla%20Model%203%20Aero%20Wheel.png",
       "imageAlt": "Model X windshield sunshade — illustrative category photograph",
-      "priceLabel": "Request quote",
+      "priceLabel": "Order request — support will confirm and update the price manually",
       "supplierType": "Third-party accessory; compatibility must be confirmed",
       "gallery": [
         {
@@ -941,7 +1020,8 @@ window.TESLA_DATA = {
           "credit": "Real illustrative photograph; attribution and reuse terms on source page",
           "licenseUrl": "https://commons.wikimedia.org"
         }
-      ]
+      ],
+      "pricingMode": "manual_support_quote"
     },
     {
       "id": "catalog-15",
@@ -951,7 +1031,7 @@ window.TESLA_DATA = {
       "detail": "Indicative catalogue entry only. This is not confirmation of Tesla-manufactured stock, seller ownership, compatibility, installation, or availability. Request a written quote and verify all specifications before purchase.",
       "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Tesla%20Model%203%20Aero%20Wheel.png",
       "imageAlt": "Cybertruck windshield shade — illustrative category photograph",
-      "priceLabel": "Request quote",
+      "priceLabel": "Order request — support will confirm and update the price manually",
       "supplierType": "Third-party accessory; compatibility must be confirmed",
       "gallery": [
         {
@@ -978,7 +1058,8 @@ window.TESLA_DATA = {
           "credit": "Real illustrative photograph; attribution and reuse terms on source page",
           "licenseUrl": "https://commons.wikimedia.org"
         }
-      ]
+      ],
+      "pricingMode": "manual_support_quote"
     },
     {
       "id": "catalog-16",
@@ -988,7 +1069,7 @@ window.TESLA_DATA = {
       "detail": "Indicative catalogue entry only. This is not confirmation of Tesla-manufactured stock, seller ownership, compatibility, installation, or availability. Request a written quote and verify all specifications before purchase.",
       "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Tesla%20Model%203%20Aero%20Wheel.png",
       "imageAlt": "Model 3 mud flaps — illustrative category photograph",
-      "priceLabel": "Request quote",
+      "priceLabel": "Order request — support will confirm and update the price manually",
       "supplierType": "Third-party accessory; compatibility must be confirmed",
       "gallery": [
         {
@@ -1015,7 +1096,8 @@ window.TESLA_DATA = {
           "credit": "Real illustrative photograph; attribution and reuse terms on source page",
           "licenseUrl": "https://commons.wikimedia.org"
         }
-      ]
+      ],
+      "pricingMode": "manual_support_quote"
     },
     {
       "id": "catalog-17",
@@ -1025,7 +1107,7 @@ window.TESLA_DATA = {
       "detail": "Indicative catalogue entry only. This is not confirmation of Tesla-manufactured stock, seller ownership, compatibility, installation, or availability. Request a written quote and verify all specifications before purchase.",
       "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Tesla%20Model%203%20Aero%20Wheel.png",
       "imageAlt": "Model Y mud flaps — illustrative category photograph",
-      "priceLabel": "Request quote",
+      "priceLabel": "Order request — support will confirm and update the price manually",
       "supplierType": "Third-party accessory; compatibility must be confirmed",
       "gallery": [
         {
@@ -1052,7 +1134,8 @@ window.TESLA_DATA = {
           "credit": "Real illustrative photograph; attribution and reuse terms on source page",
           "licenseUrl": "https://commons.wikimedia.org"
         }
-      ]
+      ],
+      "pricingMode": "manual_support_quote"
     },
     {
       "id": "catalog-18",
@@ -1062,7 +1145,7 @@ window.TESLA_DATA = {
       "detail": "Indicative catalogue entry only. This is not confirmation of Tesla-manufactured stock, seller ownership, compatibility, installation, or availability. Request a written quote and verify all specifications before purchase.",
       "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Tesla%20Model%203%20Aero%20Wheel.png",
       "imageAlt": "Model S mud flaps — illustrative category photograph",
-      "priceLabel": "Request quote",
+      "priceLabel": "Order request — support will confirm and update the price manually",
       "supplierType": "Third-party accessory; compatibility must be confirmed",
       "gallery": [
         {
@@ -1089,7 +1172,8 @@ window.TESLA_DATA = {
           "credit": "Real illustrative photograph; attribution and reuse terms on source page",
           "licenseUrl": "https://commons.wikimedia.org"
         }
-      ]
+      ],
+      "pricingMode": "manual_support_quote"
     },
     {
       "id": "catalog-19",
@@ -1099,7 +1183,7 @@ window.TESLA_DATA = {
       "detail": "Indicative catalogue entry only. This is not confirmation of Tesla-manufactured stock, seller ownership, compatibility, installation, or availability. Request a written quote and verify all specifications before purchase.",
       "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Tesla%20Model%203%20Aero%20Wheel.png",
       "imageAlt": "Model X mud flaps — illustrative category photograph",
-      "priceLabel": "Request quote",
+      "priceLabel": "Order request — support will confirm and update the price manually",
       "supplierType": "Third-party accessory; compatibility must be confirmed",
       "gallery": [
         {
@@ -1126,7 +1210,8 @@ window.TESLA_DATA = {
           "credit": "Real illustrative photograph; attribution and reuse terms on source page",
           "licenseUrl": "https://commons.wikimedia.org"
         }
-      ]
+      ],
+      "pricingMode": "manual_support_quote"
     },
     {
       "id": "catalog-20",
@@ -1136,7 +1221,7 @@ window.TESLA_DATA = {
       "detail": "Indicative catalogue entry only. This is not confirmation of Tesla-manufactured stock, seller ownership, compatibility, installation, or availability. Request a written quote and verify all specifications before purchase.",
       "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Tesla%20Model%203%20Aero%20Wheel.png",
       "imageAlt": "Cybertruck mud flaps — illustrative category photograph",
-      "priceLabel": "Request quote",
+      "priceLabel": "Order request — support will confirm and update the price manually",
       "supplierType": "Third-party accessory; compatibility must be confirmed",
       "gallery": [
         {
@@ -1163,7 +1248,8 @@ window.TESLA_DATA = {
           "credit": "Real illustrative photograph; attribution and reuse terms on source page",
           "licenseUrl": "https://commons.wikimedia.org"
         }
-      ]
+      ],
+      "pricingMode": "manual_support_quote"
     },
     {
       "id": "catalog-21",
@@ -1173,7 +1259,7 @@ window.TESLA_DATA = {
       "detail": "Indicative catalogue entry only. This is not confirmation of Tesla-manufactured stock, seller ownership, compatibility, installation, or availability. Request a written quote and verify all specifications before purchase.",
       "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Tesla%20Model%203%20Aero%20Wheel.png",
       "imageAlt": "Model 3 console organizer — illustrative category photograph",
-      "priceLabel": "Request quote",
+      "priceLabel": "Order request — support will confirm and update the price manually",
       "supplierType": "Third-party accessory; compatibility must be confirmed",
       "gallery": [
         {
@@ -1200,7 +1286,8 @@ window.TESLA_DATA = {
           "credit": "Real illustrative photograph; attribution and reuse terms on source page",
           "licenseUrl": "https://commons.wikimedia.org"
         }
-      ]
+      ],
+      "pricingMode": "manual_support_quote"
     },
     {
       "id": "catalog-22",
@@ -1210,7 +1297,7 @@ window.TESLA_DATA = {
       "detail": "Indicative catalogue entry only. This is not confirmation of Tesla-manufactured stock, seller ownership, compatibility, installation, or availability. Request a written quote and verify all specifications before purchase.",
       "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Tesla%20Model%203%20Aero%20Wheel.png",
       "imageAlt": "Model Y console organizer — illustrative category photograph",
-      "priceLabel": "Request quote",
+      "priceLabel": "Order request — support will confirm and update the price manually",
       "supplierType": "Third-party accessory; compatibility must be confirmed",
       "gallery": [
         {
@@ -1237,7 +1324,8 @@ window.TESLA_DATA = {
           "credit": "Real illustrative photograph; attribution and reuse terms on source page",
           "licenseUrl": "https://commons.wikimedia.org"
         }
-      ]
+      ],
+      "pricingMode": "manual_support_quote"
     },
     {
       "id": "catalog-23",
@@ -1247,7 +1335,7 @@ window.TESLA_DATA = {
       "detail": "Indicative catalogue entry only. This is not confirmation of Tesla-manufactured stock, seller ownership, compatibility, installation, or availability. Request a written quote and verify all specifications before purchase.",
       "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Tesla%20Model%203%20Aero%20Wheel.png",
       "imageAlt": "Model S console organizer — illustrative category photograph",
-      "priceLabel": "Request quote",
+      "priceLabel": "Order request — support will confirm and update the price manually",
       "supplierType": "Third-party accessory; compatibility must be confirmed",
       "gallery": [
         {
@@ -1274,7 +1362,8 @@ window.TESLA_DATA = {
           "credit": "Real illustrative photograph; attribution and reuse terms on source page",
           "licenseUrl": "https://commons.wikimedia.org"
         }
-      ]
+      ],
+      "pricingMode": "manual_support_quote"
     },
     {
       "id": "catalog-24",
@@ -1284,7 +1373,7 @@ window.TESLA_DATA = {
       "detail": "Indicative catalogue entry only. This is not confirmation of Tesla-manufactured stock, seller ownership, compatibility, installation, or availability. Request a written quote and verify all specifications before purchase.",
       "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Tesla%20Model%203%20Aero%20Wheel.png",
       "imageAlt": "Model X console organizer — illustrative category photograph",
-      "priceLabel": "Request quote",
+      "priceLabel": "Order request — support will confirm and update the price manually",
       "supplierType": "Third-party accessory; compatibility must be confirmed",
       "gallery": [
         {
@@ -1311,7 +1400,8 @@ window.TESLA_DATA = {
           "credit": "Real illustrative photograph; attribution and reuse terms on source page",
           "licenseUrl": "https://commons.wikimedia.org"
         }
-      ]
+      ],
+      "pricingMode": "manual_support_quote"
     },
     {
       "id": "catalog-25",
@@ -1321,7 +1411,7 @@ window.TESLA_DATA = {
       "detail": "Indicative catalogue entry only. This is not confirmation of Tesla-manufactured stock, seller ownership, compatibility, installation, or availability. Request a written quote and verify all specifications before purchase.",
       "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Tesla%20Model%203%20Aero%20Wheel.png",
       "imageAlt": "Cybertruck center console organizer — illustrative category photograph",
-      "priceLabel": "Request quote",
+      "priceLabel": "Order request — support will confirm and update the price manually",
       "supplierType": "Third-party accessory; compatibility must be confirmed",
       "gallery": [
         {
@@ -1348,7 +1438,8 @@ window.TESLA_DATA = {
           "credit": "Real illustrative photograph; attribution and reuse terms on source page",
           "licenseUrl": "https://commons.wikimedia.org"
         }
-      ]
+      ],
+      "pricingMode": "manual_support_quote"
     },
     {
       "id": "catalog-26",
@@ -1358,7 +1449,7 @@ window.TESLA_DATA = {
       "detail": "Indicative catalogue entry only. This is not confirmation of Tesla-manufactured stock, seller ownership, compatibility, installation, or availability. Request a written quote and verify all specifications before purchase.",
       "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Tesla%20Model%203%20Aero%20Wheel.png",
       "imageAlt": "Model 3 seat-back protectors — illustrative category photograph",
-      "priceLabel": "Request quote",
+      "priceLabel": "Order request — support will confirm and update the price manually",
       "supplierType": "Third-party accessory; compatibility must be confirmed",
       "gallery": [
         {
@@ -1385,7 +1476,8 @@ window.TESLA_DATA = {
           "credit": "Real illustrative photograph; attribution and reuse terms on source page",
           "licenseUrl": "https://commons.wikimedia.org"
         }
-      ]
+      ],
+      "pricingMode": "manual_support_quote"
     },
     {
       "id": "catalog-27",
@@ -1395,7 +1487,7 @@ window.TESLA_DATA = {
       "detail": "Indicative catalogue entry only. This is not confirmation of Tesla-manufactured stock, seller ownership, compatibility, installation, or availability. Request a written quote and verify all specifications before purchase.",
       "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Tesla%20Model%203%20Aero%20Wheel.png",
       "imageAlt": "Model Y seat-back protectors — illustrative category photograph",
-      "priceLabel": "Request quote",
+      "priceLabel": "Order request — support will confirm and update the price manually",
       "supplierType": "Third-party accessory; compatibility must be confirmed",
       "gallery": [
         {
@@ -1422,7 +1514,8 @@ window.TESLA_DATA = {
           "credit": "Real illustrative photograph; attribution and reuse terms on source page",
           "licenseUrl": "https://commons.wikimedia.org"
         }
-      ]
+      ],
+      "pricingMode": "manual_support_quote"
     },
     {
       "id": "catalog-28",
@@ -1432,7 +1525,7 @@ window.TESLA_DATA = {
       "detail": "Indicative catalogue entry only. This is not confirmation of Tesla-manufactured stock, seller ownership, compatibility, installation, or availability. Request a written quote and verify all specifications before purchase.",
       "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Tesla%20Model%203%20Aero%20Wheel.png",
       "imageAlt": "Model S seat-back protectors — illustrative category photograph",
-      "priceLabel": "Request quote",
+      "priceLabel": "Order request — support will confirm and update the price manually",
       "supplierType": "Third-party accessory; compatibility must be confirmed",
       "gallery": [
         {
@@ -1459,7 +1552,8 @@ window.TESLA_DATA = {
           "credit": "Real illustrative photograph; attribution and reuse terms on source page",
           "licenseUrl": "https://commons.wikimedia.org"
         }
-      ]
+      ],
+      "pricingMode": "manual_support_quote"
     },
     {
       "id": "catalog-29",
@@ -1469,7 +1563,7 @@ window.TESLA_DATA = {
       "detail": "Indicative catalogue entry only. This is not confirmation of Tesla-manufactured stock, seller ownership, compatibility, installation, or availability. Request a written quote and verify all specifications before purchase.",
       "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Tesla%20Model%203%20Aero%20Wheel.png",
       "imageAlt": "Model X seat-back protectors — illustrative category photograph",
-      "priceLabel": "Request quote",
+      "priceLabel": "Order request — support will confirm and update the price manually",
       "supplierType": "Third-party accessory; compatibility must be confirmed",
       "gallery": [
         {
@@ -1496,7 +1590,8 @@ window.TESLA_DATA = {
           "credit": "Real illustrative photograph; attribution and reuse terms on source page",
           "licenseUrl": "https://commons.wikimedia.org"
         }
-      ]
+      ],
+      "pricingMode": "manual_support_quote"
     },
     {
       "id": "catalog-30",
@@ -1506,7 +1601,7 @@ window.TESLA_DATA = {
       "detail": "Indicative catalogue entry only. This is not confirmation of Tesla-manufactured stock, seller ownership, compatibility, installation, or availability. Request a written quote and verify all specifications before purchase.",
       "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Tesla%20Model%203%20Aero%20Wheel.png",
       "imageAlt": "Cybertruck seat-back protectors — illustrative category photograph",
-      "priceLabel": "Request quote",
+      "priceLabel": "Order request — support will confirm and update the price manually",
       "supplierType": "Third-party accessory; compatibility must be confirmed",
       "gallery": [
         {
@@ -1533,7 +1628,8 @@ window.TESLA_DATA = {
           "credit": "Real illustrative photograph; attribution and reuse terms on source page",
           "licenseUrl": "https://commons.wikimedia.org"
         }
-      ]
+      ],
+      "pricingMode": "manual_support_quote"
     },
     {
       "id": "catalog-31",
@@ -1543,7 +1639,7 @@ window.TESLA_DATA = {
       "detail": "Indicative catalogue entry only. This is not confirmation of Tesla-manufactured stock, seller ownership, compatibility, installation, or availability. Request a written quote and verify all specifications before purchase.",
       "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Tesla%20Model%203%20Aero%20Wheel.png",
       "imageAlt": "Model 3 door-sill guards — illustrative category photograph",
-      "priceLabel": "Request quote",
+      "priceLabel": "Order request — support will confirm and update the price manually",
       "supplierType": "Third-party accessory; compatibility must be confirmed",
       "gallery": [
         {
@@ -1570,7 +1666,8 @@ window.TESLA_DATA = {
           "credit": "Real illustrative photograph; attribution and reuse terms on source page",
           "licenseUrl": "https://commons.wikimedia.org"
         }
-      ]
+      ],
+      "pricingMode": "manual_support_quote"
     },
     {
       "id": "catalog-32",
@@ -1580,7 +1677,7 @@ window.TESLA_DATA = {
       "detail": "Indicative catalogue entry only. This is not confirmation of Tesla-manufactured stock, seller ownership, compatibility, installation, or availability. Request a written quote and verify all specifications before purchase.",
       "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Tesla%20Model%203%20Aero%20Wheel.png",
       "imageAlt": "Model Y door-sill guards — illustrative category photograph",
-      "priceLabel": "Request quote",
+      "priceLabel": "Order request — support will confirm and update the price manually",
       "supplierType": "Third-party accessory; compatibility must be confirmed",
       "gallery": [
         {
@@ -1607,7 +1704,8 @@ window.TESLA_DATA = {
           "credit": "Real illustrative photograph; attribution and reuse terms on source page",
           "licenseUrl": "https://commons.wikimedia.org"
         }
-      ]
+      ],
+      "pricingMode": "manual_support_quote"
     },
     {
       "id": "catalog-33",
@@ -1617,7 +1715,7 @@ window.TESLA_DATA = {
       "detail": "Indicative catalogue entry only. This is not confirmation of Tesla-manufactured stock, seller ownership, compatibility, installation, or availability. Request a written quote and verify all specifications before purchase.",
       "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Tesla%20Model%203%20Aero%20Wheel.png",
       "imageAlt": "Model S door-sill guards — illustrative category photograph",
-      "priceLabel": "Request quote",
+      "priceLabel": "Order request — support will confirm and update the price manually",
       "supplierType": "Third-party accessory; compatibility must be confirmed",
       "gallery": [
         {
@@ -1644,7 +1742,8 @@ window.TESLA_DATA = {
           "credit": "Real illustrative photograph; attribution and reuse terms on source page",
           "licenseUrl": "https://commons.wikimedia.org"
         }
-      ]
+      ],
+      "pricingMode": "manual_support_quote"
     },
     {
       "id": "catalog-34",
@@ -1654,7 +1753,7 @@ window.TESLA_DATA = {
       "detail": "Indicative catalogue entry only. This is not confirmation of Tesla-manufactured stock, seller ownership, compatibility, installation, or availability. Request a written quote and verify all specifications before purchase.",
       "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Tesla%20Model%203%20Aero%20Wheel.png",
       "imageAlt": "Model X door-sill guards — illustrative category photograph",
-      "priceLabel": "Request quote",
+      "priceLabel": "Order request — support will confirm and update the price manually",
       "supplierType": "Third-party accessory; compatibility must be confirmed",
       "gallery": [
         {
@@ -1681,7 +1780,8 @@ window.TESLA_DATA = {
           "credit": "Real illustrative photograph; attribution and reuse terms on source page",
           "licenseUrl": "https://commons.wikimedia.org"
         }
-      ]
+      ],
+      "pricingMode": "manual_support_quote"
     },
     {
       "id": "catalog-35",
@@ -1691,7 +1791,7 @@ window.TESLA_DATA = {
       "detail": "Indicative catalogue entry only. This is not confirmation of Tesla-manufactured stock, seller ownership, compatibility, installation, or availability. Request a written quote and verify all specifications before purchase.",
       "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Tesla%20Model%203%20Aero%20Wheel.png",
       "imageAlt": "Cybertruck door-sill guards — illustrative category photograph",
-      "priceLabel": "Request quote",
+      "priceLabel": "Order request — support will confirm and update the price manually",
       "supplierType": "Third-party accessory; compatibility must be confirmed",
       "gallery": [
         {
@@ -1718,7 +1818,8 @@ window.TESLA_DATA = {
           "credit": "Real illustrative photograph; attribution and reuse terms on source page",
           "licenseUrl": "https://commons.wikimedia.org"
         }
-      ]
+      ],
+      "pricingMode": "manual_support_quote"
     },
     {
       "id": "catalog-36",
@@ -1728,7 +1829,7 @@ window.TESLA_DATA = {
       "detail": "Indicative catalogue entry only. This is not confirmation of Tesla-manufactured stock, seller ownership, compatibility, installation, or availability. Request a written quote and verify all specifications before purchase.",
       "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Tesla%20Model%203%20Aero%20Wheel.png",
       "imageAlt": "Model 3 cargo hooks — illustrative category photograph",
-      "priceLabel": "Request quote",
+      "priceLabel": "Order request — support will confirm and update the price manually",
       "supplierType": "Third-party accessory; compatibility must be confirmed",
       "gallery": [
         {
@@ -1755,7 +1856,8 @@ window.TESLA_DATA = {
           "credit": "Real illustrative photograph; attribution and reuse terms on source page",
           "licenseUrl": "https://commons.wikimedia.org"
         }
-      ]
+      ],
+      "pricingMode": "manual_support_quote"
     },
     {
       "id": "catalog-37",
@@ -1765,7 +1867,7 @@ window.TESLA_DATA = {
       "detail": "Indicative catalogue entry only. This is not confirmation of Tesla-manufactured stock, seller ownership, compatibility, installation, or availability. Request a written quote and verify all specifications before purchase.",
       "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Tesla%20Model%203%20Aero%20Wheel.png",
       "imageAlt": "Model Y cargo hooks — illustrative category photograph",
-      "priceLabel": "Request quote",
+      "priceLabel": "Order request — support will confirm and update the price manually",
       "supplierType": "Third-party accessory; compatibility must be confirmed",
       "gallery": [
         {
@@ -1792,7 +1894,8 @@ window.TESLA_DATA = {
           "credit": "Real illustrative photograph; attribution and reuse terms on source page",
           "licenseUrl": "https://commons.wikimedia.org"
         }
-      ]
+      ],
+      "pricingMode": "manual_support_quote"
     },
     {
       "id": "catalog-38",
@@ -1802,7 +1905,7 @@ window.TESLA_DATA = {
       "detail": "Indicative catalogue entry only. This is not confirmation of Tesla-manufactured stock, seller ownership, compatibility, installation, or availability. Request a written quote and verify all specifications before purchase.",
       "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Tesla%20Model%203%20Aero%20Wheel.png",
       "imageAlt": "Model S cargo organizers — illustrative category photograph",
-      "priceLabel": "Request quote",
+      "priceLabel": "Order request — support will confirm and update the price manually",
       "supplierType": "Third-party accessory; compatibility must be confirmed",
       "gallery": [
         {
@@ -1829,7 +1932,8 @@ window.TESLA_DATA = {
           "credit": "Real illustrative photograph; attribution and reuse terms on source page",
           "licenseUrl": "https://commons.wikimedia.org"
         }
-      ]
+      ],
+      "pricingMode": "manual_support_quote"
     },
     {
       "id": "catalog-39",
@@ -1839,7 +1943,7 @@ window.TESLA_DATA = {
       "detail": "Indicative catalogue entry only. This is not confirmation of Tesla-manufactured stock, seller ownership, compatibility, installation, or availability. Request a written quote and verify all specifications before purchase.",
       "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Tesla%20Model%203%20Aero%20Wheel.png",
       "imageAlt": "Model X cargo organizers — illustrative category photograph",
-      "priceLabel": "Request quote",
+      "priceLabel": "Order request — support will confirm and update the price manually",
       "supplierType": "Third-party accessory; compatibility must be confirmed",
       "gallery": [
         {
@@ -1866,7 +1970,8 @@ window.TESLA_DATA = {
           "credit": "Real illustrative photograph; attribution and reuse terms on source page",
           "licenseUrl": "https://commons.wikimedia.org"
         }
-      ]
+      ],
+      "pricingMode": "manual_support_quote"
     },
     {
       "id": "catalog-40",
@@ -1876,7 +1981,7 @@ window.TESLA_DATA = {
       "detail": "Indicative catalogue entry only. This is not confirmation of Tesla-manufactured stock, seller ownership, compatibility, installation, or availability. Request a written quote and verify all specifications before purchase.",
       "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Tesla%20Model%203%20Aero%20Wheel.png",
       "imageAlt": "Cybertruck bed storage divider — illustrative category photograph",
-      "priceLabel": "Request quote",
+      "priceLabel": "Order request — support will confirm and update the price manually",
       "supplierType": "Third-party accessory; compatibility must be confirmed",
       "gallery": [
         {
@@ -1903,7 +2008,8 @@ window.TESLA_DATA = {
           "credit": "Real illustrative photograph; attribution and reuse terms on source page",
           "licenseUrl": "https://commons.wikimedia.org"
         }
-      ]
+      ],
+      "pricingMode": "manual_support_quote"
     },
     {
       "id": "catalog-41",
@@ -1913,7 +2019,7 @@ window.TESLA_DATA = {
       "detail": "Indicative catalogue entry only. This is not confirmation of Tesla-manufactured stock, seller ownership, compatibility, installation, or availability. Request a written quote and verify all specifications before purchase.",
       "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Tesla-type-2-supercharger-outlet-1008.jpg",
       "imageAlt": "Universal home charging cable — illustrative category photograph",
-      "priceLabel": "Request quote",
+      "priceLabel": "Order request — support will confirm and update the price manually",
       "supplierType": "Independent enquiry / service listing",
       "gallery": [
         {
@@ -1940,7 +2046,8 @@ window.TESLA_DATA = {
           "credit": "Real illustrative photograph; attribution and reuse terms on source page",
           "licenseUrl": "https://commons.wikimedia.org"
         }
-      ]
+      ],
+      "pricingMode": "manual_support_quote"
     },
     {
       "id": "catalog-42",
@@ -1950,7 +2057,7 @@ window.TESLA_DATA = {
       "detail": "Indicative catalogue entry only. This is not confirmation of Tesla-manufactured stock, seller ownership, compatibility, installation, or availability. Request a written quote and verify all specifications before purchase.",
       "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Tesla-type-2-supercharger-outlet-1008.jpg",
       "imageAlt": "Wall connector installation assessment — illustrative category photograph",
-      "priceLabel": "Request quote",
+      "priceLabel": "Order request — support will confirm and update the price manually",
       "supplierType": "Independent enquiry / service listing",
       "gallery": [
         {
@@ -1977,7 +2084,8 @@ window.TESLA_DATA = {
           "credit": "Real illustrative photograph; attribution and reuse terms on source page",
           "licenseUrl": "https://commons.wikimedia.org"
         }
-      ]
+      ],
+      "pricingMode": "manual_support_quote"
     },
     {
       "id": "catalog-43",
@@ -1987,7 +2095,7 @@ window.TESLA_DATA = {
       "detail": "Indicative catalogue entry only. This is not confirmation of Tesla-manufactured stock, seller ownership, compatibility, installation, or availability. Request a written quote and verify all specifications before purchase.",
       "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Tesla-type-2-supercharger-outlet-1008.jpg",
       "imageAlt": "Mobile connector travel kit — illustrative category photograph",
-      "priceLabel": "Request quote",
+      "priceLabel": "Order request — support will confirm and update the price manually",
       "supplierType": "Independent enquiry / service listing",
       "gallery": [
         {
@@ -2014,7 +2122,8 @@ window.TESLA_DATA = {
           "credit": "Real illustrative photograph; attribution and reuse terms on source page",
           "licenseUrl": "https://commons.wikimedia.org"
         }
-      ]
+      ],
+      "pricingMode": "manual_support_quote"
     },
     {
       "id": "catalog-44",
@@ -2024,7 +2133,7 @@ window.TESLA_DATA = {
       "detail": "Indicative catalogue entry only. This is not confirmation of Tesla-manufactured stock, seller ownership, compatibility, installation, or availability. Request a written quote and verify all specifications before purchase.",
       "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Tesla-type-2-supercharger-outlet-1008.jpg",
       "imageAlt": "NEMA outlet adapter set — illustrative category photograph",
-      "priceLabel": "Request quote",
+      "priceLabel": "Order request — support will confirm and update the price manually",
       "supplierType": "Independent enquiry / service listing",
       "gallery": [
         {
@@ -2051,7 +2160,8 @@ window.TESLA_DATA = {
           "credit": "Real illustrative photograph; attribution and reuse terms on source page",
           "licenseUrl": "https://commons.wikimedia.org"
         }
-      ]
+      ],
+      "pricingMode": "manual_support_quote"
     },
     {
       "id": "catalog-45",
@@ -2061,7 +2171,7 @@ window.TESLA_DATA = {
       "detail": "Indicative catalogue entry only. This is not confirmation of Tesla-manufactured stock, seller ownership, compatibility, installation, or availability. Request a written quote and verify all specifications before purchase.",
       "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Tesla-type-2-supercharger-outlet-1008.jpg",
       "imageAlt": "J1772 charging adapter — illustrative category photograph",
-      "priceLabel": "Request quote",
+      "priceLabel": "Order request — support will confirm and update the price manually",
       "supplierType": "Independent enquiry / service listing",
       "gallery": [
         {
@@ -2088,7 +2198,8 @@ window.TESLA_DATA = {
           "credit": "Real illustrative photograph; attribution and reuse terms on source page",
           "licenseUrl": "https://commons.wikimedia.org"
         }
-      ]
+      ],
+      "pricingMode": "manual_support_quote"
     },
     {
       "id": "catalog-46",
@@ -2098,7 +2209,7 @@ window.TESLA_DATA = {
       "detail": "Indicative catalogue entry only. This is not confirmation of Tesla-manufactured stock, seller ownership, compatibility, installation, or availability. Request a written quote and verify all specifications before purchase.",
       "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Tesla-type-2-supercharger-outlet-1008.jpg",
       "imageAlt": "CCS charging adapter compatibility check — illustrative category photograph",
-      "priceLabel": "Request quote",
+      "priceLabel": "Order request — support will confirm and update the price manually",
       "supplierType": "Independent enquiry / service listing",
       "gallery": [
         {
@@ -2125,7 +2236,8 @@ window.TESLA_DATA = {
           "credit": "Real illustrative photograph; attribution and reuse terms on source page",
           "licenseUrl": "https://commons.wikimedia.org"
         }
-      ]
+      ],
+      "pricingMode": "manual_support_quote"
     },
     {
       "id": "catalog-47",
@@ -2135,7 +2247,7 @@ window.TESLA_DATA = {
       "detail": "Indicative catalogue entry only. This is not confirmation of Tesla-manufactured stock, seller ownership, compatibility, installation, or availability. Request a written quote and verify all specifications before purchase.",
       "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Tesla-type-2-supercharger-outlet-1008.jpg",
       "imageAlt": "Charging cable storage bag — illustrative category photograph",
-      "priceLabel": "Request quote",
+      "priceLabel": "Order request — support will confirm and update the price manually",
       "supplierType": "Independent enquiry / service listing",
       "gallery": [
         {
@@ -2162,7 +2274,8 @@ window.TESLA_DATA = {
           "credit": "Real illustrative photograph; attribution and reuse terms on source page",
           "licenseUrl": "https://commons.wikimedia.org"
         }
-      ]
+      ],
+      "pricingMode": "manual_support_quote"
     },
     {
       "id": "catalog-48",
@@ -2172,7 +2285,7 @@ window.TESLA_DATA = {
       "detail": "Indicative catalogue entry only. This is not confirmation of Tesla-manufactured stock, seller ownership, compatibility, installation, or availability. Request a written quote and verify all specifications before purchase.",
       "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Tesla-type-2-supercharger-outlet-1008.jpg",
       "imageAlt": "Charging cable wall holster — illustrative category photograph",
-      "priceLabel": "Request quote",
+      "priceLabel": "Order request — support will confirm and update the price manually",
       "supplierType": "Independent enquiry / service listing",
       "gallery": [
         {
@@ -2199,7 +2312,8 @@ window.TESLA_DATA = {
           "credit": "Real illustrative photograph; attribution and reuse terms on source page",
           "licenseUrl": "https://commons.wikimedia.org"
         }
-      ]
+      ],
+      "pricingMode": "manual_support_quote"
     },
     {
       "id": "catalog-49",
@@ -2209,7 +2323,7 @@ window.TESLA_DATA = {
       "detail": "Indicative catalogue entry only. This is not confirmation of Tesla-manufactured stock, seller ownership, compatibility, installation, or availability. Request a written quote and verify all specifications before purchase.",
       "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Tesla-type-2-supercharger-outlet-1008.jpg",
       "imageAlt": "Weatherproof charging cable cover — illustrative category photograph",
-      "priceLabel": "Request quote",
+      "priceLabel": "Order request — support will confirm and update the price manually",
       "supplierType": "Independent enquiry / service listing",
       "gallery": [
         {
@@ -2236,7 +2350,8 @@ window.TESLA_DATA = {
           "credit": "Real illustrative photograph; attribution and reuse terms on source page",
           "licenseUrl": "https://commons.wikimedia.org"
         }
-      ]
+      ],
+      "pricingMode": "manual_support_quote"
     },
     {
       "id": "catalog-50",
@@ -2246,7 +2361,7 @@ window.TESLA_DATA = {
       "detail": "Indicative catalogue entry only. This is not confirmation of Tesla-manufactured stock, seller ownership, compatibility, installation, or availability. Request a written quote and verify all specifications before purchase.",
       "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Tesla-type-2-supercharger-outlet-1008.jpg",
       "imageAlt": "Outdoor charging pedestal — illustrative category photograph",
-      "priceLabel": "Request quote",
+      "priceLabel": "Order request — support will confirm and update the price manually",
       "supplierType": "Independent enquiry / service listing",
       "gallery": [
         {
@@ -2273,7 +2388,8 @@ window.TESLA_DATA = {
           "credit": "Real illustrative photograph; attribution and reuse terms on source page",
           "licenseUrl": "https://commons.wikimedia.org"
         }
-      ]
+      ],
+      "pricingMode": "manual_support_quote"
     },
     {
       "id": "catalog-51",
@@ -2283,7 +2399,7 @@ window.TESLA_DATA = {
       "detail": "Indicative catalogue entry only. This is not confirmation of Tesla-manufactured stock, seller ownership, compatibility, installation, or availability. Request a written quote and verify all specifications before purchase.",
       "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Tesla-type-2-supercharger-outlet-1008.jpg",
       "imageAlt": "Single-port home charging station — illustrative category photograph",
-      "priceLabel": "Request quote",
+      "priceLabel": "Order request — support will confirm and update the price manually",
       "supplierType": "Independent enquiry / service listing",
       "gallery": [
         {
@@ -2310,7 +2426,8 @@ window.TESLA_DATA = {
           "credit": "Real illustrative photograph; attribution and reuse terms on source page",
           "licenseUrl": "https://commons.wikimedia.org"
         }
-      ]
+      ],
+      "pricingMode": "manual_support_quote"
     },
     {
       "id": "catalog-52",
@@ -2320,7 +2437,7 @@ window.TESLA_DATA = {
       "detail": "Indicative catalogue entry only. This is not confirmation of Tesla-manufactured stock, seller ownership, compatibility, installation, or availability. Request a written quote and verify all specifications before purchase.",
       "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Tesla-type-2-supercharger-outlet-1008.jpg",
       "imageAlt": "Dual-port charging station assessment — illustrative category photograph",
-      "priceLabel": "Request quote",
+      "priceLabel": "Order request — support will confirm and update the price manually",
       "supplierType": "Independent enquiry / service listing",
       "gallery": [
         {
@@ -2347,7 +2464,8 @@ window.TESLA_DATA = {
           "credit": "Real illustrative photograph; attribution and reuse terms on source page",
           "licenseUrl": "https://commons.wikimedia.org"
         }
-      ]
+      ],
+      "pricingMode": "manual_support_quote"
     },
     {
       "id": "catalog-53",
@@ -2357,7 +2475,7 @@ window.TESLA_DATA = {
       "detail": "Indicative catalogue entry only. This is not confirmation of Tesla-manufactured stock, seller ownership, compatibility, installation, or availability. Request a written quote and verify all specifications before purchase.",
       "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Tesla-type-2-supercharger-outlet-1008.jpg",
       "imageAlt": "Garage cable management rail — illustrative category photograph",
-      "priceLabel": "Request quote",
+      "priceLabel": "Order request — support will confirm and update the price manually",
       "supplierType": "Independent enquiry / service listing",
       "gallery": [
         {
@@ -2384,7 +2502,8 @@ window.TESLA_DATA = {
           "credit": "Real illustrative photograph; attribution and reuse terms on source page",
           "licenseUrl": "https://commons.wikimedia.org"
         }
-      ]
+      ],
+      "pricingMode": "manual_support_quote"
     },
     {
       "id": "catalog-54",
@@ -2394,7 +2513,7 @@ window.TESLA_DATA = {
       "detail": "Indicative catalogue entry only. This is not confirmation of Tesla-manufactured stock, seller ownership, compatibility, installation, or availability. Request a written quote and verify all specifications before purchase.",
       "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Tesla-type-2-supercharger-outlet-1008.jpg",
       "imageAlt": "Charging station bollard — illustrative category photograph",
-      "priceLabel": "Request quote",
+      "priceLabel": "Order request — support will confirm and update the price manually",
       "supplierType": "Independent enquiry / service listing",
       "gallery": [
         {
@@ -2421,7 +2540,8 @@ window.TESLA_DATA = {
           "credit": "Real illustrative photograph; attribution and reuse terms on source page",
           "licenseUrl": "https://commons.wikimedia.org"
         }
-      ]
+      ],
+      "pricingMode": "manual_support_quote"
     },
     {
       "id": "catalog-55",
@@ -2431,7 +2551,7 @@ window.TESLA_DATA = {
       "detail": "Indicative catalogue entry only. This is not confirmation of Tesla-manufactured stock, seller ownership, compatibility, installation, or availability. Request a written quote and verify all specifications before purchase.",
       "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Tesla-type-2-supercharger-outlet-1008.jpg",
       "imageAlt": "Charging station protective cover — illustrative category photograph",
-      "priceLabel": "Request quote",
+      "priceLabel": "Order request — support will confirm and update the price manually",
       "supplierType": "Independent enquiry / service listing",
       "gallery": [
         {
@@ -2458,7 +2578,8 @@ window.TESLA_DATA = {
           "credit": "Real illustrative photograph; attribution and reuse terms on source page",
           "licenseUrl": "https://commons.wikimedia.org"
         }
-      ]
+      ],
+      "pricingMode": "manual_support_quote"
     },
     {
       "id": "catalog-56",
@@ -2468,7 +2589,7 @@ window.TESLA_DATA = {
       "detail": "Indicative catalogue entry only. This is not confirmation of Tesla-manufactured stock, seller ownership, compatibility, installation, or availability. Request a written quote and verify all specifications before purchase.",
       "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Tesla-type-2-supercharger-outlet-1008.jpg",
       "imageAlt": "Portable EV charging case — illustrative category photograph",
-      "priceLabel": "Request quote",
+      "priceLabel": "Order request — support will confirm and update the price manually",
       "supplierType": "Independent enquiry / service listing",
       "gallery": [
         {
@@ -2495,7 +2616,8 @@ window.TESLA_DATA = {
           "credit": "Real illustrative photograph; attribution and reuse terms on source page",
           "licenseUrl": "https://commons.wikimedia.org"
         }
-      ]
+      ],
+      "pricingMode": "manual_support_quote"
     },
     {
       "id": "catalog-57",
@@ -2505,7 +2627,7 @@ window.TESLA_DATA = {
       "detail": "Indicative catalogue entry only. This is not confirmation of Tesla-manufactured stock, seller ownership, compatibility, installation, or availability. Request a written quote and verify all specifications before purchase.",
       "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Tesla-type-2-supercharger-outlet-1008.jpg",
       "imageAlt": "EV charging extension cable assessment — illustrative category photograph",
-      "priceLabel": "Request quote",
+      "priceLabel": "Order request — support will confirm and update the price manually",
       "supplierType": "Independent enquiry / service listing",
       "gallery": [
         {
@@ -2532,7 +2654,8 @@ window.TESLA_DATA = {
           "credit": "Real illustrative photograph; attribution and reuse terms on source page",
           "licenseUrl": "https://commons.wikimedia.org"
         }
-      ]
+      ],
+      "pricingMode": "manual_support_quote"
     },
     {
       "id": "catalog-58",
@@ -2542,7 +2665,7 @@ window.TESLA_DATA = {
       "detail": "Indicative catalogue entry only. This is not confirmation of Tesla-manufactured stock, seller ownership, compatibility, installation, or availability. Request a written quote and verify all specifications before purchase.",
       "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Tesla-type-2-supercharger-outlet-1008.jpg",
       "imageAlt": "Charging station load management — illustrative category photograph",
-      "priceLabel": "Request quote",
+      "priceLabel": "Order request — support will confirm and update the price manually",
       "supplierType": "Independent enquiry / service listing",
       "gallery": [
         {
@@ -2569,7 +2692,8 @@ window.TESLA_DATA = {
           "credit": "Real illustrative photograph; attribution and reuse terms on source page",
           "licenseUrl": "https://commons.wikimedia.org"
         }
-      ]
+      ],
+      "pricingMode": "manual_support_quote"
     },
     {
       "id": "catalog-59",
@@ -2579,7 +2703,7 @@ window.TESLA_DATA = {
       "detail": "Indicative catalogue entry only. This is not confirmation of Tesla-manufactured stock, seller ownership, compatibility, installation, or availability. Request a written quote and verify all specifications before purchase.",
       "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Tesla-type-2-supercharger-outlet-1008.jpg",
       "imageAlt": "Smart charging energy monitor — illustrative category photograph",
-      "priceLabel": "Request quote",
+      "priceLabel": "Order request — support will confirm and update the price manually",
       "supplierType": "Independent enquiry / service listing",
       "gallery": [
         {
@@ -2606,7 +2730,8 @@ window.TESLA_DATA = {
           "credit": "Real illustrative photograph; attribution and reuse terms on source page",
           "licenseUrl": "https://commons.wikimedia.org"
         }
-      ]
+      ],
+      "pricingMode": "manual_support_quote"
     },
     {
       "id": "catalog-60",
@@ -2616,7 +2741,7 @@ window.TESLA_DATA = {
       "detail": "Indicative catalogue entry only. This is not confirmation of Tesla-manufactured stock, seller ownership, compatibility, installation, or availability. Request a written quote and verify all specifications before purchase.",
       "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Tesla-type-2-supercharger-outlet-1008.jpg",
       "imageAlt": "Home electrical panel assessment — illustrative category photograph",
-      "priceLabel": "Request quote",
+      "priceLabel": "Order request — support will confirm and update the price manually",
       "supplierType": "Independent enquiry / service listing",
       "gallery": [
         {
@@ -2643,7 +2768,8 @@ window.TESLA_DATA = {
           "credit": "Real illustrative photograph; attribution and reuse terms on source page",
           "licenseUrl": "https://commons.wikimedia.org"
         }
-      ]
+      ],
+      "pricingMode": "manual_support_quote"
     },
     {
       "id": "catalog-61",
@@ -2653,7 +2779,7 @@ window.TESLA_DATA = {
       "detail": "Indicative catalogue entry only. This is not confirmation of Tesla-manufactured stock, seller ownership, compatibility, installation, or availability. Request a written quote and verify all specifications before purchase.",
       "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Tesla-type-2-supercharger-outlet-1008.jpg",
       "imageAlt": "Dedicated circuit installation quote — illustrative category photograph",
-      "priceLabel": "Request quote",
+      "priceLabel": "Order request — support will confirm and update the price manually",
       "supplierType": "Independent enquiry / service listing",
       "gallery": [
         {
@@ -2680,7 +2806,8 @@ window.TESLA_DATA = {
           "credit": "Real illustrative photograph; attribution and reuse terms on source page",
           "licenseUrl": "https://commons.wikimedia.org"
         }
-      ]
+      ],
+      "pricingMode": "manual_support_quote"
     },
     {
       "id": "catalog-62",
@@ -2690,7 +2817,7 @@ window.TESLA_DATA = {
       "detail": "Indicative catalogue entry only. This is not confirmation of Tesla-manufactured stock, seller ownership, compatibility, installation, or availability. Request a written quote and verify all specifications before purchase.",
       "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Tesla-type-2-supercharger-outlet-1008.jpg",
       "imageAlt": "Garage charging setup consultation — illustrative category photograph",
-      "priceLabel": "Request quote",
+      "priceLabel": "Order request — support will confirm and update the price manually",
       "supplierType": "Independent enquiry / service listing",
       "gallery": [
         {
@@ -2717,7 +2844,8 @@ window.TESLA_DATA = {
           "credit": "Real illustrative photograph; attribution and reuse terms on source page",
           "licenseUrl": "https://commons.wikimedia.org"
         }
-      ]
+      ],
+      "pricingMode": "manual_support_quote"
     },
     {
       "id": "catalog-63",
@@ -2727,7 +2855,7 @@ window.TESLA_DATA = {
       "detail": "Indicative catalogue entry only. This is not confirmation of Tesla-manufactured stock, seller ownership, compatibility, installation, or availability. Request a written quote and verify all specifications before purchase.",
       "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Tesla-type-2-supercharger-outlet-1008.jpg",
       "imageAlt": "Outdoor charging setup consultation — illustrative category photograph",
-      "priceLabel": "Request quote",
+      "priceLabel": "Order request — support will confirm and update the price manually",
       "supplierType": "Independent enquiry / service listing",
       "gallery": [
         {
@@ -2754,7 +2882,8 @@ window.TESLA_DATA = {
           "credit": "Real illustrative photograph; attribution and reuse terms on source page",
           "licenseUrl": "https://commons.wikimedia.org"
         }
-      ]
+      ],
+      "pricingMode": "manual_support_quote"
     },
     {
       "id": "catalog-64",
@@ -2764,7 +2893,7 @@ window.TESLA_DATA = {
       "detail": "Indicative catalogue entry only. This is not confirmation of Tesla-manufactured stock, seller ownership, compatibility, installation, or availability. Request a written quote and verify all specifications before purchase.",
       "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Tesla-type-2-supercharger-outlet-1008.jpg",
       "imageAlt": "Apartment charging feasibility review — illustrative category photograph",
-      "priceLabel": "Request quote",
+      "priceLabel": "Order request — support will confirm and update the price manually",
       "supplierType": "Independent enquiry / service listing",
       "gallery": [
         {
@@ -2791,7 +2920,8 @@ window.TESLA_DATA = {
           "credit": "Real illustrative photograph; attribution and reuse terms on source page",
           "licenseUrl": "https://commons.wikimedia.org"
         }
-      ]
+      ],
+      "pricingMode": "manual_support_quote"
     },
     {
       "id": "catalog-65",
@@ -2801,7 +2931,7 @@ window.TESLA_DATA = {
       "detail": "Indicative catalogue entry only. This is not confirmation of Tesla-manufactured stock, seller ownership, compatibility, installation, or availability. Request a written quote and verify all specifications before purchase.",
       "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Tesla-type-2-supercharger-outlet-1008.jpg",
       "imageAlt": "Workplace charging feasibility review — illustrative category photograph",
-      "priceLabel": "Request quote",
+      "priceLabel": "Order request — support will confirm and update the price manually",
       "supplierType": "Independent enquiry / service listing",
       "gallery": [
         {
@@ -2828,7 +2958,8 @@ window.TESLA_DATA = {
           "credit": "Real illustrative photograph; attribution and reuse terms on source page",
           "licenseUrl": "https://commons.wikimedia.org"
         }
-      ]
+      ],
+      "pricingMode": "manual_support_quote"
     },
     {
       "id": "catalog-66",
@@ -2838,7 +2969,7 @@ window.TESLA_DATA = {
       "detail": "Indicative catalogue entry only. This is not confirmation of Tesla-manufactured stock, seller ownership, compatibility, installation, or availability. Request a written quote and verify all specifications before purchase.",
       "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Tesla-type-2-supercharger-outlet-1008.jpg",
       "imageAlt": "Fleet charging layout consultation — illustrative category photograph",
-      "priceLabel": "Request quote",
+      "priceLabel": "Order request — support will confirm and update the price manually",
       "supplierType": "Independent enquiry / service listing",
       "gallery": [
         {
@@ -2865,7 +2996,8 @@ window.TESLA_DATA = {
           "credit": "Real illustrative photograph; attribution and reuse terms on source page",
           "licenseUrl": "https://commons.wikimedia.org"
         }
-      ]
+      ],
+      "pricingMode": "manual_support_quote"
     },
     {
       "id": "catalog-67",
@@ -2875,7 +3007,7 @@ window.TESLA_DATA = {
       "detail": "Indicative catalogue entry only. This is not confirmation of Tesla-manufactured stock, seller ownership, compatibility, installation, or availability. Request a written quote and verify all specifications before purchase.",
       "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Tesla-type-2-supercharger-outlet-1008.jpg",
       "imageAlt": "Commercial charging station quote — illustrative category photograph",
-      "priceLabel": "Request quote",
+      "priceLabel": "Order request — support will confirm and update the price manually",
       "supplierType": "Independent enquiry / service listing",
       "gallery": [
         {
@@ -2902,7 +3034,8 @@ window.TESLA_DATA = {
           "credit": "Real illustrative photograph; attribution and reuse terms on source page",
           "licenseUrl": "https://commons.wikimedia.org"
         }
-      ]
+      ],
+      "pricingMode": "manual_support_quote"
     },
     {
       "id": "catalog-68",
@@ -2912,7 +3045,7 @@ window.TESLA_DATA = {
       "detail": "Indicative catalogue entry only. This is not confirmation of Tesla-manufactured stock, seller ownership, compatibility, installation, or availability. Request a written quote and verify all specifications before purchase.",
       "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Tesla-type-2-supercharger-outlet-1008.jpg",
       "imageAlt": "Charging station signage kit — illustrative category photograph",
-      "priceLabel": "Request quote",
+      "priceLabel": "Order request — support will confirm and update the price manually",
       "supplierType": "Independent enquiry / service listing",
       "gallery": [
         {
@@ -2939,7 +3072,8 @@ window.TESLA_DATA = {
           "credit": "Real illustrative photograph; attribution and reuse terms on source page",
           "licenseUrl": "https://commons.wikimedia.org"
         }
-      ]
+      ],
+      "pricingMode": "manual_support_quote"
     },
     {
       "id": "catalog-69",
@@ -2949,7 +3083,7 @@ window.TESLA_DATA = {
       "detail": "Indicative catalogue entry only. This is not confirmation of Tesla-manufactured stock, seller ownership, compatibility, installation, or availability. Request a written quote and verify all specifications before purchase.",
       "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Tesla-type-2-supercharger-outlet-1008.jpg",
       "imageAlt": "Charging station cable hanger — illustrative category photograph",
-      "priceLabel": "Request quote",
+      "priceLabel": "Order request — support will confirm and update the price manually",
       "supplierType": "Independent enquiry / service listing",
       "gallery": [
         {
@@ -2976,7 +3110,8 @@ window.TESLA_DATA = {
           "credit": "Real illustrative photograph; attribution and reuse terms on source page",
           "licenseUrl": "https://commons.wikimedia.org"
         }
-      ]
+      ],
+      "pricingMode": "manual_support_quote"
     },
     {
       "id": "catalog-70",
@@ -2986,7 +3121,7 @@ window.TESLA_DATA = {
       "detail": "Indicative catalogue entry only. This is not confirmation of Tesla-manufactured stock, seller ownership, compatibility, installation, or availability. Request a written quote and verify all specifications before purchase.",
       "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Tesla-type-2-supercharger-outlet-1008.jpg",
       "imageAlt": "Charging station floor stand — illustrative category photograph",
-      "priceLabel": "Request quote",
+      "priceLabel": "Order request — support will confirm and update the price manually",
       "supplierType": "Independent enquiry / service listing",
       "gallery": [
         {
@@ -3013,7 +3148,8 @@ window.TESLA_DATA = {
           "credit": "Real illustrative photograph; attribution and reuse terms on source page",
           "licenseUrl": "https://commons.wikimedia.org"
         }
-      ]
+      ],
+      "pricingMode": "manual_support_quote"
     },
     {
       "id": "catalog-71",
@@ -3023,7 +3159,7 @@ window.TESLA_DATA = {
       "detail": "Indicative catalogue entry only. This is not confirmation of Tesla-manufactured stock, seller ownership, compatibility, installation, or availability. Request a written quote and verify all specifications before purchase.",
       "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Tesla-type-2-supercharger-outlet-1008.jpg",
       "imageAlt": "EV charging RFID access reader — illustrative category photograph",
-      "priceLabel": "Request quote",
+      "priceLabel": "Order request — support will confirm and update the price manually",
       "supplierType": "Independent enquiry / service listing",
       "gallery": [
         {
@@ -3050,7 +3186,8 @@ window.TESLA_DATA = {
           "credit": "Real illustrative photograph; attribution and reuse terms on source page",
           "licenseUrl": "https://commons.wikimedia.org"
         }
-      ]
+      ],
+      "pricingMode": "manual_support_quote"
     },
     {
       "id": "catalog-72",
@@ -3060,7 +3197,7 @@ window.TESLA_DATA = {
       "detail": "Indicative catalogue entry only. This is not confirmation of Tesla-manufactured stock, seller ownership, compatibility, installation, or availability. Request a written quote and verify all specifications before purchase.",
       "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Tesla-type-2-supercharger-outlet-1008.jpg",
       "imageAlt": "Charging station network setup — illustrative category photograph",
-      "priceLabel": "Request quote",
+      "priceLabel": "Order request — support will confirm and update the price manually",
       "supplierType": "Independent enquiry / service listing",
       "gallery": [
         {
@@ -3087,7 +3224,8 @@ window.TESLA_DATA = {
           "credit": "Real illustrative photograph; attribution and reuse terms on source page",
           "licenseUrl": "https://commons.wikimedia.org"
         }
-      ]
+      ],
+      "pricingMode": "manual_support_quote"
     },
     {
       "id": "catalog-73",
@@ -3097,7 +3235,7 @@ window.TESLA_DATA = {
       "detail": "Indicative catalogue entry only. This is not confirmation of Tesla-manufactured stock, seller ownership, compatibility, installation, or availability. Request a written quote and verify all specifications before purchase.",
       "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Tesla-type-2-supercharger-outlet-1008.jpg",
       "imageAlt": "Charging station maintenance visit — illustrative category photograph",
-      "priceLabel": "Request quote",
+      "priceLabel": "Order request — support will confirm and update the price manually",
       "supplierType": "Independent enquiry / service listing",
       "gallery": [
         {
@@ -3124,7 +3262,8 @@ window.TESLA_DATA = {
           "credit": "Real illustrative photograph; attribution and reuse terms on source page",
           "licenseUrl": "https://commons.wikimedia.org"
         }
-      ]
+      ],
+      "pricingMode": "manual_support_quote"
     },
     {
       "id": "catalog-74",
@@ -3134,7 +3273,7 @@ window.TESLA_DATA = {
       "detail": "Indicative catalogue entry only. This is not confirmation of Tesla-manufactured stock, seller ownership, compatibility, installation, or availability. Request a written quote and verify all specifications before purchase.",
       "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Tesla-type-2-supercharger-outlet-1008.jpg",
       "imageAlt": "Charging connector inspection — illustrative category photograph",
-      "priceLabel": "Request quote",
+      "priceLabel": "Order request — support will confirm and update the price manually",
       "supplierType": "Independent enquiry / service listing",
       "gallery": [
         {
@@ -3161,7 +3300,8 @@ window.TESLA_DATA = {
           "credit": "Real illustrative photograph; attribution and reuse terms on source page",
           "licenseUrl": "https://commons.wikimedia.org"
         }
-      ]
+      ],
+      "pricingMode": "manual_support_quote"
     },
     {
       "id": "catalog-75",
@@ -3171,7 +3311,7 @@ window.TESLA_DATA = {
       "detail": "Indicative catalogue entry only. This is not confirmation of Tesla-manufactured stock, seller ownership, compatibility, installation, or availability. Request a written quote and verify all specifications before purchase.",
       "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Tesla-type-2-supercharger-outlet-1008.jpg",
       "imageAlt": "Charging cable safety inspection — illustrative category photograph",
-      "priceLabel": "Request quote",
+      "priceLabel": "Order request — support will confirm and update the price manually",
       "supplierType": "Independent enquiry / service listing",
       "gallery": [
         {
@@ -3198,7 +3338,8 @@ window.TESLA_DATA = {
           "credit": "Real illustrative photograph; attribution and reuse terms on source page",
           "licenseUrl": "https://commons.wikimedia.org"
         }
-      ]
+      ],
+      "pricingMode": "manual_support_quote"
     },
     {
       "id": "catalog-76",
@@ -3208,7 +3349,7 @@ window.TESLA_DATA = {
       "detail": "Indicative catalogue entry only. This is not confirmation of Tesla-manufactured stock, seller ownership, compatibility, installation, or availability. Request a written quote and verify all specifications before purchase.",
       "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Tesla-type-2-supercharger-outlet-1008.jpg",
       "imageAlt": "Home charging usage assessment — illustrative category photograph",
-      "priceLabel": "Request quote",
+      "priceLabel": "Order request — support will confirm and update the price manually",
       "supplierType": "Independent enquiry / service listing",
       "gallery": [
         {
@@ -3235,7 +3376,8 @@ window.TESLA_DATA = {
           "credit": "Real illustrative photograph; attribution and reuse terms on source page",
           "licenseUrl": "https://commons.wikimedia.org"
         }
-      ]
+      ],
+      "pricingMode": "manual_support_quote"
     },
     {
       "id": "catalog-77",
@@ -3245,7 +3387,7 @@ window.TESLA_DATA = {
       "detail": "Indicative catalogue entry only. This is not confirmation of Tesla-manufactured stock, seller ownership, compatibility, installation, or availability. Request a written quote and verify all specifications before purchase.",
       "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Tesla-type-2-supercharger-outlet-1008.jpg",
       "imageAlt": "Solar-linked EV charging consultation — illustrative category photograph",
-      "priceLabel": "Request quote",
+      "priceLabel": "Order request — support will confirm and update the price manually",
       "supplierType": "Independent enquiry / service listing",
       "gallery": [
         {
@@ -3272,7 +3414,8 @@ window.TESLA_DATA = {
           "credit": "Real illustrative photograph; attribution and reuse terms on source page",
           "licenseUrl": "https://commons.wikimedia.org"
         }
-      ]
+      ],
+      "pricingMode": "manual_support_quote"
     },
     {
       "id": "catalog-78",
@@ -3282,7 +3425,7 @@ window.TESLA_DATA = {
       "detail": "Indicative catalogue entry only. This is not confirmation of Tesla-manufactured stock, seller ownership, compatibility, installation, or availability. Request a written quote and verify all specifications before purchase.",
       "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Tesla-type-2-supercharger-outlet-1008.jpg",
       "imageAlt": "Off-peak charging setup — illustrative category photograph",
-      "priceLabel": "Request quote",
+      "priceLabel": "Order request — support will confirm and update the price manually",
       "supplierType": "Independent enquiry / service listing",
       "gallery": [
         {
@@ -3309,7 +3452,8 @@ window.TESLA_DATA = {
           "credit": "Real illustrative photograph; attribution and reuse terms on source page",
           "licenseUrl": "https://commons.wikimedia.org"
         }
-      ]
+      ],
+      "pricingMode": "manual_support_quote"
     },
     {
       "id": "catalog-79",
@@ -3319,7 +3463,7 @@ window.TESLA_DATA = {
       "detail": "Indicative catalogue entry only. This is not confirmation of Tesla-manufactured stock, seller ownership, compatibility, installation, or availability. Request a written quote and verify all specifications before purchase.",
       "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Tesla-type-2-supercharger-outlet-1008.jpg",
       "imageAlt": "Backup power charging consultation — illustrative category photograph",
-      "priceLabel": "Request quote",
+      "priceLabel": "Order request — support will confirm and update the price manually",
       "supplierType": "Independent enquiry / service listing",
       "gallery": [
         {
@@ -3346,7 +3490,8 @@ window.TESLA_DATA = {
           "credit": "Real illustrative photograph; attribution and reuse terms on source page",
           "licenseUrl": "https://commons.wikimedia.org"
         }
-      ]
+      ],
+      "pricingMode": "manual_support_quote"
     },
     {
       "id": "catalog-80",
@@ -3356,7 +3501,7 @@ window.TESLA_DATA = {
       "detail": "Indicative catalogue entry only. This is not confirmation of Tesla-manufactured stock, seller ownership, compatibility, installation, or availability. Request a written quote and verify all specifications before purchase.",
       "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Tesla-type-2-supercharger-outlet-1008.jpg",
       "imageAlt": "EV charger commissioning service — illustrative category photograph",
-      "priceLabel": "Request quote",
+      "priceLabel": "Order request — support will confirm and update the price manually",
       "supplierType": "Independent enquiry / service listing",
       "gallery": [
         {
@@ -3383,7 +3528,8 @@ window.TESLA_DATA = {
           "credit": "Real illustrative photograph; attribution and reuse terms on source page",
           "licenseUrl": "https://commons.wikimedia.org"
         }
-      ]
+      ],
+      "pricingMode": "manual_support_quote"
     },
     {
       "id": "catalog-81",
@@ -3393,7 +3539,7 @@ window.TESLA_DATA = {
       "detail": "Indicative catalogue entry only. This is not confirmation of Tesla-manufactured stock, seller ownership, compatibility, installation, or availability. Request a written quote and verify all specifications before purchase.",
       "image": "https://images.unsplash.com/photo-1509391366360-2e959784a276?auto=format&fit=crop&w=1200&q=85",
       "imageAlt": "Residential solar panel array assessment — illustrative category photograph",
-      "priceLabel": "Request quote",
+      "priceLabel": "Order request — support will confirm and update the price manually",
       "supplierType": "Independent enquiry / service listing",
       "gallery": [
         {
@@ -3420,7 +3566,8 @@ window.TESLA_DATA = {
           "credit": "Real illustrative photograph; attribution and reuse terms on source page",
           "licenseUrl": "https://commons.wikimedia.org"
         }
-      ]
+      ],
+      "pricingMode": "manual_support_quote"
     },
     {
       "id": "catalog-82",
@@ -3430,7 +3577,7 @@ window.TESLA_DATA = {
       "detail": "Indicative catalogue entry only. This is not confirmation of Tesla-manufactured stock, seller ownership, compatibility, installation, or availability. Request a written quote and verify all specifications before purchase.",
       "image": "https://images.unsplash.com/photo-1509391366360-2e959784a276?auto=format&fit=crop&w=1200&q=85",
       "imageAlt": "High-efficiency rooftop solar module — illustrative category photograph",
-      "priceLabel": "Request quote",
+      "priceLabel": "Order request — support will confirm and update the price manually",
       "supplierType": "Independent enquiry / service listing",
       "gallery": [
         {
@@ -3457,7 +3604,8 @@ window.TESLA_DATA = {
           "credit": "Real illustrative photograph; attribution and reuse terms on source page",
           "licenseUrl": "https://commons.wikimedia.org"
         }
-      ]
+      ],
+      "pricingMode": "manual_support_quote"
     },
     {
       "id": "catalog-83",
@@ -3467,7 +3615,7 @@ window.TESLA_DATA = {
       "detail": "Indicative catalogue entry only. This is not confirmation of Tesla-manufactured stock, seller ownership, compatibility, installation, or availability. Request a written quote and verify all specifications before purchase.",
       "image": "https://images.unsplash.com/photo-1509391366360-2e959784a276?auto=format&fit=crop&w=1200&q=85",
       "imageAlt": "Black-frame solar module — illustrative category photograph",
-      "priceLabel": "Request quote",
+      "priceLabel": "Order request — support will confirm and update the price manually",
       "supplierType": "Independent enquiry / service listing",
       "gallery": [
         {
@@ -3494,7 +3642,8 @@ window.TESLA_DATA = {
           "credit": "Real illustrative photograph; attribution and reuse terms on source page",
           "licenseUrl": "https://commons.wikimedia.org"
         }
-      ]
+      ],
+      "pricingMode": "manual_support_quote"
     },
     {
       "id": "catalog-84",
@@ -3504,7 +3653,7 @@ window.TESLA_DATA = {
       "detail": "Indicative catalogue entry only. This is not confirmation of Tesla-manufactured stock, seller ownership, compatibility, installation, or availability. Request a written quote and verify all specifications before purchase.",
       "image": "https://images.unsplash.com/photo-1509391366360-2e959784a276?auto=format&fit=crop&w=1200&q=85",
       "imageAlt": "Solar inverter consultation — illustrative category photograph",
-      "priceLabel": "Request quote",
+      "priceLabel": "Order request — support will confirm and update the price manually",
       "supplierType": "Independent enquiry / service listing",
       "gallery": [
         {
@@ -3531,7 +3680,8 @@ window.TESLA_DATA = {
           "credit": "Real illustrative photograph; attribution and reuse terms on source page",
           "licenseUrl": "https://commons.wikimedia.org"
         }
-      ]
+      ],
+      "pricingMode": "manual_support_quote"
     },
     {
       "id": "catalog-85",
@@ -3541,7 +3691,7 @@ window.TESLA_DATA = {
       "detail": "Indicative catalogue entry only. This is not confirmation of Tesla-manufactured stock, seller ownership, compatibility, installation, or availability. Request a written quote and verify all specifications before purchase.",
       "image": "https://images.unsplash.com/photo-1509391366360-2e959784a276?auto=format&fit=crop&w=1200&q=85",
       "imageAlt": "Microinverter system assessment — illustrative category photograph",
-      "priceLabel": "Request quote",
+      "priceLabel": "Order request — support will confirm and update the price manually",
       "supplierType": "Independent enquiry / service listing",
       "gallery": [
         {
@@ -3568,7 +3718,8 @@ window.TESLA_DATA = {
           "credit": "Real illustrative photograph; attribution and reuse terms on source page",
           "licenseUrl": "https://commons.wikimedia.org"
         }
-      ]
+      ],
+      "pricingMode": "manual_support_quote"
     },
     {
       "id": "catalog-86",
@@ -3578,7 +3729,7 @@ window.TESLA_DATA = {
       "detail": "Indicative catalogue entry only. This is not confirmation of Tesla-manufactured stock, seller ownership, compatibility, installation, or availability. Request a written quote and verify all specifications before purchase.",
       "image": "https://images.unsplash.com/photo-1509391366360-2e959784a276?auto=format&fit=crop&w=1200&q=85",
       "imageAlt": "Solar mounting rail kit — illustrative category photograph",
-      "priceLabel": "Request quote",
+      "priceLabel": "Order request — support will confirm and update the price manually",
       "supplierType": "Independent enquiry / service listing",
       "gallery": [
         {
@@ -3605,7 +3756,8 @@ window.TESLA_DATA = {
           "credit": "Real illustrative photograph; attribution and reuse terms on source page",
           "licenseUrl": "https://commons.wikimedia.org"
         }
-      ]
+      ],
+      "pricingMode": "manual_support_quote"
     },
     {
       "id": "catalog-87",
@@ -3615,7 +3767,7 @@ window.TESLA_DATA = {
       "detail": "Indicative catalogue entry only. This is not confirmation of Tesla-manufactured stock, seller ownership, compatibility, installation, or availability. Request a written quote and verify all specifications before purchase.",
       "image": "https://images.unsplash.com/photo-1509391366360-2e959784a276?auto=format&fit=crop&w=1200&q=85",
       "imageAlt": "Roof attachment and flashing kit — illustrative category photograph",
-      "priceLabel": "Request quote",
+      "priceLabel": "Order request — support will confirm and update the price manually",
       "supplierType": "Independent enquiry / service listing",
       "gallery": [
         {
@@ -3642,7 +3794,8 @@ window.TESLA_DATA = {
           "credit": "Real illustrative photograph; attribution and reuse terms on source page",
           "licenseUrl": "https://commons.wikimedia.org"
         }
-      ]
+      ],
+      "pricingMode": "manual_support_quote"
     },
     {
       "id": "catalog-88",
@@ -3652,7 +3805,7 @@ window.TESLA_DATA = {
       "detail": "Indicative catalogue entry only. This is not confirmation of Tesla-manufactured stock, seller ownership, compatibility, installation, or availability. Request a written quote and verify all specifications before purchase.",
       "image": "https://images.unsplash.com/photo-1509391366360-2e959784a276?auto=format&fit=crop&w=1200&q=85",
       "imageAlt": "Solar cable and connector kit — illustrative category photograph",
-      "priceLabel": "Request quote",
+      "priceLabel": "Order request — support will confirm and update the price manually",
       "supplierType": "Independent enquiry / service listing",
       "gallery": [
         {
@@ -3679,7 +3832,8 @@ window.TESLA_DATA = {
           "credit": "Real illustrative photograph; attribution and reuse terms on source page",
           "licenseUrl": "https://commons.wikimedia.org"
         }
-      ]
+      ],
+      "pricingMode": "manual_support_quote"
     },
     {
       "id": "catalog-89",
@@ -3689,7 +3843,7 @@ window.TESLA_DATA = {
       "detail": "Indicative catalogue entry only. This is not confirmation of Tesla-manufactured stock, seller ownership, compatibility, installation, or availability. Request a written quote and verify all specifications before purchase.",
       "image": "https://images.unsplash.com/photo-1509391366360-2e959784a276?auto=format&fit=crop&w=1200&q=85",
       "imageAlt": "Solar combiner box — illustrative category photograph",
-      "priceLabel": "Request quote",
+      "priceLabel": "Order request — support will confirm and update the price manually",
       "supplierType": "Independent enquiry / service listing",
       "gallery": [
         {
@@ -3716,7 +3870,8 @@ window.TESLA_DATA = {
           "credit": "Real illustrative photograph; attribution and reuse terms on source page",
           "licenseUrl": "https://commons.wikimedia.org"
         }
-      ]
+      ],
+      "pricingMode": "manual_support_quote"
     },
     {
       "id": "catalog-90",
@@ -3726,7 +3881,7 @@ window.TESLA_DATA = {
       "detail": "Indicative catalogue entry only. This is not confirmation of Tesla-manufactured stock, seller ownership, compatibility, installation, or availability. Request a written quote and verify all specifications before purchase.",
       "image": "https://images.unsplash.com/photo-1509391366360-2e959784a276?auto=format&fit=crop&w=1200&q=85",
       "imageAlt": "Solar DC isolator — illustrative category photograph",
-      "priceLabel": "Request quote",
+      "priceLabel": "Order request — support will confirm and update the price manually",
       "supplierType": "Independent enquiry / service listing",
       "gallery": [
         {
@@ -3753,7 +3908,8 @@ window.TESLA_DATA = {
           "credit": "Real illustrative photograph; attribution and reuse terms on source page",
           "licenseUrl": "https://commons.wikimedia.org"
         }
-      ]
+      ],
+      "pricingMode": "manual_support_quote"
     },
     {
       "id": "catalog-91",
@@ -3763,7 +3919,7 @@ window.TESLA_DATA = {
       "detail": "Indicative catalogue entry only. This is not confirmation of Tesla-manufactured stock, seller ownership, compatibility, installation, or availability. Request a written quote and verify all specifications before purchase.",
       "image": "https://images.unsplash.com/photo-1509391366360-2e959784a276?auto=format&fit=crop&w=1200&q=85",
       "imageAlt": "Solar AC isolator — illustrative category photograph",
-      "priceLabel": "Request quote",
+      "priceLabel": "Order request — support will confirm and update the price manually",
       "supplierType": "Independent enquiry / service listing",
       "gallery": [
         {
@@ -3790,7 +3946,8 @@ window.TESLA_DATA = {
           "credit": "Real illustrative photograph; attribution and reuse terms on source page",
           "licenseUrl": "https://commons.wikimedia.org"
         }
-      ]
+      ],
+      "pricingMode": "manual_support_quote"
     },
     {
       "id": "catalog-92",
@@ -3800,7 +3957,7 @@ window.TESLA_DATA = {
       "detail": "Indicative catalogue entry only. This is not confirmation of Tesla-manufactured stock, seller ownership, compatibility, installation, or availability. Request a written quote and verify all specifications before purchase.",
       "image": "https://images.unsplash.com/photo-1509391366360-2e959784a276?auto=format&fit=crop&w=1200&q=85",
       "imageAlt": "Solar surge protection kit — illustrative category photograph",
-      "priceLabel": "Request quote",
+      "priceLabel": "Order request — support will confirm and update the price manually",
       "supplierType": "Independent enquiry / service listing",
       "gallery": [
         {
@@ -3827,7 +3984,8 @@ window.TESLA_DATA = {
           "credit": "Real illustrative photograph; attribution and reuse terms on source page",
           "licenseUrl": "https://commons.wikimedia.org"
         }
-      ]
+      ],
+      "pricingMode": "manual_support_quote"
     },
     {
       "id": "catalog-93",
@@ -3837,7 +3995,7 @@ window.TESLA_DATA = {
       "detail": "Indicative catalogue entry only. This is not confirmation of Tesla-manufactured stock, seller ownership, compatibility, installation, or availability. Request a written quote and verify all specifications before purchase.",
       "image": "https://images.unsplash.com/photo-1509391366360-2e959784a276?auto=format&fit=crop&w=1200&q=85",
       "imageAlt": "Solar monitoring gateway — illustrative category photograph",
-      "priceLabel": "Request quote",
+      "priceLabel": "Order request — support will confirm and update the price manually",
       "supplierType": "Independent enquiry / service listing",
       "gallery": [
         {
@@ -3864,7 +4022,8 @@ window.TESLA_DATA = {
           "credit": "Real illustrative photograph; attribution and reuse terms on source page",
           "licenseUrl": "https://commons.wikimedia.org"
         }
-      ]
+      ],
+      "pricingMode": "manual_support_quote"
     },
     {
       "id": "catalog-94",
@@ -3874,7 +4033,7 @@ window.TESLA_DATA = {
       "detail": "Indicative catalogue entry only. This is not confirmation of Tesla-manufactured stock, seller ownership, compatibility, installation, or availability. Request a written quote and verify all specifications before purchase.",
       "image": "https://images.unsplash.com/photo-1509391366360-2e959784a276?auto=format&fit=crop&w=1200&q=85",
       "imageAlt": "Solar production monitoring setup — illustrative category photograph",
-      "priceLabel": "Request quote",
+      "priceLabel": "Order request — support will confirm and update the price manually",
       "supplierType": "Independent enquiry / service listing",
       "gallery": [
         {
@@ -3901,7 +4060,8 @@ window.TESLA_DATA = {
           "credit": "Real illustrative photograph; attribution and reuse terms on source page",
           "licenseUrl": "https://commons.wikimedia.org"
         }
-      ]
+      ],
+      "pricingMode": "manual_support_quote"
     },
     {
       "id": "catalog-95",
@@ -3911,7 +4071,7 @@ window.TESLA_DATA = {
       "detail": "Indicative catalogue entry only. This is not confirmation of Tesla-manufactured stock, seller ownership, compatibility, installation, or availability. Request a written quote and verify all specifications before purchase.",
       "image": "https://images.unsplash.com/photo-1509391366360-2e959784a276?auto=format&fit=crop&w=1200&q=85",
       "imageAlt": "Solar panel cleaning kit — illustrative category photograph",
-      "priceLabel": "Request quote",
+      "priceLabel": "Order request — support will confirm and update the price manually",
       "supplierType": "Independent enquiry / service listing",
       "gallery": [
         {
@@ -3938,7 +4098,8 @@ window.TESLA_DATA = {
           "credit": "Real illustrative photograph; attribution and reuse terms on source page",
           "licenseUrl": "https://commons.wikimedia.org"
         }
-      ]
+      ],
+      "pricingMode": "manual_support_quote"
     },
     {
       "id": "catalog-96",
@@ -3948,7 +4109,7 @@ window.TESLA_DATA = {
       "detail": "Indicative catalogue entry only. This is not confirmation of Tesla-manufactured stock, seller ownership, compatibility, installation, or availability. Request a written quote and verify all specifications before purchase.",
       "image": "https://images.unsplash.com/photo-1509391366360-2e959784a276?auto=format&fit=crop&w=1200&q=85",
       "imageAlt": "Solar panel bird guard — illustrative category photograph",
-      "priceLabel": "Request quote",
+      "priceLabel": "Order request — support will confirm and update the price manually",
       "supplierType": "Independent enquiry / service listing",
       "gallery": [
         {
@@ -3975,7 +4136,8 @@ window.TESLA_DATA = {
           "credit": "Real illustrative photograph; attribution and reuse terms on source page",
           "licenseUrl": "https://commons.wikimedia.org"
         }
-      ]
+      ],
+      "pricingMode": "manual_support_quote"
     },
     {
       "id": "catalog-97",
@@ -3985,7 +4147,7 @@ window.TESLA_DATA = {
       "detail": "Indicative catalogue entry only. This is not confirmation of Tesla-manufactured stock, seller ownership, compatibility, installation, or availability. Request a written quote and verify all specifications before purchase.",
       "image": "https://images.unsplash.com/photo-1509391366360-2e959784a276?auto=format&fit=crop&w=1200&q=85",
       "imageAlt": "Solar panel snow and debris guard — illustrative category photograph",
-      "priceLabel": "Request quote",
+      "priceLabel": "Order request — support will confirm and update the price manually",
       "supplierType": "Independent enquiry / service listing",
       "gallery": [
         {
@@ -4012,7 +4174,8 @@ window.TESLA_DATA = {
           "credit": "Real illustrative photograph; attribution and reuse terms on source page",
           "licenseUrl": "https://commons.wikimedia.org"
         }
-      ]
+      ],
+      "pricingMode": "manual_support_quote"
     },
     {
       "id": "catalog-98",
@@ -4022,7 +4185,7 @@ window.TESLA_DATA = {
       "detail": "Indicative catalogue entry only. This is not confirmation of Tesla-manufactured stock, seller ownership, compatibility, installation, or availability. Request a written quote and verify all specifications before purchase.",
       "image": "https://images.unsplash.com/photo-1509391366360-2e959784a276?auto=format&fit=crop&w=1200&q=85",
       "imageAlt": "Solar roof inspection — illustrative category photograph",
-      "priceLabel": "Request quote",
+      "priceLabel": "Order request — support will confirm and update the price manually",
       "supplierType": "Independent enquiry / service listing",
       "gallery": [
         {
@@ -4049,7 +4212,8 @@ window.TESLA_DATA = {
           "credit": "Real illustrative photograph; attribution and reuse terms on source page",
           "licenseUrl": "https://commons.wikimedia.org"
         }
-      ]
+      ],
+      "pricingMode": "manual_support_quote"
     },
     {
       "id": "catalog-99",
@@ -4059,7 +4223,7 @@ window.TESLA_DATA = {
       "detail": "Indicative catalogue entry only. This is not confirmation of Tesla-manufactured stock, seller ownership, compatibility, installation, or availability. Request a written quote and verify all specifications before purchase.",
       "image": "https://images.unsplash.com/photo-1509391366360-2e959784a276?auto=format&fit=crop&w=1200&q=85",
       "imageAlt": "Solar roof feasibility assessment — illustrative category photograph",
-      "priceLabel": "Request quote",
+      "priceLabel": "Order request — support will confirm and update the price manually",
       "supplierType": "Independent enquiry / service listing",
       "gallery": [
         {
@@ -4086,7 +4250,8 @@ window.TESLA_DATA = {
           "credit": "Real illustrative photograph; attribution and reuse terms on source page",
           "licenseUrl": "https://commons.wikimedia.org"
         }
-      ]
+      ],
+      "pricingMode": "manual_support_quote"
     },
     {
       "id": "catalog-100",
@@ -4096,7 +4261,7 @@ window.TESLA_DATA = {
       "detail": "Indicative catalogue entry only. This is not confirmation of Tesla-manufactured stock, seller ownership, compatibility, installation, or availability. Request a written quote and verify all specifications before purchase.",
       "image": "https://images.unsplash.com/photo-1509391366360-2e959784a276?auto=format&fit=crop&w=1200&q=85",
       "imageAlt": "Solar battery compatibility review — illustrative category photograph",
-      "priceLabel": "Request quote",
+      "priceLabel": "Order request — support will confirm and update the price manually",
       "supplierType": "Independent enquiry / service listing",
       "gallery": [
         {
@@ -4123,7 +4288,8 @@ window.TESLA_DATA = {
           "credit": "Real illustrative photograph; attribution and reuse terms on source page",
           "licenseUrl": "https://commons.wikimedia.org"
         }
-      ]
+      ],
+      "pricingMode": "manual_support_quote"
     },
     {
       "id": "catalog-101",
@@ -4133,7 +4299,7 @@ window.TESLA_DATA = {
       "detail": "Indicative catalogue entry only. This is not confirmation of Tesla-manufactured stock, seller ownership, compatibility, installation, or availability. Request a written quote and verify all specifications before purchase.",
       "image": "https://images.unsplash.com/photo-1509391366360-2e959784a276?auto=format&fit=crop&w=1200&q=85",
       "imageAlt": "Home battery storage consultation — illustrative category photograph",
-      "priceLabel": "Request quote",
+      "priceLabel": "Order request — support will confirm and update the price manually",
       "supplierType": "Independent enquiry / service listing",
       "gallery": [
         {
@@ -4160,7 +4326,8 @@ window.TESLA_DATA = {
           "credit": "Real illustrative photograph; attribution and reuse terms on source page",
           "licenseUrl": "https://commons.wikimedia.org"
         }
-      ]
+      ],
+      "pricingMode": "manual_support_quote"
     },
     {
       "id": "catalog-102",
@@ -4170,7 +4337,7 @@ window.TESLA_DATA = {
       "detail": "Indicative catalogue entry only. This is not confirmation of Tesla-manufactured stock, seller ownership, compatibility, installation, or availability. Request a written quote and verify all specifications before purchase.",
       "image": "https://images.unsplash.com/photo-1509391366360-2e959784a276?auto=format&fit=crop&w=1200&q=85",
       "imageAlt": "Home battery expansion assessment — illustrative category photograph",
-      "priceLabel": "Request quote",
+      "priceLabel": "Order request — support will confirm and update the price manually",
       "supplierType": "Independent enquiry / service listing",
       "gallery": [
         {
@@ -4197,7 +4364,8 @@ window.TESLA_DATA = {
           "credit": "Real illustrative photograph; attribution and reuse terms on source page",
           "licenseUrl": "https://commons.wikimedia.org"
         }
-      ]
+      ],
+      "pricingMode": "manual_support_quote"
     },
     {
       "id": "catalog-103",
@@ -4207,7 +4375,7 @@ window.TESLA_DATA = {
       "detail": "Indicative catalogue entry only. This is not confirmation of Tesla-manufactured stock, seller ownership, compatibility, installation, or availability. Request a written quote and verify all specifications before purchase.",
       "image": "https://images.unsplash.com/photo-1509391366360-2e959784a276?auto=format&fit=crop&w=1200&q=85",
       "imageAlt": "Battery backup gateway assessment — illustrative category photograph",
-      "priceLabel": "Request quote",
+      "priceLabel": "Order request — support will confirm and update the price manually",
       "supplierType": "Independent enquiry / service listing",
       "gallery": [
         {
@@ -4234,7 +4402,8 @@ window.TESLA_DATA = {
           "credit": "Real illustrative photograph; attribution and reuse terms on source page",
           "licenseUrl": "https://commons.wikimedia.org"
         }
-      ]
+      ],
+      "pricingMode": "manual_support_quote"
     },
     {
       "id": "catalog-104",
@@ -4244,7 +4413,7 @@ window.TESLA_DATA = {
       "detail": "Indicative catalogue entry only. This is not confirmation of Tesla-manufactured stock, seller ownership, compatibility, installation, or availability. Request a written quote and verify all specifications before purchase.",
       "image": "https://images.unsplash.com/photo-1509391366360-2e959784a276?auto=format&fit=crop&w=1200&q=85",
       "imageAlt": "Backup circuits installation quote — illustrative category photograph",
-      "priceLabel": "Request quote",
+      "priceLabel": "Order request — support will confirm and update the price manually",
       "supplierType": "Independent enquiry / service listing",
       "gallery": [
         {
@@ -4271,7 +4440,8 @@ window.TESLA_DATA = {
           "credit": "Real illustrative photograph; attribution and reuse terms on source page",
           "licenseUrl": "https://commons.wikimedia.org"
         }
-      ]
+      ],
+      "pricingMode": "manual_support_quote"
     },
     {
       "id": "catalog-105",
@@ -4281,7 +4451,7 @@ window.TESLA_DATA = {
       "detail": "Indicative catalogue entry only. This is not confirmation of Tesla-manufactured stock, seller ownership, compatibility, installation, or availability. Request a written quote and verify all specifications before purchase.",
       "image": "https://images.unsplash.com/photo-1509391366360-2e959784a276?auto=format&fit=crop&w=1200&q=85",
       "imageAlt": "Battery enclosure weather cover — illustrative category photograph",
-      "priceLabel": "Request quote",
+      "priceLabel": "Order request — support will confirm and update the price manually",
       "supplierType": "Independent enquiry / service listing",
       "gallery": [
         {
@@ -4308,7 +4478,8 @@ window.TESLA_DATA = {
           "credit": "Real illustrative photograph; attribution and reuse terms on source page",
           "licenseUrl": "https://commons.wikimedia.org"
         }
-      ]
+      ],
+      "pricingMode": "manual_support_quote"
     },
     {
       "id": "catalog-106",
@@ -4318,7 +4489,7 @@ window.TESLA_DATA = {
       "detail": "Indicative catalogue entry only. This is not confirmation of Tesla-manufactured stock, seller ownership, compatibility, installation, or availability. Request a written quote and verify all specifications before purchase.",
       "image": "https://images.unsplash.com/photo-1509391366360-2e959784a276?auto=format&fit=crop&w=1200&q=85",
       "imageAlt": "Battery monitoring setup — illustrative category photograph",
-      "priceLabel": "Request quote",
+      "priceLabel": "Order request — support will confirm and update the price manually",
       "supplierType": "Independent enquiry / service listing",
       "gallery": [
         {
@@ -4345,7 +4516,8 @@ window.TESLA_DATA = {
           "credit": "Real illustrative photograph; attribution and reuse terms on source page",
           "licenseUrl": "https://commons.wikimedia.org"
         }
-      ]
+      ],
+      "pricingMode": "manual_support_quote"
     },
     {
       "id": "catalog-107",
@@ -4355,7 +4527,7 @@ window.TESLA_DATA = {
       "detail": "Indicative catalogue entry only. This is not confirmation of Tesla-manufactured stock, seller ownership, compatibility, installation, or availability. Request a written quote and verify all specifications before purchase.",
       "image": "https://images.unsplash.com/photo-1509391366360-2e959784a276?auto=format&fit=crop&w=1200&q=85",
       "imageAlt": "Battery safety inspection — illustrative category photograph",
-      "priceLabel": "Request quote",
+      "priceLabel": "Order request — support will confirm and update the price manually",
       "supplierType": "Independent enquiry / service listing",
       "gallery": [
         {
@@ -4382,7 +4554,8 @@ window.TESLA_DATA = {
           "credit": "Real illustrative photograph; attribution and reuse terms on source page",
           "licenseUrl": "https://commons.wikimedia.org"
         }
-      ]
+      ],
+      "pricingMode": "manual_support_quote"
     },
     {
       "id": "catalog-108",
@@ -4392,7 +4565,7 @@ window.TESLA_DATA = {
       "detail": "Indicative catalogue entry only. This is not confirmation of Tesla-manufactured stock, seller ownership, compatibility, installation, or availability. Request a written quote and verify all specifications before purchase.",
       "image": "https://images.unsplash.com/photo-1509391366360-2e959784a276?auto=format&fit=crop&w=1200&q=85",
       "imageAlt": "Battery commissioning service — illustrative category photograph",
-      "priceLabel": "Request quote",
+      "priceLabel": "Order request — support will confirm and update the price manually",
       "supplierType": "Independent enquiry / service listing",
       "gallery": [
         {
@@ -4419,7 +4592,8 @@ window.TESLA_DATA = {
           "credit": "Real illustrative photograph; attribution and reuse terms on source page",
           "licenseUrl": "https://commons.wikimedia.org"
         }
-      ]
+      ],
+      "pricingMode": "manual_support_quote"
     },
     {
       "id": "catalog-109",
@@ -4429,7 +4603,7 @@ window.TESLA_DATA = {
       "detail": "Indicative catalogue entry only. This is not confirmation of Tesla-manufactured stock, seller ownership, compatibility, installation, or availability. Request a written quote and verify all specifications before purchase.",
       "image": "https://images.unsplash.com/photo-1509391366360-2e959784a276?auto=format&fit=crop&w=1200&q=85",
       "imageAlt": "Solar battery maintenance visit — illustrative category photograph",
-      "priceLabel": "Request quote",
+      "priceLabel": "Order request — support will confirm and update the price manually",
       "supplierType": "Independent enquiry / service listing",
       "gallery": [
         {
@@ -4456,7 +4630,8 @@ window.TESLA_DATA = {
           "credit": "Real illustrative photograph; attribution and reuse terms on source page",
           "licenseUrl": "https://commons.wikimedia.org"
         }
-      ]
+      ],
+      "pricingMode": "manual_support_quote"
     },
     {
       "id": "catalog-110",
@@ -4466,7 +4641,7 @@ window.TESLA_DATA = {
       "detail": "Indicative catalogue entry only. This is not confirmation of Tesla-manufactured stock, seller ownership, compatibility, installation, or availability. Request a written quote and verify all specifications before purchase.",
       "image": "https://images.unsplash.com/photo-1509391366360-2e959784a276?auto=format&fit=crop&w=1200&q=85",
       "imageAlt": "Solar system performance audit — illustrative category photograph",
-      "priceLabel": "Request quote",
+      "priceLabel": "Order request — support will confirm and update the price manually",
       "supplierType": "Independent enquiry / service listing",
       "gallery": [
         {
@@ -4493,7 +4668,8 @@ window.TESLA_DATA = {
           "credit": "Real illustrative photograph; attribution and reuse terms on source page",
           "licenseUrl": "https://commons.wikimedia.org"
         }
-      ]
+      ],
+      "pricingMode": "manual_support_quote"
     },
     {
       "id": "catalog-111",
@@ -4503,7 +4679,7 @@ window.TESLA_DATA = {
       "detail": "Indicative catalogue entry only. This is not confirmation of Tesla-manufactured stock, seller ownership, compatibility, installation, or availability. Request a written quote and verify all specifications before purchase.",
       "image": "https://images.unsplash.com/photo-1509391366360-2e959784a276?auto=format&fit=crop&w=1200&q=85",
       "imageAlt": "Off-grid solar design consultation — illustrative category photograph",
-      "priceLabel": "Request quote",
+      "priceLabel": "Order request — support will confirm and update the price manually",
       "supplierType": "Independent enquiry / service listing",
       "gallery": [
         {
@@ -4530,7 +4706,8 @@ window.TESLA_DATA = {
           "credit": "Real illustrative photograph; attribution and reuse terms on source page",
           "licenseUrl": "https://commons.wikimedia.org"
         }
-      ]
+      ],
+      "pricingMode": "manual_support_quote"
     },
     {
       "id": "catalog-112",
@@ -4540,7 +4717,7 @@ window.TESLA_DATA = {
       "detail": "Indicative catalogue entry only. This is not confirmation of Tesla-manufactured stock, seller ownership, compatibility, installation, or availability. Request a written quote and verify all specifications before purchase.",
       "image": "https://images.unsplash.com/photo-1509391366360-2e959784a276?auto=format&fit=crop&w=1200&q=85",
       "imageAlt": "Hybrid inverter assessment — illustrative category photograph",
-      "priceLabel": "Request quote",
+      "priceLabel": "Order request — support will confirm and update the price manually",
       "supplierType": "Independent enquiry / service listing",
       "gallery": [
         {
@@ -4567,7 +4744,8 @@ window.TESLA_DATA = {
           "credit": "Real illustrative photograph; attribution and reuse terms on source page",
           "licenseUrl": "https://commons.wikimedia.org"
         }
-      ]
+      ],
+      "pricingMode": "manual_support_quote"
     },
     {
       "id": "catalog-113",
@@ -4577,7 +4755,7 @@ window.TESLA_DATA = {
       "detail": "Indicative catalogue entry only. This is not confirmation of Tesla-manufactured stock, seller ownership, compatibility, installation, or availability. Request a written quote and verify all specifications before purchase.",
       "image": "https://images.unsplash.com/photo-1509391366360-2e959784a276?auto=format&fit=crop&w=1200&q=85",
       "imageAlt": "Solar carport feasibility study — illustrative category photograph",
-      "priceLabel": "Request quote",
+      "priceLabel": "Order request — support will confirm and update the price manually",
       "supplierType": "Independent enquiry / service listing",
       "gallery": [
         {
@@ -4604,7 +4782,8 @@ window.TESLA_DATA = {
           "credit": "Real illustrative photograph; attribution and reuse terms on source page",
           "licenseUrl": "https://commons.wikimedia.org"
         }
-      ]
+      ],
+      "pricingMode": "manual_support_quote"
     },
     {
       "id": "catalog-114",
@@ -4614,7 +4793,7 @@ window.TESLA_DATA = {
       "detail": "Indicative catalogue entry only. This is not confirmation of Tesla-manufactured stock, seller ownership, compatibility, installation, or availability. Request a written quote and verify all specifications before purchase.",
       "image": "https://images.unsplash.com/photo-1509391366360-2e959784a276?auto=format&fit=crop&w=1200&q=85",
       "imageAlt": "Ground-mount solar feasibility study — illustrative category photograph",
-      "priceLabel": "Request quote",
+      "priceLabel": "Order request — support will confirm and update the price manually",
       "supplierType": "Independent enquiry / service listing",
       "gallery": [
         {
@@ -4641,7 +4820,8 @@ window.TESLA_DATA = {
           "credit": "Real illustrative photograph; attribution and reuse terms on source page",
           "licenseUrl": "https://commons.wikimedia.org"
         }
-      ]
+      ],
+      "pricingMode": "manual_support_quote"
     },
     {
       "id": "catalog-115",
@@ -4651,7 +4831,7 @@ window.TESLA_DATA = {
       "detail": "Indicative catalogue entry only. This is not confirmation of Tesla-manufactured stock, seller ownership, compatibility, installation, or availability. Request a written quote and verify all specifications before purchase.",
       "image": "https://images.unsplash.com/photo-1509391366360-2e959784a276?auto=format&fit=crop&w=1200&q=85",
       "imageAlt": "Solar panel replacement quote — illustrative category photograph",
-      "priceLabel": "Request quote",
+      "priceLabel": "Order request — support will confirm and update the price manually",
       "supplierType": "Independent enquiry / service listing",
       "gallery": [
         {
@@ -4678,7 +4858,8 @@ window.TESLA_DATA = {
           "credit": "Real illustrative photograph; attribution and reuse terms on source page",
           "licenseUrl": "https://commons.wikimedia.org"
         }
-      ]
+      ],
+      "pricingMode": "manual_support_quote"
     },
     {
       "id": "catalog-116",
@@ -4688,7 +4869,7 @@ window.TESLA_DATA = {
       "detail": "Indicative catalogue entry only. This is not confirmation of Tesla-manufactured stock, seller ownership, compatibility, installation, or availability. Request a written quote and verify all specifications before purchase.",
       "image": "https://images.unsplash.com/photo-1509391366360-2e959784a276?auto=format&fit=crop&w=1200&q=85",
       "imageAlt": "Solar panel repair assessment — illustrative category photograph",
-      "priceLabel": "Request quote",
+      "priceLabel": "Order request — support will confirm and update the price manually",
       "supplierType": "Independent enquiry / service listing",
       "gallery": [
         {
@@ -4715,7 +4896,8 @@ window.TESLA_DATA = {
           "credit": "Real illustrative photograph; attribution and reuse terms on source page",
           "licenseUrl": "https://commons.wikimedia.org"
         }
-      ]
+      ],
+      "pricingMode": "manual_support_quote"
     },
     {
       "id": "catalog-117",
@@ -4725,7 +4907,7 @@ window.TESLA_DATA = {
       "detail": "Indicative catalogue entry only. This is not confirmation of Tesla-manufactured stock, seller ownership, compatibility, installation, or availability. Request a written quote and verify all specifications before purchase.",
       "image": "https://images.unsplash.com/photo-1509391366360-2e959784a276?auto=format&fit=crop&w=1200&q=85",
       "imageAlt": "Solar system removal and reinstall quote — illustrative category photograph",
-      "priceLabel": "Request quote",
+      "priceLabel": "Order request — support will confirm and update the price manually",
       "supplierType": "Independent enquiry / service listing",
       "gallery": [
         {
@@ -4752,7 +4934,8 @@ window.TESLA_DATA = {
           "credit": "Real illustrative photograph; attribution and reuse terms on source page",
           "licenseUrl": "https://commons.wikimedia.org"
         }
-      ]
+      ],
+      "pricingMode": "manual_support_quote"
     },
     {
       "id": "catalog-118",
@@ -4762,7 +4945,7 @@ window.TESLA_DATA = {
       "detail": "Indicative catalogue entry only. This is not confirmation of Tesla-manufactured stock, seller ownership, compatibility, installation, or availability. Request a written quote and verify all specifications before purchase.",
       "image": "https://images.unsplash.com/photo-1509391366360-2e959784a276?auto=format&fit=crop&w=1200&q=85",
       "imageAlt": "Solar system permitting assistance — illustrative category photograph",
-      "priceLabel": "Request quote",
+      "priceLabel": "Order request — support will confirm and update the price manually",
       "supplierType": "Independent enquiry / service listing",
       "gallery": [
         {
@@ -4789,7 +4972,8 @@ window.TESLA_DATA = {
           "credit": "Real illustrative photograph; attribution and reuse terms on source page",
           "licenseUrl": "https://commons.wikimedia.org"
         }
-      ]
+      ],
+      "pricingMode": "manual_support_quote"
     },
     {
       "id": "catalog-119",
@@ -4799,7 +4983,7 @@ window.TESLA_DATA = {
       "detail": "Indicative catalogue entry only. This is not confirmation of Tesla-manufactured stock, seller ownership, compatibility, installation, or availability. Request a written quote and verify all specifications before purchase.",
       "image": "https://images.unsplash.com/photo-1509391366360-2e959784a276?auto=format&fit=crop&w=1200&q=85",
       "imageAlt": "Solar utility interconnection support — illustrative category photograph",
-      "priceLabel": "Request quote",
+      "priceLabel": "Order request — support will confirm and update the price manually",
       "supplierType": "Independent enquiry / service listing",
       "gallery": [
         {
@@ -4826,7 +5010,8 @@ window.TESLA_DATA = {
           "credit": "Real illustrative photograph; attribution and reuse terms on source page",
           "licenseUrl": "https://commons.wikimedia.org"
         }
-      ]
+      ],
+      "pricingMode": "manual_support_quote"
     },
     {
       "id": "catalog-120",
@@ -4836,7 +5021,7 @@ window.TESLA_DATA = {
       "detail": "Indicative catalogue entry only. This is not confirmation of Tesla-manufactured stock, seller ownership, compatibility, installation, or availability. Request a written quote and verify all specifications before purchase.",
       "image": "https://images.unsplash.com/photo-1509391366360-2e959784a276?auto=format&fit=crop&w=1200&q=85",
       "imageAlt": "Solar energy savings assessment — illustrative category photograph",
-      "priceLabel": "Request quote",
+      "priceLabel": "Order request — support will confirm and update the price manually",
       "supplierType": "Independent enquiry / service listing",
       "gallery": [
         {
@@ -4863,7 +5048,8 @@ window.TESLA_DATA = {
           "credit": "Real illustrative photograph; attribution and reuse terms on source page",
           "licenseUrl": "https://commons.wikimedia.org"
         }
-      ]
+      ],
+      "pricingMode": "manual_support_quote"
     },
     {
       "id": "catalog-121",
@@ -4873,7 +5059,7 @@ window.TESLA_DATA = {
       "detail": "Indicative catalogue entry only. This is not confirmation of Tesla-manufactured stock, seller ownership, compatibility, installation, or availability. Request a written quote and verify all specifications before purchase.",
       "image": "https://images.unsplash.com/photo-1497366754035-f200968a6e72?auto=format&fit=crop&w=1200&q=85",
       "imageAlt": "Smart home energy consultation — illustrative category photograph",
-      "priceLabel": "Request quote",
+      "priceLabel": "Order request — support will confirm and update the price manually",
       "supplierType": "Independent enquiry / service listing",
       "gallery": [
         {
@@ -4900,7 +5086,8 @@ window.TESLA_DATA = {
           "credit": "Real illustrative photograph; attribution and reuse terms on source page",
           "licenseUrl": "https://commons.wikimedia.org"
         }
-      ]
+      ],
+      "pricingMode": "manual_support_quote"
     },
     {
       "id": "catalog-122",
@@ -4910,7 +5097,7 @@ window.TESLA_DATA = {
       "detail": "Indicative catalogue entry only. This is not confirmation of Tesla-manufactured stock, seller ownership, compatibility, installation, or availability. Request a written quote and verify all specifications before purchase.",
       "image": "https://images.unsplash.com/photo-1497366754035-f200968a6e72?auto=format&fit=crop&w=1200&q=85",
       "imageAlt": "Whole-home backup design — illustrative category photograph",
-      "priceLabel": "Request quote",
+      "priceLabel": "Order request — support will confirm and update the price manually",
       "supplierType": "Independent enquiry / service listing",
       "gallery": [
         {
@@ -4937,7 +5124,8 @@ window.TESLA_DATA = {
           "credit": "Real illustrative photograph; attribution and reuse terms on source page",
           "licenseUrl": "https://commons.wikimedia.org"
         }
-      ]
+      ],
+      "pricingMode": "manual_support_quote"
     },
     {
       "id": "catalog-123",
@@ -4947,7 +5135,7 @@ window.TESLA_DATA = {
       "detail": "Indicative catalogue entry only. This is not confirmation of Tesla-manufactured stock, seller ownership, compatibility, installation, or availability. Request a written quote and verify all specifications before purchase.",
       "image": "https://images.unsplash.com/photo-1497366754035-f200968a6e72?auto=format&fit=crop&w=1200&q=85",
       "imageAlt": "Essential-load backup package — illustrative category photograph",
-      "priceLabel": "Request quote",
+      "priceLabel": "Order request — support will confirm and update the price manually",
       "supplierType": "Independent enquiry / service listing",
       "gallery": [
         {
@@ -4974,7 +5162,8 @@ window.TESLA_DATA = {
           "credit": "Real illustrative photograph; attribution and reuse terms on source page",
           "licenseUrl": "https://commons.wikimedia.org"
         }
-      ]
+      ],
+      "pricingMode": "manual_support_quote"
     },
     {
       "id": "catalog-124",
@@ -4984,7 +5173,7 @@ window.TESLA_DATA = {
       "detail": "Indicative catalogue entry only. This is not confirmation of Tesla-manufactured stock, seller ownership, compatibility, installation, or availability. Request a written quote and verify all specifications before purchase.",
       "image": "https://images.unsplash.com/photo-1497366754035-f200968a6e72?auto=format&fit=crop&w=1200&q=85",
       "imageAlt": "Whole-home energy monitoring package — illustrative category photograph",
-      "priceLabel": "Request quote",
+      "priceLabel": "Order request — support will confirm and update the price manually",
       "supplierType": "Independent enquiry / service listing",
       "gallery": [
         {
@@ -5011,7 +5200,8 @@ window.TESLA_DATA = {
           "credit": "Real illustrative photograph; attribution and reuse terms on source page",
           "licenseUrl": "https://commons.wikimedia.org"
         }
-      ]
+      ],
+      "pricingMode": "manual_support_quote"
     },
     {
       "id": "catalog-125",
@@ -5021,7 +5211,7 @@ window.TESLA_DATA = {
       "detail": "Indicative catalogue entry only. This is not confirmation of Tesla-manufactured stock, seller ownership, compatibility, installation, or availability. Request a written quote and verify all specifications before purchase.",
       "image": "https://images.unsplash.com/photo-1497366754035-f200968a6e72?auto=format&fit=crop&w=1200&q=85",
       "imageAlt": "Smart electrical panel assessment — illustrative category photograph",
-      "priceLabel": "Request quote",
+      "priceLabel": "Order request — support will confirm and update the price manually",
       "supplierType": "Independent enquiry / service listing",
       "gallery": [
         {
@@ -5048,7 +5238,8 @@ window.TESLA_DATA = {
           "credit": "Real illustrative photograph; attribution and reuse terms on source page",
           "licenseUrl": "https://commons.wikimedia.org"
         }
-      ]
+      ],
+      "pricingMode": "manual_support_quote"
     },
     {
       "id": "catalog-126",
@@ -5058,7 +5249,7 @@ window.TESLA_DATA = {
       "detail": "Indicative catalogue entry only. This is not confirmation of Tesla-manufactured stock, seller ownership, compatibility, installation, or availability. Request a written quote and verify all specifications before purchase.",
       "image": "https://images.unsplash.com/photo-1497366754035-f200968a6e72?auto=format&fit=crop&w=1200&q=85",
       "imageAlt": "Home energy dashboard setup — illustrative category photograph",
-      "priceLabel": "Request quote",
+      "priceLabel": "Order request — support will confirm and update the price manually",
       "supplierType": "Independent enquiry / service listing",
       "gallery": [
         {
@@ -5085,7 +5276,8 @@ window.TESLA_DATA = {
           "credit": "Real illustrative photograph; attribution and reuse terms on source page",
           "licenseUrl": "https://commons.wikimedia.org"
         }
-      ]
+      ],
+      "pricingMode": "manual_support_quote"
     },
     {
       "id": "catalog-127",
@@ -5095,7 +5287,7 @@ window.TESLA_DATA = {
       "detail": "Indicative catalogue entry only. This is not confirmation of Tesla-manufactured stock, seller ownership, compatibility, installation, or availability. Request a written quote and verify all specifications before purchase.",
       "image": "https://images.unsplash.com/photo-1497366754035-f200968a6e72?auto=format&fit=crop&w=1200&q=85",
       "imageAlt": "Smart thermostat compatibility review — illustrative category photograph",
-      "priceLabel": "Request quote",
+      "priceLabel": "Order request — support will confirm and update the price manually",
       "supplierType": "Independent enquiry / service listing",
       "gallery": [
         {
@@ -5122,7 +5314,8 @@ window.TESLA_DATA = {
           "credit": "Real illustrative photograph; attribution and reuse terms on source page",
           "licenseUrl": "https://commons.wikimedia.org"
         }
-      ]
+      ],
+      "pricingMode": "manual_support_quote"
     },
     {
       "id": "catalog-128",
@@ -5132,7 +5325,7 @@ window.TESLA_DATA = {
       "detail": "Indicative catalogue entry only. This is not confirmation of Tesla-manufactured stock, seller ownership, compatibility, installation, or availability. Request a written quote and verify all specifications before purchase.",
       "image": "https://images.unsplash.com/photo-1497366754035-f200968a6e72?auto=format&fit=crop&w=1200&q=85",
       "imageAlt": "Smart lighting energy plan — illustrative category photograph",
-      "priceLabel": "Request quote",
+      "priceLabel": "Order request — support will confirm and update the price manually",
       "supplierType": "Independent enquiry / service listing",
       "gallery": [
         {
@@ -5159,7 +5352,8 @@ window.TESLA_DATA = {
           "credit": "Real illustrative photograph; attribution and reuse terms on source page",
           "licenseUrl": "https://commons.wikimedia.org"
         }
-      ]
+      ],
+      "pricingMode": "manual_support_quote"
     },
     {
       "id": "catalog-129",
@@ -5169,7 +5363,7 @@ window.TESLA_DATA = {
       "detail": "Indicative catalogue entry only. This is not confirmation of Tesla-manufactured stock, seller ownership, compatibility, installation, or availability. Request a written quote and verify all specifications before purchase.",
       "image": "https://images.unsplash.com/photo-1497366754035-f200968a6e72?auto=format&fit=crop&w=1200&q=85",
       "imageAlt": "Smart appliance load scheduling — illustrative category photograph",
-      "priceLabel": "Request quote",
+      "priceLabel": "Order request — support will confirm and update the price manually",
       "supplierType": "Independent enquiry / service listing",
       "gallery": [
         {
@@ -5196,7 +5390,8 @@ window.TESLA_DATA = {
           "credit": "Real illustrative photograph; attribution and reuse terms on source page",
           "licenseUrl": "https://commons.wikimedia.org"
         }
-      ]
+      ],
+      "pricingMode": "manual_support_quote"
     },
     {
       "id": "catalog-130",
@@ -5206,7 +5401,7 @@ window.TESLA_DATA = {
       "detail": "Indicative catalogue entry only. This is not confirmation of Tesla-manufactured stock, seller ownership, compatibility, installation, or availability. Request a written quote and verify all specifications before purchase.",
       "image": "https://images.unsplash.com/photo-1497366754035-f200968a6e72?auto=format&fit=crop&w=1200&q=85",
       "imageAlt": "Home energy audit — illustrative category photograph",
-      "priceLabel": "Request quote",
+      "priceLabel": "Order request — support will confirm and update the price manually",
       "supplierType": "Independent enquiry / service listing",
       "gallery": [
         {
@@ -5233,7 +5428,8 @@ window.TESLA_DATA = {
           "credit": "Real illustrative photograph; attribution and reuse terms on source page",
           "licenseUrl": "https://commons.wikimedia.org"
         }
-      ]
+      ],
+      "pricingMode": "manual_support_quote"
     },
     {
       "id": "catalog-131",
@@ -5243,7 +5439,7 @@ window.TESLA_DATA = {
       "detail": "Indicative catalogue entry only. This is not confirmation of Tesla-manufactured stock, seller ownership, compatibility, installation, or availability. Request a written quote and verify all specifications before purchase.",
       "image": "https://images.unsplash.com/photo-1497366754035-f200968a6e72?auto=format&fit=crop&w=1200&q=85",
       "imageAlt": "Energy-efficiency retrofit consultation — illustrative category photograph",
-      "priceLabel": "Request quote",
+      "priceLabel": "Order request — support will confirm and update the price manually",
       "supplierType": "Independent enquiry / service listing",
       "gallery": [
         {
@@ -5270,7 +5466,8 @@ window.TESLA_DATA = {
           "credit": "Real illustrative photograph; attribution and reuse terms on source page",
           "licenseUrl": "https://commons.wikimedia.org"
         }
-      ]
+      ],
+      "pricingMode": "manual_support_quote"
     },
     {
       "id": "catalog-132",
@@ -5280,7 +5477,7 @@ window.TESLA_DATA = {
       "detail": "Indicative catalogue entry only. This is not confirmation of Tesla-manufactured stock, seller ownership, compatibility, installation, or availability. Request a written quote and verify all specifications before purchase.",
       "image": "https://images.unsplash.com/photo-1497366754035-f200968a6e72?auto=format&fit=crop&w=1200&q=85",
       "imageAlt": "Home insulation energy assessment — illustrative category photograph",
-      "priceLabel": "Request quote",
+      "priceLabel": "Order request — support will confirm and update the price manually",
       "supplierType": "Independent enquiry / service listing",
       "gallery": [
         {
@@ -5307,7 +5504,8 @@ window.TESLA_DATA = {
           "credit": "Real illustrative photograph; attribution and reuse terms on source page",
           "licenseUrl": "https://commons.wikimedia.org"
         }
-      ]
+      ],
+      "pricingMode": "manual_support_quote"
     },
     {
       "id": "catalog-133",
@@ -5317,7 +5515,7 @@ window.TESLA_DATA = {
       "detail": "Indicative catalogue entry only. This is not confirmation of Tesla-manufactured stock, seller ownership, compatibility, installation, or availability. Request a written quote and verify all specifications before purchase.",
       "image": "https://images.unsplash.com/photo-1497366754035-f200968a6e72?auto=format&fit=crop&w=1200&q=85",
       "imageAlt": "Heat-pump readiness assessment — illustrative category photograph",
-      "priceLabel": "Request quote",
+      "priceLabel": "Order request — support will confirm and update the price manually",
       "supplierType": "Independent enquiry / service listing",
       "gallery": [
         {
@@ -5344,7 +5542,8 @@ window.TESLA_DATA = {
           "credit": "Real illustrative photograph; attribution and reuse terms on source page",
           "licenseUrl": "https://commons.wikimedia.org"
         }
-      ]
+      ],
+      "pricingMode": "manual_support_quote"
     },
     {
       "id": "catalog-134",
@@ -5354,7 +5553,7 @@ window.TESLA_DATA = {
       "detail": "Indicative catalogue entry only. This is not confirmation of Tesla-manufactured stock, seller ownership, compatibility, installation, or availability. Request a written quote and verify all specifications before purchase.",
       "image": "https://images.unsplash.com/photo-1497366754035-f200968a6e72?auto=format&fit=crop&w=1200&q=85",
       "imageAlt": "Electric water-heater load review — illustrative category photograph",
-      "priceLabel": "Request quote",
+      "priceLabel": "Order request — support will confirm and update the price manually",
       "supplierType": "Independent enquiry / service listing",
       "gallery": [
         {
@@ -5381,7 +5580,8 @@ window.TESLA_DATA = {
           "credit": "Real illustrative photograph; attribution and reuse terms on source page",
           "licenseUrl": "https://commons.wikimedia.org"
         }
-      ]
+      ],
+      "pricingMode": "manual_support_quote"
     },
     {
       "id": "catalog-135",
@@ -5391,7 +5591,7 @@ window.TESLA_DATA = {
       "detail": "Indicative catalogue entry only. This is not confirmation of Tesla-manufactured stock, seller ownership, compatibility, installation, or availability. Request a written quote and verify all specifications before purchase.",
       "image": "https://images.unsplash.com/photo-1497366754035-f200968a6e72?auto=format&fit=crop&w=1200&q=85",
       "imageAlt": "Smart EV and home load balancing — illustrative category photograph",
-      "priceLabel": "Request quote",
+      "priceLabel": "Order request — support will confirm and update the price manually",
       "supplierType": "Independent enquiry / service listing",
       "gallery": [
         {
@@ -5418,7 +5618,8 @@ window.TESLA_DATA = {
           "credit": "Real illustrative photograph; attribution and reuse terms on source page",
           "licenseUrl": "https://commons.wikimedia.org"
         }
-      ]
+      ],
+      "pricingMode": "manual_support_quote"
     },
     {
       "id": "catalog-136",
@@ -5428,7 +5629,7 @@ window.TESLA_DATA = {
       "detail": "Indicative catalogue entry only. This is not confirmation of Tesla-manufactured stock, seller ownership, compatibility, installation, or availability. Request a written quote and verify all specifications before purchase.",
       "image": "https://images.unsplash.com/photo-1497366754035-f200968a6e72?auto=format&fit=crop&w=1200&q=85",
       "imageAlt": "Solar plus battery home design — illustrative category photograph",
-      "priceLabel": "Request quote",
+      "priceLabel": "Order request — support will confirm and update the price manually",
       "supplierType": "Independent enquiry / service listing",
       "gallery": [
         {
@@ -5455,7 +5656,8 @@ window.TESLA_DATA = {
           "credit": "Real illustrative photograph; attribution and reuse terms on source page",
           "licenseUrl": "https://commons.wikimedia.org"
         }
-      ]
+      ],
+      "pricingMode": "manual_support_quote"
     },
     {
       "id": "catalog-137",
@@ -5465,7 +5667,7 @@ window.TESLA_DATA = {
       "detail": "Indicative catalogue entry only. This is not confirmation of Tesla-manufactured stock, seller ownership, compatibility, installation, or availability. Request a written quote and verify all specifications before purchase.",
       "image": "https://images.unsplash.com/photo-1497366754035-f200968a6e72?auto=format&fit=crop&w=1200&q=85",
       "imageAlt": "Solar plus EV charging home design — illustrative category photograph",
-      "priceLabel": "Request quote",
+      "priceLabel": "Order request — support will confirm and update the price manually",
       "supplierType": "Independent enquiry / service listing",
       "gallery": [
         {
@@ -5492,7 +5694,8 @@ window.TESLA_DATA = {
           "credit": "Real illustrative photograph; attribution and reuse terms on source page",
           "licenseUrl": "https://commons.wikimedia.org"
         }
-      ]
+      ],
+      "pricingMode": "manual_support_quote"
     },
     {
       "id": "catalog-138",
@@ -5502,7 +5705,7 @@ window.TESLA_DATA = {
       "detail": "Indicative catalogue entry only. This is not confirmation of Tesla-manufactured stock, seller ownership, compatibility, installation, or availability. Request a written quote and verify all specifications before purchase.",
       "image": "https://images.unsplash.com/photo-1497366754035-f200968a6e72?auto=format&fit=crop&w=1200&q=85",
       "imageAlt": "Backup-ready home consultation — illustrative category photograph",
-      "priceLabel": "Request quote",
+      "priceLabel": "Order request — support will confirm and update the price manually",
       "supplierType": "Independent enquiry / service listing",
       "gallery": [
         {
@@ -5529,7 +5732,8 @@ window.TESLA_DATA = {
           "credit": "Real illustrative photograph; attribution and reuse terms on source page",
           "licenseUrl": "https://commons.wikimedia.org"
         }
-      ]
+      ],
+      "pricingMode": "manual_support_quote"
     },
     {
       "id": "catalog-139",
@@ -5539,7 +5743,7 @@ window.TESLA_DATA = {
       "detail": "Indicative catalogue entry only. This is not confirmation of Tesla-manufactured stock, seller ownership, compatibility, installation, or availability. Request a written quote and verify all specifications before purchase.",
       "image": "https://images.unsplash.com/photo-1497366754035-f200968a6e72?auto=format&fit=crop&w=1200&q=85",
       "imageAlt": "Home energy resilience plan — illustrative category photograph",
-      "priceLabel": "Request quote",
+      "priceLabel": "Order request — support will confirm and update the price manually",
       "supplierType": "Independent enquiry / service listing",
       "gallery": [
         {
@@ -5566,7 +5770,8 @@ window.TESLA_DATA = {
           "credit": "Real illustrative photograph; attribution and reuse terms on source page",
           "licenseUrl": "https://commons.wikimedia.org"
         }
-      ]
+      ],
+      "pricingMode": "manual_support_quote"
     },
     {
       "id": "catalog-140",
@@ -5576,7 +5781,7 @@ window.TESLA_DATA = {
       "detail": "Indicative catalogue entry only. This is not confirmation of Tesla-manufactured stock, seller ownership, compatibility, installation, or availability. Request a written quote and verify all specifications before purchase.",
       "image": "https://images.unsplash.com/photo-1497366754035-f200968a6e72?auto=format&fit=crop&w=1200&q=85",
       "imageAlt": "Time-of-use optimization setup — illustrative category photograph",
-      "priceLabel": "Request quote",
+      "priceLabel": "Order request — support will confirm and update the price manually",
       "supplierType": "Independent enquiry / service listing",
       "gallery": [
         {
@@ -5603,7 +5808,8 @@ window.TESLA_DATA = {
           "credit": "Real illustrative photograph; attribution and reuse terms on source page",
           "licenseUrl": "https://commons.wikimedia.org"
         }
-      ]
+      ],
+      "pricingMode": "manual_support_quote"
     },
     {
       "id": "catalog-141",
@@ -5613,7 +5819,7 @@ window.TESLA_DATA = {
       "detail": "Indicative catalogue entry only. This is not confirmation of Tesla-manufactured stock, seller ownership, compatibility, installation, or availability. Request a written quote and verify all specifications before purchase.",
       "image": "https://images.unsplash.com/photo-1497366754035-f200968a6e72?auto=format&fit=crop&w=1200&q=85",
       "imageAlt": "Peak-demand reduction plan — illustrative category photograph",
-      "priceLabel": "Request quote",
+      "priceLabel": "Order request — support will confirm and update the price manually",
       "supplierType": "Independent enquiry / service listing",
       "gallery": [
         {
@@ -5640,7 +5846,8 @@ window.TESLA_DATA = {
           "credit": "Real illustrative photograph; attribution and reuse terms on source page",
           "licenseUrl": "https://commons.wikimedia.org"
         }
-      ]
+      ],
+      "pricingMode": "manual_support_quote"
     },
     {
       "id": "catalog-142",
@@ -5650,7 +5857,7 @@ window.TESLA_DATA = {
       "detail": "Indicative catalogue entry only. This is not confirmation of Tesla-manufactured stock, seller ownership, compatibility, installation, or availability. Request a written quote and verify all specifications before purchase.",
       "image": "https://images.unsplash.com/photo-1497366754035-f200968a6e72?auto=format&fit=crop&w=1200&q=85",
       "imageAlt": "Home battery placement assessment — illustrative category photograph",
-      "priceLabel": "Request quote",
+      "priceLabel": "Order request — support will confirm and update the price manually",
       "supplierType": "Independent enquiry / service listing",
       "gallery": [
         {
@@ -5677,7 +5884,8 @@ window.TESLA_DATA = {
           "credit": "Real illustrative photograph; attribution and reuse terms on source page",
           "licenseUrl": "https://commons.wikimedia.org"
         }
-      ]
+      ],
+      "pricingMode": "manual_support_quote"
     },
     {
       "id": "catalog-143",
@@ -5687,7 +5895,7 @@ window.TESLA_DATA = {
       "detail": "Indicative catalogue entry only. This is not confirmation of Tesla-manufactured stock, seller ownership, compatibility, installation, or availability. Request a written quote and verify all specifications before purchase.",
       "image": "https://images.unsplash.com/photo-1497366754035-f200968a6e72?auto=format&fit=crop&w=1200&q=85",
       "imageAlt": "Garage energy upgrade plan — illustrative category photograph",
-      "priceLabel": "Request quote",
+      "priceLabel": "Order request — support will confirm and update the price manually",
       "supplierType": "Independent enquiry / service listing",
       "gallery": [
         {
@@ -5714,7 +5922,8 @@ window.TESLA_DATA = {
           "credit": "Real illustrative photograph; attribution and reuse terms on source page",
           "licenseUrl": "https://commons.wikimedia.org"
         }
-      ]
+      ],
+      "pricingMode": "manual_support_quote"
     },
     {
       "id": "catalog-144",
@@ -5724,7 +5933,7 @@ window.TESLA_DATA = {
       "detail": "Indicative catalogue entry only. This is not confirmation of Tesla-manufactured stock, seller ownership, compatibility, installation, or availability. Request a written quote and verify all specifications before purchase.",
       "image": "https://images.unsplash.com/photo-1497366754035-f200968a6e72?auto=format&fit=crop&w=1200&q=85",
       "imageAlt": "New-build energy planning — illustrative category photograph",
-      "priceLabel": "Request quote",
+      "priceLabel": "Order request — support will confirm and update the price manually",
       "supplierType": "Independent enquiry / service listing",
       "gallery": [
         {
@@ -5751,7 +5960,8 @@ window.TESLA_DATA = {
           "credit": "Real illustrative photograph; attribution and reuse terms on source page",
           "licenseUrl": "https://commons.wikimedia.org"
         }
-      ]
+      ],
+      "pricingMode": "manual_support_quote"
     },
     {
       "id": "catalog-145",
@@ -5761,7 +5971,7 @@ window.TESLA_DATA = {
       "detail": "Indicative catalogue entry only. This is not confirmation of Tesla-manufactured stock, seller ownership, compatibility, installation, or availability. Request a written quote and verify all specifications before purchase.",
       "image": "https://images.unsplash.com/photo-1497366754035-f200968a6e72?auto=format&fit=crop&w=1200&q=85",
       "imageAlt": "Renovation energy planning — illustrative category photograph",
-      "priceLabel": "Request quote",
+      "priceLabel": "Order request — support will confirm and update the price manually",
       "supplierType": "Independent enquiry / service listing",
       "gallery": [
         {
@@ -5788,7 +5998,8 @@ window.TESLA_DATA = {
           "credit": "Real illustrative photograph; attribution and reuse terms on source page",
           "licenseUrl": "https://commons.wikimedia.org"
         }
-      ]
+      ],
+      "pricingMode": "manual_support_quote"
     },
     {
       "id": "catalog-146",
@@ -5798,7 +6009,7 @@ window.TESLA_DATA = {
       "detail": "Indicative catalogue entry only. This is not confirmation of Tesla-manufactured stock, seller ownership, compatibility, installation, or availability. Request a written quote and verify all specifications before purchase.",
       "image": "https://images.unsplash.com/photo-1497366754035-f200968a6e72?auto=format&fit=crop&w=1200&q=85",
       "imageAlt": "Small-home solar and storage concept — illustrative category photograph",
-      "priceLabel": "Request quote",
+      "priceLabel": "Order request — support will confirm and update the price manually",
       "supplierType": "Independent enquiry / service listing",
       "gallery": [
         {
@@ -5825,7 +6036,8 @@ window.TESLA_DATA = {
           "credit": "Real illustrative photograph; attribution and reuse terms on source page",
           "licenseUrl": "https://commons.wikimedia.org"
         }
-      ]
+      ],
+      "pricingMode": "manual_support_quote"
     },
     {
       "id": "catalog-147",
@@ -5835,7 +6047,7 @@ window.TESLA_DATA = {
       "detail": "Indicative catalogue entry only. This is not confirmation of Tesla-manufactured stock, seller ownership, compatibility, installation, or availability. Request a written quote and verify all specifications before purchase.",
       "image": "https://images.unsplash.com/photo-1497366754035-f200968a6e72?auto=format&fit=crop&w=1200&q=85",
       "imageAlt": "Large-home solar and storage concept — illustrative category photograph",
-      "priceLabel": "Request quote",
+      "priceLabel": "Order request — support will confirm and update the price manually",
       "supplierType": "Independent enquiry / service listing",
       "gallery": [
         {
@@ -5862,7 +6074,8 @@ window.TESLA_DATA = {
           "credit": "Real illustrative photograph; attribution and reuse terms on source page",
           "licenseUrl": "https://commons.wikimedia.org"
         }
-      ]
+      ],
+      "pricingMode": "manual_support_quote"
     },
     {
       "id": "catalog-148",
@@ -5872,7 +6085,7 @@ window.TESLA_DATA = {
       "detail": "Indicative catalogue entry only. This is not confirmation of Tesla-manufactured stock, seller ownership, compatibility, installation, or availability. Request a written quote and verify all specifications before purchase.",
       "image": "https://images.unsplash.com/photo-1497366754035-f200968a6e72?auto=format&fit=crop&w=1200&q=85",
       "imageAlt": "Multi-unit property energy review — illustrative category photograph",
-      "priceLabel": "Request quote",
+      "priceLabel": "Order request — support will confirm and update the price manually",
       "supplierType": "Independent enquiry / service listing",
       "gallery": [
         {
@@ -5899,7 +6112,8 @@ window.TESLA_DATA = {
           "credit": "Real illustrative photograph; attribution and reuse terms on source page",
           "licenseUrl": "https://commons.wikimedia.org"
         }
-      ]
+      ],
+      "pricingMode": "manual_support_quote"
     },
     {
       "id": "catalog-149",
@@ -5909,7 +6123,7 @@ window.TESLA_DATA = {
       "detail": "Indicative catalogue entry only. This is not confirmation of Tesla-manufactured stock, seller ownership, compatibility, installation, or availability. Request a written quote and verify all specifications before purchase.",
       "image": "https://images.unsplash.com/photo-1497366754035-f200968a6e72?auto=format&fit=crop&w=1200&q=85",
       "imageAlt": "Rental property energy review — illustrative category photograph",
-      "priceLabel": "Request quote",
+      "priceLabel": "Order request — support will confirm and update the price manually",
       "supplierType": "Independent enquiry / service listing",
       "gallery": [
         {
@@ -5936,7 +6150,8 @@ window.TESLA_DATA = {
           "credit": "Real illustrative photograph; attribution and reuse terms on source page",
           "licenseUrl": "https://commons.wikimedia.org"
         }
-      ]
+      ],
+      "pricingMode": "manual_support_quote"
     },
     {
       "id": "catalog-150",
@@ -5946,7 +6161,7 @@ window.TESLA_DATA = {
       "detail": "Indicative catalogue entry only. This is not confirmation of Tesla-manufactured stock, seller ownership, compatibility, installation, or availability. Request a written quote and verify all specifications before purchase.",
       "image": "https://images.unsplash.com/photo-1497366754035-f200968a6e72?auto=format&fit=crop&w=1200&q=85",
       "imageAlt": "Home office backup power plan — illustrative category photograph",
-      "priceLabel": "Request quote",
+      "priceLabel": "Order request — support will confirm and update the price manually",
       "supplierType": "Independent enquiry / service listing",
       "gallery": [
         {
@@ -5973,7 +6188,8 @@ window.TESLA_DATA = {
           "credit": "Real illustrative photograph; attribution and reuse terms on source page",
           "licenseUrl": "https://commons.wikimedia.org"
         }
-      ]
+      ],
+      "pricingMode": "manual_support_quote"
     },
     {
       "id": "catalog-151",
@@ -5983,7 +6199,7 @@ window.TESLA_DATA = {
       "detail": "Indicative catalogue entry only. This is not confirmation of Tesla-manufactured stock, seller ownership, compatibility, installation, or availability. Request a written quote and verify all specifications before purchase.",
       "image": "https://images.unsplash.com/photo-1497366754035-f200968a6e72?auto=format&fit=crop&w=1200&q=85",
       "imageAlt": "Home security backup power plan — illustrative category photograph",
-      "priceLabel": "Request quote",
+      "priceLabel": "Order request — support will confirm and update the price manually",
       "supplierType": "Independent enquiry / service listing",
       "gallery": [
         {
@@ -6010,7 +6226,8 @@ window.TESLA_DATA = {
           "credit": "Real illustrative photograph; attribution and reuse terms on source page",
           "licenseUrl": "https://commons.wikimedia.org"
         }
-      ]
+      ],
+      "pricingMode": "manual_support_quote"
     },
     {
       "id": "catalog-152",
@@ -6020,7 +6237,7 @@ window.TESLA_DATA = {
       "detail": "Indicative catalogue entry only. This is not confirmation of Tesla-manufactured stock, seller ownership, compatibility, installation, or availability. Request a written quote and verify all specifications before purchase.",
       "image": "https://images.unsplash.com/photo-1497366754035-f200968a6e72?auto=format&fit=crop&w=1200&q=85",
       "imageAlt": "Home network backup power plan — illustrative category photograph",
-      "priceLabel": "Request quote",
+      "priceLabel": "Order request — support will confirm and update the price manually",
       "supplierType": "Independent enquiry / service listing",
       "gallery": [
         {
@@ -6047,7 +6264,8 @@ window.TESLA_DATA = {
           "credit": "Real illustrative photograph; attribution and reuse terms on source page",
           "licenseUrl": "https://commons.wikimedia.org"
         }
-      ]
+      ],
+      "pricingMode": "manual_support_quote"
     },
     {
       "id": "catalog-153",
@@ -6057,7 +6275,7 @@ window.TESLA_DATA = {
       "detail": "Indicative catalogue entry only. This is not confirmation of Tesla-manufactured stock, seller ownership, compatibility, installation, or availability. Request a written quote and verify all specifications before purchase.",
       "image": "https://images.unsplash.com/photo-1497366754035-f200968a6e72?auto=format&fit=crop&w=1200&q=85",
       "imageAlt": "Kitchen essential-load backup plan — illustrative category photograph",
-      "priceLabel": "Request quote",
+      "priceLabel": "Order request — support will confirm and update the price manually",
       "supplierType": "Independent enquiry / service listing",
       "gallery": [
         {
@@ -6084,7 +6302,8 @@ window.TESLA_DATA = {
           "credit": "Real illustrative photograph; attribution and reuse terms on source page",
           "licenseUrl": "https://commons.wikimedia.org"
         }
-      ]
+      ],
+      "pricingMode": "manual_support_quote"
     },
     {
       "id": "catalog-154",
@@ -6094,7 +6313,7 @@ window.TESLA_DATA = {
       "detail": "Indicative catalogue entry only. This is not confirmation of Tesla-manufactured stock, seller ownership, compatibility, installation, or availability. Request a written quote and verify all specifications before purchase.",
       "image": "https://images.unsplash.com/photo-1497366754035-f200968a6e72?auto=format&fit=crop&w=1200&q=85",
       "imageAlt": "Home workshop power assessment — illustrative category photograph",
-      "priceLabel": "Request quote",
+      "priceLabel": "Order request — support will confirm and update the price manually",
       "supplierType": "Independent enquiry / service listing",
       "gallery": [
         {
@@ -6121,7 +6340,8 @@ window.TESLA_DATA = {
           "credit": "Real illustrative photograph; attribution and reuse terms on source page",
           "licenseUrl": "https://commons.wikimedia.org"
         }
-      ]
+      ],
+      "pricingMode": "manual_support_quote"
     },
     {
       "id": "catalog-155",
@@ -6131,7 +6351,7 @@ window.TESLA_DATA = {
       "detail": "Indicative catalogue entry only. This is not confirmation of Tesla-manufactured stock, seller ownership, compatibility, installation, or availability. Request a written quote and verify all specifications before purchase.",
       "image": "https://images.unsplash.com/photo-1497366754035-f200968a6e72?auto=format&fit=crop&w=1200&q=85",
       "imageAlt": "Outdoor lighting backup plan — illustrative category photograph",
-      "priceLabel": "Request quote",
+      "priceLabel": "Order request — support will confirm and update the price manually",
       "supplierType": "Independent enquiry / service listing",
       "gallery": [
         {
@@ -6158,7 +6378,8 @@ window.TESLA_DATA = {
           "credit": "Real illustrative photograph; attribution and reuse terms on source page",
           "licenseUrl": "https://commons.wikimedia.org"
         }
-      ]
+      ],
+      "pricingMode": "manual_support_quote"
     },
     {
       "id": "catalog-156",
@@ -6168,7 +6389,7 @@ window.TESLA_DATA = {
       "detail": "Indicative catalogue entry only. This is not confirmation of Tesla-manufactured stock, seller ownership, compatibility, installation, or availability. Request a written quote and verify all specifications before purchase.",
       "image": "https://images.unsplash.com/photo-1497366754035-f200968a6e72?auto=format&fit=crop&w=1200&q=85",
       "imageAlt": "Home energy maintenance plan — illustrative category photograph",
-      "priceLabel": "Request quote",
+      "priceLabel": "Order request — support will confirm and update the price manually",
       "supplierType": "Independent enquiry / service listing",
       "gallery": [
         {
@@ -6195,7 +6416,8 @@ window.TESLA_DATA = {
           "credit": "Real illustrative photograph; attribution and reuse terms on source page",
           "licenseUrl": "https://commons.wikimedia.org"
         }
-      ]
+      ],
+      "pricingMode": "manual_support_quote"
     },
     {
       "id": "catalog-157",
@@ -6205,7 +6427,7 @@ window.TESLA_DATA = {
       "detail": "Indicative catalogue entry only. This is not confirmation of Tesla-manufactured stock, seller ownership, compatibility, installation, or availability. Request a written quote and verify all specifications before purchase.",
       "image": "https://images.unsplash.com/photo-1497366754035-f200968a6e72?auto=format&fit=crop&w=1200&q=85",
       "imageAlt": "Annual solar performance review — illustrative category photograph",
-      "priceLabel": "Request quote",
+      "priceLabel": "Order request — support will confirm and update the price manually",
       "supplierType": "Independent enquiry / service listing",
       "gallery": [
         {
@@ -6232,7 +6454,8 @@ window.TESLA_DATA = {
           "credit": "Real illustrative photograph; attribution and reuse terms on source page",
           "licenseUrl": "https://commons.wikimedia.org"
         }
-      ]
+      ],
+      "pricingMode": "manual_support_quote"
     },
     {
       "id": "catalog-158",
@@ -6242,7 +6465,7 @@ window.TESLA_DATA = {
       "detail": "Indicative catalogue entry only. This is not confirmation of Tesla-manufactured stock, seller ownership, compatibility, installation, or availability. Request a written quote and verify all specifications before purchase.",
       "image": "https://images.unsplash.com/photo-1497366754035-f200968a6e72?auto=format&fit=crop&w=1200&q=85",
       "imageAlt": "Annual battery health review — illustrative category photograph",
-      "priceLabel": "Request quote",
+      "priceLabel": "Order request — support will confirm and update the price manually",
       "supplierType": "Independent enquiry / service listing",
       "gallery": [
         {
@@ -6269,7 +6492,8 @@ window.TESLA_DATA = {
           "credit": "Real illustrative photograph; attribution and reuse terms on source page",
           "licenseUrl": "https://commons.wikimedia.org"
         }
-      ]
+      ],
+      "pricingMode": "manual_support_quote"
     },
     {
       "id": "catalog-159",
@@ -6279,7 +6503,7 @@ window.TESLA_DATA = {
       "detail": "Indicative catalogue entry only. This is not confirmation of Tesla-manufactured stock, seller ownership, compatibility, installation, or availability. Request a written quote and verify all specifications before purchase.",
       "image": "https://images.unsplash.com/photo-1497366754035-f200968a6e72?auto=format&fit=crop&w=1200&q=85",
       "imageAlt": "Home energy system commissioning — illustrative category photograph",
-      "priceLabel": "Request quote",
+      "priceLabel": "Order request — support will confirm and update the price manually",
       "supplierType": "Independent enquiry / service listing",
       "gallery": [
         {
@@ -6306,7 +6530,8 @@ window.TESLA_DATA = {
           "credit": "Real illustrative photograph; attribution and reuse terms on source page",
           "licenseUrl": "https://commons.wikimedia.org"
         }
-      ]
+      ],
+      "pricingMode": "manual_support_quote"
     },
     {
       "id": "catalog-160",
@@ -6316,7 +6541,7 @@ window.TESLA_DATA = {
       "detail": "Indicative catalogue entry only. This is not confirmation of Tesla-manufactured stock, seller ownership, compatibility, installation, or availability. Request a written quote and verify all specifications before purchase.",
       "image": "https://images.unsplash.com/photo-1497366754035-f200968a6e72?auto=format&fit=crop&w=1200&q=85",
       "imageAlt": "Home energy support visit — illustrative category photograph",
-      "priceLabel": "Request quote",
+      "priceLabel": "Order request — support will confirm and update the price manually",
       "supplierType": "Independent enquiry / service listing",
       "gallery": [
         {
@@ -6343,7 +6568,8 @@ window.TESLA_DATA = {
           "credit": "Real illustrative photograph; attribution and reuse terms on source page",
           "licenseUrl": "https://commons.wikimedia.org"
         }
-      ]
+      ],
+      "pricingMode": "manual_support_quote"
     },
     {
       "id": "catalog-161",
@@ -6353,7 +6579,7 @@ window.TESLA_DATA = {
       "detail": "Indicative catalogue entry only. This is not confirmation of Tesla-manufactured stock, seller ownership, compatibility, installation, or availability. Request a written quote and verify all specifications before purchase.",
       "image": "https://images.unsplash.com/photo-1600585154340-be6161a56a0c?auto=format&fit=crop&w=1200&q=85",
       "imageAlt": "Solar-ready home design consultation — illustrative category photograph",
-      "priceLabel": "Request quote",
+      "priceLabel": "Order request — support will confirm and update the price manually",
       "supplierType": "Independent enquiry / service listing",
       "gallery": [
         {
@@ -6380,7 +6606,8 @@ window.TESLA_DATA = {
           "credit": "Real illustrative photograph; attribution and reuse terms on source page",
           "licenseUrl": "https://commons.wikimedia.org"
         }
-      ]
+      ],
+      "pricingMode": "manual_support_quote"
     },
     {
       "id": "catalog-162",
@@ -6390,7 +6617,7 @@ window.TESLA_DATA = {
       "detail": "Indicative catalogue entry only. This is not confirmation of Tesla-manufactured stock, seller ownership, compatibility, installation, or availability. Request a written quote and verify all specifications before purchase.",
       "image": "https://images.unsplash.com/photo-1600585154340-be6161a56a0c?auto=format&fit=crop&w=1200&q=85",
       "imageAlt": "Energy-efficient home planning package — illustrative category photograph",
-      "priceLabel": "Request quote",
+      "priceLabel": "Order request — support will confirm and update the price manually",
       "supplierType": "Independent enquiry / service listing",
       "gallery": [
         {
@@ -6417,7 +6644,8 @@ window.TESLA_DATA = {
           "credit": "Real illustrative photograph; attribution and reuse terms on source page",
           "licenseUrl": "https://commons.wikimedia.org"
         }
-      ]
+      ],
+      "pricingMode": "manual_support_quote"
     },
     {
       "id": "catalog-163",
@@ -6427,7 +6655,7 @@ window.TESLA_DATA = {
       "detail": "Indicative catalogue entry only. This is not confirmation of Tesla-manufactured stock, seller ownership, compatibility, installation, or availability. Request a written quote and verify all specifications before purchase.",
       "image": "https://images.unsplash.com/photo-1600585154340-be6161a56a0c?auto=format&fit=crop&w=1200&q=85",
       "imageAlt": "Smart-home wiring consultation — illustrative category photograph",
-      "priceLabel": "Request quote",
+      "priceLabel": "Order request — support will confirm and update the price manually",
       "supplierType": "Independent enquiry / service listing",
       "gallery": [
         {
@@ -6454,7 +6682,8 @@ window.TESLA_DATA = {
           "credit": "Real illustrative photograph; attribution and reuse terms on source page",
           "licenseUrl": "https://commons.wikimedia.org"
         }
-      ]
+      ],
+      "pricingMode": "manual_support_quote"
     },
     {
       "id": "catalog-164",
@@ -6464,7 +6693,7 @@ window.TESLA_DATA = {
       "detail": "Indicative catalogue entry only. This is not confirmation of Tesla-manufactured stock, seller ownership, compatibility, installation, or availability. Request a written quote and verify all specifications before purchase.",
       "image": "https://images.unsplash.com/photo-1600585154340-be6161a56a0c?auto=format&fit=crop&w=1200&q=85",
       "imageAlt": "Solar roof home feasibility package — illustrative category photograph",
-      "priceLabel": "Request quote",
+      "priceLabel": "Order request — support will confirm and update the price manually",
       "supplierType": "Independent enquiry / service listing",
       "gallery": [
         {
@@ -6491,7 +6720,8 @@ window.TESLA_DATA = {
           "credit": "Real illustrative photograph; attribution and reuse terms on source page",
           "licenseUrl": "https://commons.wikimedia.org"
         }
-      ]
+      ],
+      "pricingMode": "manual_support_quote"
     },
     {
       "id": "catalog-165",
@@ -6501,7 +6731,7 @@ window.TESLA_DATA = {
       "detail": "Indicative catalogue entry only. This is not confirmation of Tesla-manufactured stock, seller ownership, compatibility, installation, or availability. Request a written quote and verify all specifications before purchase.",
       "image": "https://images.unsplash.com/photo-1600585154340-be6161a56a0c?auto=format&fit=crop&w=1200&q=85",
       "imageAlt": "Battery-ready home electrical package — illustrative category photograph",
-      "priceLabel": "Request quote",
+      "priceLabel": "Order request — support will confirm and update the price manually",
       "supplierType": "Independent enquiry / service listing",
       "gallery": [
         {
@@ -6528,7 +6758,8 @@ window.TESLA_DATA = {
           "credit": "Real illustrative photograph; attribution and reuse terms on source page",
           "licenseUrl": "https://commons.wikimedia.org"
         }
-      ]
+      ],
+      "pricingMode": "manual_support_quote"
     },
     {
       "id": "catalog-166",
@@ -6538,7 +6769,7 @@ window.TESLA_DATA = {
       "detail": "Indicative catalogue entry only. This is not confirmation of Tesla-manufactured stock, seller ownership, compatibility, installation, or availability. Request a written quote and verify all specifications before purchase.",
       "image": "https://images.unsplash.com/photo-1600585154340-be6161a56a0c?auto=format&fit=crop&w=1200&q=85",
       "imageAlt": "EV-ready garage planning package — illustrative category photograph",
-      "priceLabel": "Request quote",
+      "priceLabel": "Order request — support will confirm and update the price manually",
       "supplierType": "Independent enquiry / service listing",
       "gallery": [
         {
@@ -6565,7 +6796,8 @@ window.TESLA_DATA = {
           "credit": "Real illustrative photograph; attribution and reuse terms on source page",
           "licenseUrl": "https://commons.wikimedia.org"
         }
-      ]
+      ],
+      "pricingMode": "manual_support_quote"
     },
     {
       "id": "catalog-167",
@@ -6575,7 +6807,7 @@ window.TESLA_DATA = {
       "detail": "Indicative catalogue entry only. This is not confirmation of Tesla-manufactured stock, seller ownership, compatibility, installation, or availability. Request a written quote and verify all specifications before purchase.",
       "image": "https://images.unsplash.com/photo-1600585154340-be6161a56a0c?auto=format&fit=crop&w=1200&q=85",
       "imageAlt": "New residential build energy package — illustrative category photograph",
-      "priceLabel": "Request quote",
+      "priceLabel": "Order request — support will confirm and update the price manually",
       "supplierType": "Independent enquiry / service listing",
       "gallery": [
         {
@@ -6602,7 +6834,8 @@ window.TESLA_DATA = {
           "credit": "Real illustrative photograph; attribution and reuse terms on source page",
           "licenseUrl": "https://commons.wikimedia.org"
         }
-      ]
+      ],
+      "pricingMode": "manual_support_quote"
     },
     {
       "id": "catalog-168",
@@ -6612,7 +6845,7 @@ window.TESLA_DATA = {
       "detail": "Indicative catalogue entry only. This is not confirmation of Tesla-manufactured stock, seller ownership, compatibility, installation, or availability. Request a written quote and verify all specifications before purchase.",
       "image": "https://images.unsplash.com/photo-1600585154340-be6161a56a0c?auto=format&fit=crop&w=1200&q=85",
       "imageAlt": "Existing home energy upgrade package — illustrative category photograph",
-      "priceLabel": "Request quote",
+      "priceLabel": "Order request — support will confirm and update the price manually",
       "supplierType": "Independent enquiry / service listing",
       "gallery": [
         {
@@ -6639,7 +6872,8 @@ window.TESLA_DATA = {
           "credit": "Real illustrative photograph; attribution and reuse terms on source page",
           "licenseUrl": "https://commons.wikimedia.org"
         }
-      ]
+      ],
+      "pricingMode": "manual_support_quote"
     },
     {
       "id": "catalog-169",
@@ -6649,7 +6883,7 @@ window.TESLA_DATA = {
       "detail": "Indicative catalogue entry only. This is not confirmation of Tesla-manufactured stock, seller ownership, compatibility, installation, or availability. Request a written quote and verify all specifications before purchase.",
       "image": "https://images.unsplash.com/photo-1600585154340-be6161a56a0c?auto=format&fit=crop&w=1200&q=85",
       "imageAlt": "Remote property solar feasibility package — illustrative category photograph",
-      "priceLabel": "Request quote",
+      "priceLabel": "Order request — support will confirm and update the price manually",
       "supplierType": "Independent enquiry / service listing",
       "gallery": [
         {
@@ -6676,7 +6910,8 @@ window.TESLA_DATA = {
           "credit": "Real illustrative photograph; attribution and reuse terms on source page",
           "licenseUrl": "https://commons.wikimedia.org"
         }
-      ]
+      ],
+      "pricingMode": "manual_support_quote"
     },
     {
       "id": "catalog-170",
@@ -6686,7 +6921,7 @@ window.TESLA_DATA = {
       "detail": "Indicative catalogue entry only. This is not confirmation of Tesla-manufactured stock, seller ownership, compatibility, installation, or availability. Request a written quote and verify all specifications before purchase.",
       "image": "https://images.unsplash.com/photo-1600585154340-be6161a56a0c?auto=format&fit=crop&w=1200&q=85",
       "imageAlt": "Rural home backup power consultation — illustrative category photograph",
-      "priceLabel": "Request quote",
+      "priceLabel": "Order request — support will confirm and update the price manually",
       "supplierType": "Independent enquiry / service listing",
       "gallery": [
         {
@@ -6713,7 +6948,8 @@ window.TESLA_DATA = {
           "credit": "Real illustrative photograph; attribution and reuse terms on source page",
           "licenseUrl": "https://commons.wikimedia.org"
         }
-      ]
+      ],
+      "pricingMode": "manual_support_quote"
     },
     {
       "id": "catalog-171",
@@ -6723,7 +6959,7 @@ window.TESLA_DATA = {
       "detail": "Indicative catalogue entry only. This is not confirmation of Tesla-manufactured stock, seller ownership, compatibility, installation, or availability. Request a written quote and verify all specifications before purchase.",
       "image": "https://images.unsplash.com/photo-1600585154340-be6161a56a0c?auto=format&fit=crop&w=1200&q=85",
       "imageAlt": "Urban home energy assessment — illustrative category photograph",
-      "priceLabel": "Request quote",
+      "priceLabel": "Order request — support will confirm and update the price manually",
       "supplierType": "Independent enquiry / service listing",
       "gallery": [
         {
@@ -6750,7 +6986,8 @@ window.TESLA_DATA = {
           "credit": "Real illustrative photograph; attribution and reuse terms on source page",
           "licenseUrl": "https://commons.wikimedia.org"
         }
-      ]
+      ],
+      "pricingMode": "manual_support_quote"
     },
     {
       "id": "catalog-172",
@@ -6760,7 +6997,7 @@ window.TESLA_DATA = {
       "detail": "Indicative catalogue entry only. This is not confirmation of Tesla-manufactured stock, seller ownership, compatibility, installation, or availability. Request a written quote and verify all specifications before purchase.",
       "image": "https://images.unsplash.com/photo-1600585154340-be6161a56a0c?auto=format&fit=crop&w=1200&q=85",
       "imageAlt": "Coastal home solar suitability review — illustrative category photograph",
-      "priceLabel": "Request quote",
+      "priceLabel": "Order request — support will confirm and update the price manually",
       "supplierType": "Independent enquiry / service listing",
       "gallery": [
         {
@@ -6787,7 +7024,8 @@ window.TESLA_DATA = {
           "credit": "Real illustrative photograph; attribution and reuse terms on source page",
           "licenseUrl": "https://commons.wikimedia.org"
         }
-      ]
+      ],
+      "pricingMode": "manual_support_quote"
     },
     {
       "id": "catalog-173",
@@ -6797,7 +7035,7 @@ window.TESLA_DATA = {
       "detail": "Indicative catalogue entry only. This is not confirmation of Tesla-manufactured stock, seller ownership, compatibility, installation, or availability. Request a written quote and verify all specifications before purchase.",
       "image": "https://images.unsplash.com/photo-1600585154340-be6161a56a0c?auto=format&fit=crop&w=1200&q=85",
       "imageAlt": "Hot-climate home energy plan — illustrative category photograph",
-      "priceLabel": "Request quote",
+      "priceLabel": "Order request — support will confirm and update the price manually",
       "supplierType": "Independent enquiry / service listing",
       "gallery": [
         {
@@ -6824,7 +7062,8 @@ window.TESLA_DATA = {
           "credit": "Real illustrative photograph; attribution and reuse terms on source page",
           "licenseUrl": "https://commons.wikimedia.org"
         }
-      ]
+      ],
+      "pricingMode": "manual_support_quote"
     },
     {
       "id": "catalog-174",
@@ -6834,7 +7073,7 @@ window.TESLA_DATA = {
       "detail": "Indicative catalogue entry only. This is not confirmation of Tesla-manufactured stock, seller ownership, compatibility, installation, or availability. Request a written quote and verify all specifications before purchase.",
       "image": "https://images.unsplash.com/photo-1600585154340-be6161a56a0c?auto=format&fit=crop&w=1200&q=85",
       "imageAlt": "Multi-bedroom home energy plan — illustrative category photograph",
-      "priceLabel": "Request quote",
+      "priceLabel": "Order request — support will confirm and update the price manually",
       "supplierType": "Independent enquiry / service listing",
       "gallery": [
         {
@@ -6861,7 +7100,8 @@ window.TESLA_DATA = {
           "credit": "Real illustrative photograph; attribution and reuse terms on source page",
           "licenseUrl": "https://commons.wikimedia.org"
         }
-      ]
+      ],
+      "pricingMode": "manual_support_quote"
     },
     {
       "id": "catalog-175",
@@ -6871,7 +7111,7 @@ window.TESLA_DATA = {
       "detail": "Indicative catalogue entry only. This is not confirmation of Tesla-manufactured stock, seller ownership, compatibility, installation, or availability. Request a written quote and verify all specifications before purchase.",
       "image": "https://images.unsplash.com/photo-1600585154340-be6161a56a0c?auto=format&fit=crop&w=1200&q=85",
       "imageAlt": "Compact home energy plan — illustrative category photograph",
-      "priceLabel": "Request quote",
+      "priceLabel": "Order request — support will confirm and update the price manually",
       "supplierType": "Independent enquiry / service listing",
       "gallery": [
         {
@@ -6898,7 +7138,8 @@ window.TESLA_DATA = {
           "credit": "Real illustrative photograph; attribution and reuse terms on source page",
           "licenseUrl": "https://commons.wikimedia.org"
         }
-      ]
+      ],
+      "pricingMode": "manual_support_quote"
     },
     {
       "id": "catalog-176",
@@ -6908,7 +7149,7 @@ window.TESLA_DATA = {
       "detail": "Indicative catalogue entry only. This is not confirmation of Tesla-manufactured stock, seller ownership, compatibility, installation, or availability. Request a written quote and verify all specifications before purchase.",
       "image": "https://images.unsplash.com/photo-1600585154340-be6161a56a0c?auto=format&fit=crop&w=1200&q=85",
       "imageAlt": "Two-storey home energy plan — illustrative category photograph",
-      "priceLabel": "Request quote",
+      "priceLabel": "Order request — support will confirm and update the price manually",
       "supplierType": "Independent enquiry / service listing",
       "gallery": [
         {
@@ -6935,7 +7176,8 @@ window.TESLA_DATA = {
           "credit": "Real illustrative photograph; attribution and reuse terms on source page",
           "licenseUrl": "https://commons.wikimedia.org"
         }
-      ]
+      ],
+      "pricingMode": "manual_support_quote"
     },
     {
       "id": "catalog-177",
@@ -6945,7 +7187,7 @@ window.TESLA_DATA = {
       "detail": "Indicative catalogue entry only. This is not confirmation of Tesla-manufactured stock, seller ownership, compatibility, installation, or availability. Request a written quote and verify all specifications before purchase.",
       "image": "https://images.unsplash.com/photo-1600585154340-be6161a56a0c?auto=format&fit=crop&w=1200&q=85",
       "imageAlt": "Home extension energy review — illustrative category photograph",
-      "priceLabel": "Request quote",
+      "priceLabel": "Order request — support will confirm and update the price manually",
       "supplierType": "Independent enquiry / service listing",
       "gallery": [
         {
@@ -6972,7 +7214,8 @@ window.TESLA_DATA = {
           "credit": "Real illustrative photograph; attribution and reuse terms on source page",
           "licenseUrl": "https://commons.wikimedia.org"
         }
-      ]
+      ],
+      "pricingMode": "manual_support_quote"
     },
     {
       "id": "catalog-178",
@@ -6982,7 +7225,7 @@ window.TESLA_DATA = {
       "detail": "Indicative catalogue entry only. This is not confirmation of Tesla-manufactured stock, seller ownership, compatibility, installation, or availability. Request a written quote and verify all specifications before purchase.",
       "image": "https://images.unsplash.com/photo-1600585154340-be6161a56a0c?auto=format&fit=crop&w=1200&q=85",
       "imageAlt": "Home renovation electrical review — illustrative category photograph",
-      "priceLabel": "Request quote",
+      "priceLabel": "Order request — support will confirm and update the price manually",
       "supplierType": "Independent enquiry / service listing",
       "gallery": [
         {
@@ -7009,7 +7252,8 @@ window.TESLA_DATA = {
           "credit": "Real illustrative photograph; attribution and reuse terms on source page",
           "licenseUrl": "https://commons.wikimedia.org"
         }
-      ]
+      ],
+      "pricingMode": "manual_support_quote"
     },
     {
       "id": "catalog-179",
@@ -7019,7 +7263,7 @@ window.TESLA_DATA = {
       "detail": "Indicative catalogue entry only. This is not confirmation of Tesla-manufactured stock, seller ownership, compatibility, installation, or availability. Request a written quote and verify all specifications before purchase.",
       "image": "https://images.unsplash.com/photo-1600585154340-be6161a56a0c?auto=format&fit=crop&w=1200&q=85",
       "imageAlt": "Home office energy upgrade — illustrative category photograph",
-      "priceLabel": "Request quote",
+      "priceLabel": "Order request — support will confirm and update the price manually",
       "supplierType": "Independent enquiry / service listing",
       "gallery": [
         {
@@ -7046,7 +7290,8 @@ window.TESLA_DATA = {
           "credit": "Real illustrative photograph; attribution and reuse terms on source page",
           "licenseUrl": "https://commons.wikimedia.org"
         }
-      ]
+      ],
+      "pricingMode": "manual_support_quote"
     },
     {
       "id": "catalog-180",
@@ -7056,7 +7301,7 @@ window.TESLA_DATA = {
       "detail": "Indicative catalogue entry only. This is not confirmation of Tesla-manufactured stock, seller ownership, compatibility, installation, or availability. Request a written quote and verify all specifications before purchase.",
       "image": "https://images.unsplash.com/photo-1600585154340-be6161a56a0c?auto=format&fit=crop&w=1200&q=85",
       "imageAlt": "Home workshop energy upgrade — illustrative category photograph",
-      "priceLabel": "Request quote",
+      "priceLabel": "Order request — support will confirm and update the price manually",
       "supplierType": "Independent enquiry / service listing",
       "gallery": [
         {
@@ -7083,7 +7328,8 @@ window.TESLA_DATA = {
           "credit": "Real illustrative photograph; attribution and reuse terms on source page",
           "licenseUrl": "https://commons.wikimedia.org"
         }
-      ]
+      ],
+      "pricingMode": "manual_support_quote"
     },
     {
       "id": "catalog-181",
@@ -7093,7 +7339,7 @@ window.TESLA_DATA = {
       "detail": "Indicative catalogue entry only. This is not confirmation of Tesla-manufactured stock, seller ownership, compatibility, installation, or availability. Request a written quote and verify all specifications before purchase.",
       "image": "https://images.unsplash.com/photo-1600585154340-be6161a56a0c?auto=format&fit=crop&w=1200&q=85",
       "imageAlt": "Small business solar consultation — illustrative category photograph",
-      "priceLabel": "Request quote",
+      "priceLabel": "Order request — support will confirm and update the price manually",
       "supplierType": "Independent enquiry / service listing",
       "gallery": [
         {
@@ -7120,7 +7366,8 @@ window.TESLA_DATA = {
           "credit": "Real illustrative photograph; attribution and reuse terms on source page",
           "licenseUrl": "https://commons.wikimedia.org"
         }
-      ]
+      ],
+      "pricingMode": "manual_support_quote"
     },
     {
       "id": "catalog-182",
@@ -7130,7 +7377,7 @@ window.TESLA_DATA = {
       "detail": "Indicative catalogue entry only. This is not confirmation of Tesla-manufactured stock, seller ownership, compatibility, installation, or availability. Request a written quote and verify all specifications before purchase.",
       "image": "https://images.unsplash.com/photo-1600585154340-be6161a56a0c?auto=format&fit=crop&w=1200&q=85",
       "imageAlt": "Retail premises energy assessment — illustrative category photograph",
-      "priceLabel": "Request quote",
+      "priceLabel": "Order request — support will confirm and update the price manually",
       "supplierType": "Independent enquiry / service listing",
       "gallery": [
         {
@@ -7157,7 +7404,8 @@ window.TESLA_DATA = {
           "credit": "Real illustrative photograph; attribution and reuse terms on source page",
           "licenseUrl": "https://commons.wikimedia.org"
         }
-      ]
+      ],
+      "pricingMode": "manual_support_quote"
     },
     {
       "id": "catalog-183",
@@ -7167,7 +7415,7 @@ window.TESLA_DATA = {
       "detail": "Indicative catalogue entry only. This is not confirmation of Tesla-manufactured stock, seller ownership, compatibility, installation, or availability. Request a written quote and verify all specifications before purchase.",
       "image": "https://images.unsplash.com/photo-1600585154340-be6161a56a0c?auto=format&fit=crop&w=1200&q=85",
       "imageAlt": "Office battery backup assessment — illustrative category photograph",
-      "priceLabel": "Request quote",
+      "priceLabel": "Order request — support will confirm and update the price manually",
       "supplierType": "Independent enquiry / service listing",
       "gallery": [
         {
@@ -7194,7 +7442,8 @@ window.TESLA_DATA = {
           "credit": "Real illustrative photograph; attribution and reuse terms on source page",
           "licenseUrl": "https://commons.wikimedia.org"
         }
-      ]
+      ],
+      "pricingMode": "manual_support_quote"
     },
     {
       "id": "catalog-184",
@@ -7204,7 +7453,7 @@ window.TESLA_DATA = {
       "detail": "Indicative catalogue entry only. This is not confirmation of Tesla-manufactured stock, seller ownership, compatibility, installation, or availability. Request a written quote and verify all specifications before purchase.",
       "image": "https://images.unsplash.com/photo-1600585154340-be6161a56a0c?auto=format&fit=crop&w=1200&q=85",
       "imageAlt": "Warehouse solar feasibility study — illustrative category photograph",
-      "priceLabel": "Request quote",
+      "priceLabel": "Order request — support will confirm and update the price manually",
       "supplierType": "Independent enquiry / service listing",
       "gallery": [
         {
@@ -7231,7 +7480,8 @@ window.TESLA_DATA = {
           "credit": "Real illustrative photograph; attribution and reuse terms on source page",
           "licenseUrl": "https://commons.wikimedia.org"
         }
-      ]
+      ],
+      "pricingMode": "manual_support_quote"
     },
     {
       "id": "catalog-185",
@@ -7241,7 +7491,7 @@ window.TESLA_DATA = {
       "detail": "Indicative catalogue entry only. This is not confirmation of Tesla-manufactured stock, seller ownership, compatibility, installation, or availability. Request a written quote and verify all specifications before purchase.",
       "image": "https://images.unsplash.com/photo-1600585154340-be6161a56a0c?auto=format&fit=crop&w=1200&q=85",
       "imageAlt": "Farm energy resilience consultation — illustrative category photograph",
-      "priceLabel": "Request quote",
+      "priceLabel": "Order request — support will confirm and update the price manually",
       "supplierType": "Independent enquiry / service listing",
       "gallery": [
         {
@@ -7268,7 +7518,8 @@ window.TESLA_DATA = {
           "credit": "Real illustrative photograph; attribution and reuse terms on source page",
           "licenseUrl": "https://commons.wikimedia.org"
         }
-      ]
+      ],
+      "pricingMode": "manual_support_quote"
     },
     {
       "id": "catalog-186",
@@ -7278,7 +7529,7 @@ window.TESLA_DATA = {
       "detail": "Indicative catalogue entry only. This is not confirmation of Tesla-manufactured stock, seller ownership, compatibility, installation, or availability. Request a written quote and verify all specifications before purchase.",
       "image": "https://images.unsplash.com/photo-1600585154340-be6161a56a0c?auto=format&fit=crop&w=1200&q=85",
       "imageAlt": "Guest house energy assessment — illustrative category photograph",
-      "priceLabel": "Request quote",
+      "priceLabel": "Order request — support will confirm and update the price manually",
       "supplierType": "Independent enquiry / service listing",
       "gallery": [
         {
@@ -7305,7 +7556,8 @@ window.TESLA_DATA = {
           "credit": "Real illustrative photograph; attribution and reuse terms on source page",
           "licenseUrl": "https://commons.wikimedia.org"
         }
-      ]
+      ],
+      "pricingMode": "manual_support_quote"
     },
     {
       "id": "catalog-187",
@@ -7315,7 +7567,7 @@ window.TESLA_DATA = {
       "detail": "Indicative catalogue entry only. This is not confirmation of Tesla-manufactured stock, seller ownership, compatibility, installation, or availability. Request a written quote and verify all specifications before purchase.",
       "image": "https://images.unsplash.com/photo-1600585154340-be6161a56a0c?auto=format&fit=crop&w=1200&q=85",
       "imageAlt": "Apartment block solar feasibility study — illustrative category photograph",
-      "priceLabel": "Request quote",
+      "priceLabel": "Order request — support will confirm and update the price manually",
       "supplierType": "Independent enquiry / service listing",
       "gallery": [
         {
@@ -7342,7 +7594,8 @@ window.TESLA_DATA = {
           "credit": "Real illustrative photograph; attribution and reuse terms on source page",
           "licenseUrl": "https://commons.wikimedia.org"
         }
-      ]
+      ],
+      "pricingMode": "manual_support_quote"
     },
     {
       "id": "catalog-188",
@@ -7352,7 +7605,7 @@ window.TESLA_DATA = {
       "detail": "Indicative catalogue entry only. This is not confirmation of Tesla-manufactured stock, seller ownership, compatibility, installation, or availability. Request a written quote and verify all specifications before purchase.",
       "image": "https://images.unsplash.com/photo-1600585154340-be6161a56a0c?auto=format&fit=crop&w=1200&q=85",
       "imageAlt": "Estate common-area energy plan — illustrative category photograph",
-      "priceLabel": "Request quote",
+      "priceLabel": "Order request — support will confirm and update the price manually",
       "supplierType": "Independent enquiry / service listing",
       "gallery": [
         {
@@ -7379,7 +7632,8 @@ window.TESLA_DATA = {
           "credit": "Real illustrative photograph; attribution and reuse terms on source page",
           "licenseUrl": "https://commons.wikimedia.org"
         }
-      ]
+      ],
+      "pricingMode": "manual_support_quote"
     },
     {
       "id": "catalog-189",
@@ -7389,7 +7643,7 @@ window.TESLA_DATA = {
       "detail": "Indicative catalogue entry only. This is not confirmation of Tesla-manufactured stock, seller ownership, compatibility, installation, or availability. Request a written quote and verify all specifications before purchase.",
       "image": "https://images.unsplash.com/photo-1600585154340-be6161a56a0c?auto=format&fit=crop&w=1200&q=85",
       "imageAlt": "Residential EV charging design — illustrative category photograph",
-      "priceLabel": "Request quote",
+      "priceLabel": "Order request — support will confirm and update the price manually",
       "supplierType": "Independent enquiry / service listing",
       "gallery": [
         {
@@ -7416,7 +7670,8 @@ window.TESLA_DATA = {
           "credit": "Real illustrative photograph; attribution and reuse terms on source page",
           "licenseUrl": "https://commons.wikimedia.org"
         }
-      ]
+      ],
+      "pricingMode": "manual_support_quote"
     },
     {
       "id": "catalog-190",
@@ -7426,7 +7681,7 @@ window.TESLA_DATA = {
       "detail": "Indicative catalogue entry only. This is not confirmation of Tesla-manufactured stock, seller ownership, compatibility, installation, or availability. Request a written quote and verify all specifications before purchase.",
       "image": "https://images.unsplash.com/photo-1600585154340-be6161a56a0c?auto=format&fit=crop&w=1200&q=85",
       "imageAlt": "Home solar maintenance agreement — illustrative category photograph",
-      "priceLabel": "Request quote",
+      "priceLabel": "Order request — support will confirm and update the price manually",
       "supplierType": "Independent enquiry / service listing",
       "gallery": [
         {
@@ -7453,7 +7708,8 @@ window.TESLA_DATA = {
           "credit": "Real illustrative photograph; attribution and reuse terms on source page",
           "licenseUrl": "https://commons.wikimedia.org"
         }
-      ]
+      ],
+      "pricingMode": "manual_support_quote"
     },
     {
       "id": "catalog-191",
@@ -7463,7 +7719,7 @@ window.TESLA_DATA = {
       "detail": "Indicative catalogue entry only. This is not confirmation of Tesla-manufactured stock, seller ownership, compatibility, installation, or availability. Request a written quote and verify all specifications before purchase.",
       "image": "https://images.unsplash.com/photo-1600585154340-be6161a56a0c?auto=format&fit=crop&w=1200&q=85",
       "imageAlt": "Home energy system design review — illustrative category photograph",
-      "priceLabel": "Request quote",
+      "priceLabel": "Order request — support will confirm and update the price manually",
       "supplierType": "Independent enquiry / service listing",
       "gallery": [
         {
@@ -7490,7 +7746,8 @@ window.TESLA_DATA = {
           "credit": "Real illustrative photograph; attribution and reuse terms on source page",
           "licenseUrl": "https://commons.wikimedia.org"
         }
-      ]
+      ],
+      "pricingMode": "manual_support_quote"
     },
     {
       "id": "catalog-192",
@@ -7500,7 +7757,7 @@ window.TESLA_DATA = {
       "detail": "Indicative catalogue entry only. This is not confirmation of Tesla-manufactured stock, seller ownership, compatibility, installation, or availability. Request a written quote and verify all specifications before purchase.",
       "image": "https://images.unsplash.com/photo-1600585154340-be6161a56a0c?auto=format&fit=crop&w=1200&q=85",
       "imageAlt": "Solar-powered home charging concept — illustrative category photograph",
-      "priceLabel": "Request quote",
+      "priceLabel": "Order request — support will confirm and update the price manually",
       "supplierType": "Independent enquiry / service listing",
       "gallery": [
         {
@@ -7527,7 +7784,8 @@ window.TESLA_DATA = {
           "credit": "Real illustrative photograph; attribution and reuse terms on source page",
           "licenseUrl": "https://commons.wikimedia.org"
         }
-      ]
+      ],
+      "pricingMode": "manual_support_quote"
     },
     {
       "id": "catalog-193",
@@ -7537,7 +7795,7 @@ window.TESLA_DATA = {
       "detail": "Indicative catalogue entry only. This is not confirmation of Tesla-manufactured stock, seller ownership, compatibility, installation, or availability. Request a written quote and verify all specifications before purchase.",
       "image": "https://images.unsplash.com/photo-1600585154340-be6161a56a0c?auto=format&fit=crop&w=1200&q=85",
       "imageAlt": "Battery-backed home essentials package — illustrative category photograph",
-      "priceLabel": "Request quote",
+      "priceLabel": "Order request — support will confirm and update the price manually",
       "supplierType": "Independent enquiry / service listing",
       "gallery": [
         {
@@ -7564,7 +7822,8 @@ window.TESLA_DATA = {
           "credit": "Real illustrative photograph; attribution and reuse terms on source page",
           "licenseUrl": "https://commons.wikimedia.org"
         }
-      ]
+      ],
+      "pricingMode": "manual_support_quote"
     },
     {
       "id": "catalog-194",
@@ -7574,7 +7833,7 @@ window.TESLA_DATA = {
       "detail": "Indicative catalogue entry only. This is not confirmation of Tesla-manufactured stock, seller ownership, compatibility, installation, or availability. Request a written quote and verify all specifications before purchase.",
       "image": "https://images.unsplash.com/photo-1600585154340-be6161a56a0c?auto=format&fit=crop&w=1200&q=85",
       "imageAlt": "Home energy monitoring service plan — illustrative category photograph",
-      "priceLabel": "Request quote",
+      "priceLabel": "Order request — support will confirm and update the price manually",
       "supplierType": "Independent enquiry / service listing",
       "gallery": [
         {
@@ -7601,7 +7860,8 @@ window.TESLA_DATA = {
           "credit": "Real illustrative photograph; attribution and reuse terms on source page",
           "licenseUrl": "https://commons.wikimedia.org"
         }
-      ]
+      ],
+      "pricingMode": "manual_support_quote"
     },
     {
       "id": "catalog-195",
@@ -7611,7 +7871,7 @@ window.TESLA_DATA = {
       "detail": "Indicative catalogue entry only. This is not confirmation of Tesla-manufactured stock, seller ownership, compatibility, installation, or availability. Request a written quote and verify all specifications before purchase.",
       "image": "https://images.unsplash.com/photo-1600585154340-be6161a56a0c?auto=format&fit=crop&w=1200&q=85",
       "imageAlt": "Home electrical safety inspection — illustrative category photograph",
-      "priceLabel": "Request quote",
+      "priceLabel": "Order request — support will confirm and update the price manually",
       "supplierType": "Independent enquiry / service listing",
       "gallery": [
         {
@@ -7638,7 +7898,8 @@ window.TESLA_DATA = {
           "credit": "Real illustrative photograph; attribution and reuse terms on source page",
           "licenseUrl": "https://commons.wikimedia.org"
         }
-      ]
+      ],
+      "pricingMode": "manual_support_quote"
     },
     {
       "id": "catalog-196",
@@ -7648,7 +7909,7 @@ window.TESLA_DATA = {
       "detail": "Indicative catalogue entry only. This is not confirmation of Tesla-manufactured stock, seller ownership, compatibility, installation, or availability. Request a written quote and verify all specifications before purchase.",
       "image": "https://images.unsplash.com/photo-1600585154340-be6161a56a0c?auto=format&fit=crop&w=1200&q=85",
       "imageAlt": "Solar panel output troubleshooting — illustrative category photograph",
-      "priceLabel": "Request quote",
+      "priceLabel": "Order request — support will confirm and update the price manually",
       "supplierType": "Independent enquiry / service listing",
       "gallery": [
         {
@@ -7675,7 +7936,8 @@ window.TESLA_DATA = {
           "credit": "Real illustrative photograph; attribution and reuse terms on source page",
           "licenseUrl": "https://commons.wikimedia.org"
         }
-      ]
+      ],
+      "pricingMode": "manual_support_quote"
     },
     {
       "id": "catalog-197",
@@ -7685,7 +7947,7 @@ window.TESLA_DATA = {
       "detail": "Indicative catalogue entry only. This is not confirmation of Tesla-manufactured stock, seller ownership, compatibility, installation, or availability. Request a written quote and verify all specifications before purchase.",
       "image": "https://images.unsplash.com/photo-1600585154340-be6161a56a0c?auto=format&fit=crop&w=1200&q=85",
       "imageAlt": "Home battery backup readiness check — illustrative category photograph",
-      "priceLabel": "Request quote",
+      "priceLabel": "Order request — support will confirm and update the price manually",
       "supplierType": "Independent enquiry / service listing",
       "gallery": [
         {
@@ -7712,7 +7974,8 @@ window.TESLA_DATA = {
           "credit": "Real illustrative photograph; attribution and reuse terms on source page",
           "licenseUrl": "https://commons.wikimedia.org"
         }
-      ]
+      ],
+      "pricingMode": "manual_support_quote"
     },
     {
       "id": "catalog-198",
@@ -7722,7 +7985,7 @@ window.TESLA_DATA = {
       "detail": "Indicative catalogue entry only. This is not confirmation of Tesla-manufactured stock, seller ownership, compatibility, installation, or availability. Request a written quote and verify all specifications before purchase.",
       "image": "https://images.unsplash.com/photo-1600585154340-be6161a56a0c?auto=format&fit=crop&w=1200&q=85",
       "imageAlt": "Residential energy storage upgrade plan — illustrative category photograph",
-      "priceLabel": "Request quote",
+      "priceLabel": "Order request — support will confirm and update the price manually",
       "supplierType": "Independent enquiry / service listing",
       "gallery": [
         {
@@ -7749,7 +8012,8 @@ window.TESLA_DATA = {
           "credit": "Real illustrative photograph; attribution and reuse terms on source page",
           "licenseUrl": "https://commons.wikimedia.org"
         }
-      ]
+      ],
+      "pricingMode": "manual_support_quote"
     },
     {
       "id": "catalog-199",
@@ -7759,7 +8023,7 @@ window.TESLA_DATA = {
       "detail": "Indicative catalogue entry only. This is not confirmation of Tesla-manufactured stock, seller ownership, compatibility, installation, or availability. Request a written quote and verify all specifications before purchase.",
       "image": "https://images.unsplash.com/photo-1600585154340-be6161a56a0c?auto=format&fit=crop&w=1200&q=85",
       "imageAlt": "Smart-home energy automation consultation — illustrative category photograph",
-      "priceLabel": "Request quote",
+      "priceLabel": "Order request — support will confirm and update the price manually",
       "supplierType": "Independent enquiry / service listing",
       "gallery": [
         {
@@ -7786,7 +8050,8 @@ window.TESLA_DATA = {
           "credit": "Real illustrative photograph; attribution and reuse terms on source page",
           "licenseUrl": "https://commons.wikimedia.org"
         }
-      ]
+      ],
+      "pricingMode": "manual_support_quote"
     },
     {
       "id": "catalog-200",
@@ -7796,7 +8061,7 @@ window.TESLA_DATA = {
       "detail": "Indicative catalogue entry only. This is not confirmation of Tesla-manufactured stock, seller ownership, compatibility, installation, or availability. Request a written quote and verify all specifications before purchase.",
       "image": "https://images.unsplash.com/photo-1600585154340-be6161a56a0c?auto=format&fit=crop&w=1200&q=85",
       "imageAlt": "Home solar and storage maintenance visit — illustrative category photograph",
-      "priceLabel": "Request quote",
+      "priceLabel": "Order request — support will confirm and update the price manually",
       "supplierType": "Independent enquiry / service listing",
       "gallery": [
         {
@@ -7823,7 +8088,8 @@ window.TESLA_DATA = {
           "credit": "Real illustrative photograph; attribution and reuse terms on source page",
           "licenseUrl": "https://commons.wikimedia.org"
         }
-      ]
+      ],
+      "pricingMode": "manual_support_quote"
     },
     {
       "id": "catalog-201",
@@ -7833,7 +8099,7 @@ window.TESLA_DATA = {
       "detail": "Indicative catalogue entry only. This is not confirmation of Tesla-manufactured stock, seller ownership, compatibility, installation, or availability. Request a written quote and verify all specifications before purchase.",
       "image": "https://images.unsplash.com/photo-1600585154340-be6161a56a0c?auto=format&fit=crop&w=1200&q=85",
       "imageAlt": "Residential energy project coordination — illustrative category photograph",
-      "priceLabel": "Request quote",
+      "priceLabel": "Order request — support will confirm and update the price manually",
       "supplierType": "Independent enquiry / service listing",
       "gallery": [
         {
@@ -7860,7 +8126,8 @@ window.TESLA_DATA = {
           "credit": "Real illustrative photograph; attribution and reuse terms on source page",
           "licenseUrl": "https://commons.wikimedia.org"
         }
-      ]
+      ],
+      "pricingMode": "manual_support_quote"
     },
     {
       "id": "catalog-202",
@@ -7870,7 +8137,7 @@ window.TESLA_DATA = {
       "detail": "Indicative catalogue entry only. This is not confirmation of Tesla-manufactured stock, seller ownership, compatibility, installation, or availability. Request a written quote and verify all specifications before purchase.",
       "image": "https://images.unsplash.com/photo-1600585154340-be6161a56a0c?auto=format&fit=crop&w=1200&q=85",
       "imageAlt": "Energy system documentation package — illustrative category photograph",
-      "priceLabel": "Request quote",
+      "priceLabel": "Order request — support will confirm and update the price manually",
       "supplierType": "Independent enquiry / service listing",
       "gallery": [
         {
@@ -7897,7 +8164,8 @@ window.TESLA_DATA = {
           "credit": "Real illustrative photograph; attribution and reuse terms on source page",
           "licenseUrl": "https://commons.wikimedia.org"
         }
-      ]
+      ],
+      "pricingMode": "manual_support_quote"
     },
     {
       "id": "catalog-203",
@@ -7907,7 +8175,7 @@ window.TESLA_DATA = {
       "detail": "Indicative catalogue entry only. This is not confirmation of Tesla-manufactured stock, seller ownership, compatibility, installation, or availability. Request a written quote and verify all specifications before purchase.",
       "image": "https://images.unsplash.com/photo-1600585154340-be6161a56a0c?auto=format&fit=crop&w=1200&q=85",
       "imageAlt": "Home energy installation planning — illustrative category photograph",
-      "priceLabel": "Request quote",
+      "priceLabel": "Order request — support will confirm and update the price manually",
       "supplierType": "Independent enquiry / service listing",
       "gallery": [
         {
@@ -7934,7 +8202,8 @@ window.TESLA_DATA = {
           "credit": "Real illustrative photograph; attribution and reuse terms on source page",
           "licenseUrl": "https://commons.wikimedia.org"
         }
-      ]
+      ],
+      "pricingMode": "manual_support_quote"
     },
     {
       "id": "catalog-204",
@@ -7944,7 +8213,7 @@ window.TESLA_DATA = {
       "detail": "Indicative catalogue entry only. This is not confirmation of Tesla-manufactured stock, seller ownership, compatibility, installation, or availability. Request a written quote and verify all specifications before purchase.",
       "image": "https://images.unsplash.com/photo-1600585154340-be6161a56a0c?auto=format&fit=crop&w=1200&q=85",
       "imageAlt": "Solar and storage system handover support — illustrative category photograph",
-      "priceLabel": "Request quote",
+      "priceLabel": "Order request — support will confirm and update the price manually",
       "supplierType": "Independent enquiry / service listing",
       "gallery": [
         {
@@ -7971,7 +8240,8 @@ window.TESLA_DATA = {
           "credit": "Real illustrative photograph; attribution and reuse terms on source page",
           "licenseUrl": "https://commons.wikimedia.org"
         }
-      ]
+      ],
+      "pricingMode": "manual_support_quote"
     },
     {
       "id": "catalog-205",
@@ -7981,7 +8251,7 @@ window.TESLA_DATA = {
       "detail": "Indicative catalogue entry only. This is not confirmation of Tesla-manufactured stock, seller ownership, compatibility, installation, or availability. Request a written quote and verify all specifications before purchase.",
       "image": "https://images.unsplash.com/photo-1600585154340-be6161a56a0c?auto=format&fit=crop&w=1200&q=85",
       "imageAlt": "Annual home energy optimization review — illustrative category photograph",
-      "priceLabel": "Request quote",
+      "priceLabel": "Order request — support will confirm and update the price manually",
       "supplierType": "Independent enquiry / service listing",
       "gallery": [
         {
@@ -8008,7 +8278,8 @@ window.TESLA_DATA = {
           "credit": "Real illustrative photograph; attribution and reuse terms on source page",
           "licenseUrl": "https://commons.wikimedia.org"
         }
-      ]
+      ],
+      "pricingMode": "manual_support_quote"
     },
     {
       "id": "catalog-roadster",
@@ -8020,9 +8291,10 @@ window.TESLA_DATA = {
       "imageAlt": "First-generation Tesla Roadster photographed in San Diego",
       "imageCredit": "Tesla Motors Inc. · Wikimedia Commons permission archive",
       "imageLicenseUrl": "https://commons.wikimedia.org/wiki/File:Roadster_San_Diego.jpg",
-      "priceLabel": "Request quote",
+      "priceLabel": "Order request — support will confirm and update the price manually",
       "supplierType": "Vehicle enquiry; ownership and availability must be independently verified",
-      "gallery": []
+      "gallery": [],
+      "pricingMode": "manual_support_quote"
     }
   ]
 };
