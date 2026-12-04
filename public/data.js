@@ -2523,6 +2523,19 @@ window.TESLA_DATA = {
       "imageAlt": "Home energy service illustration",
       "priceLabel": "Request quote",
       "supplierType": "Independent enquiry / service listing"
+    },
+    {
+      "id": "catalog-roadster",
+      "name": "Tesla Roadster",
+      "category": "Tesla Roadsters",
+      "tagline": "Dedicated Roadster category · vehicle enquiry",
+      "detail": "Tesla Roadster vehicle enquiry. This listing is informational and does not confirm inventory, seller ownership, vehicle condition, delivery, or availability. Request a written quote and verify provenance and specifications before any purchase.",
+      "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Roadster%20San%20Diego.jpg",
+      "imageAlt": "First-generation Tesla Roadster photographed in San Diego",
+      "imageCredit": "Tesla Motors Inc. · Wikimedia Commons permission archive",
+      "imageLicenseUrl": "https://commons.wikimedia.org/wiki/File:Roadster_San_Diego.jpg",
+      "priceLabel": "Request quote",
+      "supplierType": "Vehicle enquiry; ownership and availability must be independently verified"
     }
   ]
 };
