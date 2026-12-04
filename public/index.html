@@ -85,7 +85,7 @@
 <script src="/data.js"></script>
 <script>
 const $=s=>document.querySelector(s);let token=localStorage.getItem('independentPortalToken')||'';let verifiedEmail='';
-async function api(path,opts={}){const headers={'Content-Type':'application/json',...(opts.headers||{})};if(token)headers.Authorization='Bearer '+token;const r=await fetch(path,{...opts,headers});let d={};try{d=await r.json()}catch{}if(!r.ok)throw new Error(d.error||'Request failed');return d}
+async function api(path,opts={}){const headers={'Content-Type':'application/json',...(opts.headers||{})};if(token)headers.Authorization='Bearer '+token;const r=await fetch(path,{...opts,headers});let d={};try{d=await r.json()}catch{}if(!r.ok){if(window.promptSupportChat)window.promptSupportChat();throw new Error(d.error||'Request failed')}return d}
 function showStatus(el,msg){el.textContent=msg;el.style.display='block'}
 function openAuth(tab='signin'){ $('#authModal').classList.add('open');switchTab(tab)}
 function switchTab(tab){$('#signinForm').classList.toggle('hidden',tab!=='signin');$('#signupForm').classList.toggle('hidden',tab!=='signup');$('#signinTab').className=tab==='signin'?'btn light':'btn outline';$('#signupTab').className=tab==='signup'?'btn light':'btn outline';$('#authStatus').style.display='none'}
@@ -215,12 +215,31 @@ loadVehicles();renderCatalog();loadTslaMarket();if(token){$('#accountBtn').textC
 })();
 </script>
 
-<!-- Responsive Brevo chat placement: round button, fixed at the top-right on all screen sizes. -->
+<!-- Branded floating support launcher, positioned below the navigation on the right. -->
+<style>
+#teslaSupportLauncher{position:fixed;right:18px;top:clamp(150px,22vh,205px);z-index:9998;display:flex;align-items:center;gap:10px;border:1px solid #ffffffa8;border-radius:999px;padding:9px 15px 9px 10px;background:linear-gradient(135deg,#17131f 0%,#38205f 55%,#6c3dd1 100%);color:#fff;box-shadow:0 12px 32px #24123e55;cursor:pointer;font:700 13px/1.1 Inter,Arial,sans-serif;letter-spacing:.01em;isolation:isolate;animation:supportFloat 3.4s ease-in-out infinite}
+#teslaSupportLauncher:before{content:"";position:absolute;inset:-5px;border:2px solid #8b5cf6;border-radius:999px;opacity:.65;z-index:-1;animation:supportPulse 2.2s ease-out infinite}
+#teslaSupportLauncher .support-icon{width:42px;height:42px;border-radius:50%;display:grid;place-items:center;background:#fff;color:#6c3dd1;box-shadow:inset 0 0 0 2px #d9c8ff}
+#teslaSupportLauncher .support-icon svg{width:23px;height:23px}
+#teslaSupportLauncher .support-copy{display:grid;gap:3px;text-align:left}
+#teslaSupportLauncher .support-copy small{font-size:10px;font-weight:500;color:#e8dcff}
+#teslaSupportLauncher:focus-visible{outline:3px solid #fff;outline-offset:4px}
+@keyframes supportPulse{0%{transform:scale(.94);opacity:.75}100%{transform:scale(1.24);opacity:0}}
+@keyframes supportFloat{0%,100%{transform:translateY(0)}50%{transform:translateY(-5px)}}
+@media(max-width:600px){#teslaSupportLauncher{right:14px;top:clamp(155px,22vh,195px);padding:8px 12px 8px 8px}#teslaSupportLauncher .support-icon{width:40px;height:40px}}
+@media(prefers-reduced-motion:reduce){#teslaSupportLauncher,#teslaSupportLauncher:before{animation:none}}
+</style>
+<button id="teslaSupportLauncher" class="custom-chat-button" type="button" aria-label="Open customer support chat">
+  <span class="support-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 11.5a8.4 8.4 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.4 8.4 0 0 1-3.8-.9L3 21l1.9-5.7a8.4 8.4 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.4 8.4 0 0 1 3.8-.9h.5a8.5 8.5 0 0 1 8 8v.5z"/></svg></span>
+  <span class="support-copy">Need help?<small>Chat with our support team</small></span>
+</button>
 <script>
   window.BrevoConversationsSetup = {
+    customWidgetButton: '.custom-chat-button',
     buttonStyle: 'round',
-    buttonPosition: 'rt',
-    buttonSize: 60
+    buttonSize: 60,
+    colors: { buttonText: '#ffffff', buttonBg: '#6c3dd1' },
+    zIndex: 9999
   };
 </script>
 
@@ -239,18 +258,27 @@ loadVehicles();renderCatalog();loadTslaMarket();if(token){$('#accountBtn').textC
 </script>
 <!-- /Brevo Conversations live chat -->
 <script>
-  // Re-apply the top-right placement when the visitor resizes or rotates a device.
-  (function () {
-    function positionSupportChat() {
-      if (typeof window.BrevoConversations === 'function') {
-        window.BrevoConversations('setButtonPosition', 'rt');
-      }
-    }
-    window.addEventListener('resize', positionSupportChat, { passive: true });
-    window.addEventListener('orientationchange', positionSupportChat, { passive: true });
-    document.addEventListener('visibilitychange', function () {
-      if (!document.hidden) positionSupportChat();
-    });
+  // Open live support when the visitor hits a real page, network, or form error.
+  (function(){
+    let lastPrompt=0;
+    window.promptSupportChat=function(){
+      const now=Date.now();
+      if(now-lastPrompt<20000)return;
+      lastPrompt=now;
+      window.setTimeout(function(){
+        if(typeof window.BrevoConversations==='function')window.BrevoConversations('openChat',true);
+      },350);
+    };
+    window.addEventListener('error',function(){window.promptSupportChat()});
+    window.addEventListener('unhandledrejection',function(){window.promptSupportChat()});
+    document.addEventListener('invalid',function(){window.promptSupportChat()},true);
+    const originalFetch=window.fetch.bind(window);
+    window.fetch=function(){
+      return originalFetch.apply(null,arguments).then(function(response){
+        if(!response.ok && response.status>=500)window.promptSupportChat();
+        return response;
+      }).catch(function(error){window.promptSupportChat();throw error});
+    };
   })();
 </script>
 </body></html>
