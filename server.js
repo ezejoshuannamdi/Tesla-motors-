@@ -954,10 +954,10 @@ async function handleApi(req, res, url) {
     const phone = String(body.phone || '').trim();
     const password = String(body.password || '');
     if (!name || !/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email) || password.length < 6) return sendJson(res, 400, { error: 'Enter your name, a valid email and a password of at least 6 characters.' });
-    if (!db.verifiedEmails.includes(email)) return sendJson(res, 400, { error: 'Verify your email first: request a code, enter it, then create your account.' });
+    // Email verification is intentionally optional: the owner requested frictionless registration.
     if (db.users.find((u) => u.email === email)) return sendJson(res, 400, { error: 'An account already exists for that email. Sign in instead.' });
     const salt = crypto.randomBytes(16).toString('hex');
-    const user = { id: uid('user'), name, email, phone, passwordHash: hashPassword(password, salt), salt, emailVerified: true, createdAt: new Date().toISOString() };
+    const user = { id: uid('user'), name, email, phone, passwordHash: hashPassword(password, salt), salt, emailVerified: false, createdAt: new Date().toISOString() };
     db.users.push(user);
     const token = crypto.randomBytes(24).toString('hex');
     db.sessions.push({ token, userId: user.id, expiresAt: new Date(Date.now() + 30 * 24 * 3600 * 1000).toISOString() });
